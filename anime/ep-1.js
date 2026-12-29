@@ -1,5 +1,5 @@
 /* Episodes 1 to 4 */
-EPISODES.push({ n: 1, title: 'Everybody Gets In', about: "Odo Kessling is turned down by the good academy and accepted by the other one. He would like three quiet years. Then he sees a poster about free food.",
+EPISODES.push({ n: 1, voice: 1, title: 'Everybody Gets In', about: "Odo Kessling is turned down by the good academy and accepted by the other one. He would like three quiet years. Then he sees a poster about free food.",
 thumb: 'hall [zoom:1.1] | c:odo/barrel blank @800,880 s2.3; p:"?" @1230,330 s1.5 r12; p:shoe @1130,700 s1.1 r-14',
 credits: [['Barrel supplied by', 'Herring'], ['Lutz\'s petals', 'We asked. Nobody knows.']],
 script: `
@@ -14,7 +14,7 @@ vorn [wide]| CORRECT. I WAS BOUGHT AS A VISUAL AID.
 vorn cry [cu]| AND LOOK AT ME NOW. A PENSION AND EVERYTHING.
 vorn shout! [med]| THE FIRST STUDENT THROUGH THE GATE ADDRESSES THE YEAR! WHERE IS KESSLING, ODO?
 @music -
-> 2.2 hall [zoom:1.6] | c:odo/barrel blank @800,800 s1; p:shoe @865,690 s.45
+> 2.2 hall [zoom:1.6] | c:odo/barrel blank @800,850 s1.15 has:shoe h.8 act:look
 + | Four hundred people turned round.
 @cast odo/barrel blank
 | This is me. The barrel is not mine.
@@ -32,20 +32,21 @@ lutz sparkle [wide enter:r]| And I'm with him!
 @wear odo -
 @wear lutz -
 @music march
-> 2.6 gate [out:1.2] | c:odo smile @200,850 s1.15 > @700,850 s1.15 act:walk e:lin
+> 2.6 gate [out:1.2] | c:odo smile @40,870 s1.7 > @800,870 s1.7 act:walk e:lin
 + odo smile| So this is Veyrholt.
 @bg gate
 @cast odo
 | I should say that I didn't apply to Veyrholt. I applied to Celestara.
 > 3.4 up [pan:u] | p:celestara @800,430 s1.15 act:float; p:cloud @250,700 s1.1 > @330,700; p:cloud @1390,260 s.9 > @1330,260
 + | Celestara is the better academy. You can tell because it's in the sky.
-> 4.6 garden | ione smile @470,430 s1.15; phil smug @1130,410 s1.15
+> 2.6 garden | c:ione smile @560,900 s2.1 pose:wave@0,chest@.55; c:phil smug @1240,870 s1.6 flip pose:cross
 + | It's full of Lunari, who are descended from the third moon...
+> 2.4 garden | phil smug @860,440 s1.45 pose:cross@0,flick@.35; c:ione flat @270,900 s1.7
 + | ...and Elves, who are descended from better Elves.
-> 2.4 sparkle | odo sparkle @560,460 s1.3; p:form @1150,900 s1 > @1150,480 s1.7 r8 e:back; p:form @1290,980 s1 > @1300,520 s1.6 r16 e:back
+> 2.4 sparkle | c:odo sparkle @470,880 s2.1 act:write has:crayon h.8; p:form @390,560 s1 r-6; p:form @560,600 s.5 > @960,170 s.9 r190 > @1180,640 s1.3 r368 d:0-.45 e:lin; p:form @560,600 s.5 > @1100,130 s.9 r-170 > @1330,590 s1.3 r-350 d:.2-.65 e:lin; p:form @560,600 s.5 > @900,110 s.9 r210 > @1040,700 s1.3 r354 d:.4-.85 e:lin
 + | I wrote them eleven pages about my hopes. They wrote back.
 @snd whoosh
-> 3.4 sparkle | odo smile @800,470 s1.5; p:letter @1800,80 s1 > @800,520 s2.3 r-6 e:back d:0-.2
+> 3.4 sparkle | odo smile @800,430 s1.4 pose:clasp; p:letter @1800,-80 s1 > @800,640 s1.9 r-6 e:back d:0-.2
 + letter soft| Dear applicant. No. Warm regards, Celestara.
 > 2.6 grey | odo flat @800,450 s1.7
 + odo flat| "Warm." They didn't have to put "*warm*".
@@ -69,7 +70,7 @@ guard smug [cu]| Ooh. *Honours.*
 @snd harp
 > 4.8 pinkburst [zoom:1.15] | lutz sparkle @800,450 s1.7; p:leaf @200,-60 s.4 > @420,960 r300 e:lin; p:heart @1300,-160 s.4 > @1180,980 r200 e:lin; p:heart @330,-260 s.3 > @240,960 r-260 e:lin; p:leaf @1000,-400 s.4 > @1400,980 r500 e:lin
 + | He was standing in the evening sun as if somebody had commissioned him.
-> 2.6 gate | c:lutz smug @800,860 s2.1; p:leaf @400,-60 s.5 > @520,960 r300 e:lin; p:leaf @1200,-160 s.5 > @1080,980 r200 e:lin; p:heart @630,-360 s.4 > @540,960 r-260 e:lin; c:odo think @1420,860 s1.2 flip
+> 2.6 gate | c:lutz smug @800,880 s2.1 pose:hips@0,flick@.35; p:leaf @400,-60 s.5 > @520,960 r300 e:lin; p:leaf @1200,-160 s.5 > @1080,980 r200 e:lin; p:heart @630,-360 s.4 > @540,960 r-260 e:lin; c:odo soft @1390,880 s1.6 flip pose:clasp
 + | There were petals. There are no trees at Veyrholt.
 @cast odo soft, lutz smile
 odo sparkle [two]| He must be the best student here.
@@ -90,7 +91,7 @@ odo think| Shall be what?
 + lutz neutral| Then it's an advert for cough syrup. I've got the free version.
 odo flat [two]| And the sword?
 @snd shing
-> 2.2 sparkle | lutz smug @640,450 s1.5; p:sword @1230,1300 s1 > @1230,430 s1.7 r10 e:out d:0-.4
+> 2.2 sparkle | c:lutz smug @780,1090 s2.7 has:sword h1.35 pose:hips@0,fistup@.18
 + lutz smug| This is Destiny. She chose me.
 ^ The tag says HARKEN & SONS, COSTUME HIRE. RETURN BY FRIDAY.
 > 2.6 grey [zoom:1.3] | p:sword @800,640 s2.6 r10; odo flat @330,520 s1
@@ -98,11 +99,11 @@ odo flat [two]| And the sword?
 @snd flap
 > 2.2 spot [zoom:1.2] | p:poster @800,430 s1.4 r-2
 + | On the wall inside the gate, there was a poster.
-> 3.4 fair [sepia] | c:mayor think @620,840 s1.7; c:odo smile @1000,840 s1.3
+> 3.4 fair [sepia] | c:mayor think @640,880 s1.9 pose:pointup@0,palm@.5; c:odo smile @1010,880 s1.45 flip act:nod
 + | Before I left home, my mother told me never to go down into a cellar.
 . .8 [cu:odo]
 !! odo sparkle, lutz sparkle | FREE FOOD
-> 1.4 gate | c:odo sparkle @400,850 s1.5 > @2000,850 s1.5 act:run e:in; c:lutz sparkle @160,850 s1.5 > @1760,850 s1.5 act:run e:in
+> 1.4 gate | c:odo sparkle @400,870 s1.8 > @2100,870 s1.8 act:run e:in; c:lutz sparkle @120,880 s1.8 > @1820,880 s1.8 act:run e:in
 @eye odo sparkle, lutz sparkle
 @bg cellar
 @music party
@@ -135,21 +136,21 @@ griz shout!| HE SAID YES!
 > 3 spot | p:mug @480,1200 s1 > @480,560 s2 e:back d:0-.2; p:mug @800,1200 s1 > @800,560 s2 e:back d:.1-.3; p:mug @1120,1200 s1 > @1120,560 s2 e:back d:.2-.4
 + anselm smile| Three mugs. One of them is water. We're not *animals*.
 # GLUG
-> 1.8 burst [shake] | c:lutz grin @520,850 s2 act:drink; c:odo sick @1080,850 s2 act:drink
+> 1.8 burst [shake] | c:lutz grin @520,900 s2.1 act:drink has:mug; c:odo sick @1080,900 s2.1 act:drink has:mug
 odo sick [cu]| Which one was the water?
 lutz drunk [cu]| There was *water?*
 @tone sepia
 | Here is everything I remember about the next four hours, in order.
 > 2.8 pinkburst | p:duck @800,430 s3.2 act:wave; p:"QUACK" @1210,180 s.9 r10
 + | A song about a duck. The duck wins.
-> 2.8 cellar | c:lutz drunk @620,860 s1.9 act:point; p:stand @1130,560 s1.2
+> 2.8 cellar | c:lutz drunk @600,890 s2 pose:spread@0,pointup2@.35,palm2@.7; p:stand @1080,590 s1.2
 + | Lutz, explaining destiny to a coat stand.
-> 3 cellar [low] | crake smug @1080,440 s1.2; c:odo drunk @420,860 s1.7; p:shoe @760,560 s1.1 > @560,640 s1 ~120
+> 3 cellar [low] | c:crake smug @1010,900 s2.1 pose:give@0,sip@.6; c:odo drunk @560,890 s1.9 pose:hand@.1,clasp@.55 act:sway; p:shoe @800,560 s.8 > @650,560 s.8 ~50 d:.2-.42
 + | A woman in a very fine coat. She gave me a shoe to look after. I took this seriously.
-> 2.6 burst | c:odo angry @560,860 s1.9 act:point; p:barrel @1080,660 s2.2 act:shake
+> 2.6 burst | c:odo angry @560,890 s2 act:point@0,kick@.62; p:barrel @1070,700 s2 > @1070,700 s2 > @1290,640 s2 r28 e:lin d:.5-.86
 + odo drunk| And ANOTHER thing!
 + | An argument with a barrel. I won.
-> 2 sparkle | c:odo/barrel smug @800,860 s2.3; p:crown @800,140 s1 act:float
+> 2 sparkle | c:odo/barrel smug @800,890 s1.9 pose:cross; p:crown @800,-160 s1 > @800,178 s1 e:bounce d:.1-.5
 + | Climbing into the barrel, as its owner.
 @tone -
 @wear odo barrel
@@ -162,20 +163,20 @@ lutz cry [cu]| That's the nicest thing anyone's said to me in this *flag*.
 @snd creak
 # CREEEAK
 . 1.3 [wide]
-> 1.6 [zoom:1.3] | c:hedda flat @800,870 s1.9; p:book @960,640 s.75
+> 1.6 [zoom:1.3] | c:hedda flat @800,880 s1.9 has:book
 @cast hedda flat
 hedda flat~ [med]| Excuse me. The sign upstairs said this was the *library*.
 . 1.6 crickets [cu]
 @cast odo blank, hedda flat, lutz blank
 odo shock [wide]| This isn't what it looks like.
 hedda flat [cu]| What does it look like?
-> 3.4 cellar [pan:d zoom:1.2] | odo/barrel blank @800,300 s1.5; p:"HERRING" @800,800 s.8
+> 3.4 cellar [pan:d zoom:1.2] | c:odo/barrel blank @800,1080 s2.7 has:ladle
 + | I looked down. It looked like a naked man in a barrel, holding a ladle.
 odo flat [cu]| ...It's what it looks like.
 odo smile [two]| Odo Kessling. First year.
 hedda flat [cu]| No.
 !! odo shout, lutz shout | HE DID IT!
-> 1.6 inkburst | c:odo/barrel shout @560,860 s2.1 act:point; c:lutz/flag shout @1060,860 s2.1 act:point flip
+> 1.6 inkburst | c:odo/barrel shout @500,890 s2.1 act:point; c:lutz/flag shout @1110,890 s2.1 act:point flip
 @cast hedda flat
 hedda flat [med]| My name is Hedda Brandt. I'm going to be the best student this academy has ever had.
 hedda [cu]| I will never speak to either of you. If anybody asks about tonight, I walked into a *wall*.
@@ -198,7 +199,7 @@ vorn cry [cu rain]| *NO SHAME.*
 vorn shout! [cu]| THIS MAN HAS NOTHING LEFT TO LOSE!
 vorn cry! [med burst]| THIS IS THE FIRST REAL SOLDIER I HAVE SEEN IN THIRTY YEARS!
 @snd cheer
-> 2 burst [shake] | c:odo/barrel horror @800,860 s2; p:star @200,-100 s1 > @300,900 r400 e:lin; p:star @1300,-200 s1 > @1240,900 r-400 e:lin; p:star @500,-300 s1.2 > @420,900 r300 e:lin; p:heart @1050,-100 s.8 > @1100,900 r100 e:lin
+> 2 burst [shake] | c:odo/barrel horror @800,880 s2 act:flail; p:star @200,-100 s1 > @300,900 r400 e:lin; p:star @1300,-200 s1 > @1240,900 r-400 e:lin; p:star @500,-300 s1.2 > @420,900 r300 e:lin; p:heart @1050,-100 s.8 > @1100,900 r100 e:lin
 + year laugh!| WAAAAAH!
 !! odo/barrel horror | THEY'RE CLAPPING
 | And that is how I was made class representative.
@@ -206,7 +207,7 @@ vorn cry! [med burst]| THIS IS THE FIRST REAL SOLDIER I HAVE SEEN IN THIRTY YEAR
 @wear lutz -
 @music sneak
 @trans fade
-> 3.2 hall [zoom:1.12] | crake flat @800,430 s1.35
+> 3.2 hall [zoom:1.12] | c:crake flat @-160,890 s2.1 > @860,890 s2.1 act:walk e:lin d:0-.62 pose:back@0,sip@.7
 + | First lecture. A woman walked in with a cup of tea. The room went cold, and then it apologised.
 @cast crake flat
 crake flat [med]| Good morning, darlings. I am Professor Ottoline Crake. I hold the Chair of Applied Atrocities.
@@ -221,11 +222,11 @@ hedda think [cu]| Is there anything above ghastly?
 crake flat [cu]| There is one. You would know it if you heard it.
 @music sneak
 crake [wide]| Miss Brandt. Show us something.
-> 2.6 hall | p:model @800,620 s1.9; c:hedda flat @1330,860 s1.4
+> 2.6 hall | p:model @660,640 s1.9; c:hedda flat @1270,890 s1.9 flip pose:palm@0,back@.6
 + | She'd made a model village. It had tiny window boxes.
 hedda flat~ [xcu]| *Sorry.*
 # FWOOOM
-> 1.2 fire [shake] | p:model @800,560 s2.2 > @800,520 s2.6 act:shake
+> 1.2 fire [shake wy:0] | c:hedda evil @1290,890 s1.9 flip act:point; p:model @660,600 s1.9 > @660,560 s2.4 act:shake
 @snd wind
 > 2.6 grey | p:ash @800,480 s2.6
 + | The ash fell in the shape of a word.
@@ -235,7 +236,7 @@ hedda blank~ [cu]| ...*Unpleasant.*
 @cast odo shock, crake flat, lutz grin
 crake flat [two]| Mr Kessling. Your atrocity, please.
 odo shock [med]| I haven't done one.
-> 1.6 [sepia] | c:odo/barrel blank @800,860 s2
+> 1.6 [sepia] | c:odo/barrel blank @800,880 s2
 crake flat [cu]| Haven't you? Regrettable.
 crake [wide]| Now. On Friday, some of Celestara are coming down to have a look at us. The Headmaster likes to put on a display.
 crake [med]| He'll need two volunteers. Somebody *expendable*.
@@ -258,7 +259,7 @@ next: `
 ` });
 
 EPISODES.push({ n: 2, title: 'Friendship Day', about: "The other academy comes down for a visit. Odo sees a hand, and it ruins him. He is then fired out of a cannon at the rest of her.",
-thumb: 'up | c:odo/barrel sparkle @620,560 s2.4 r14; c:lutz/barrel grin @1130,420 s1.8 r-20; p:trousers @300,300 s1.1 r-30',
+thumb: 'up | c:odo/barrel sparkle @620,470 s2.1 r14 act:fall; c:lutz/barrel grin @1130,400 s1.8 r-20 act:fall; p:trousers @270,280 s1.1 r-30',
 credits: [['Gerald', 'Himself'], ['Hand', 'By appointment']],
 script: `
 @bg yard
@@ -271,22 +272,22 @@ vorn shout! [cu]| EVERYBODY PAIR UP WITH A DUMMY!
 @cast odo flat, lutz grin
 lutz grin [two]| Done.
 . .9 [cu:odo]
-> 2.6 yard | p:dummy @800,560 s1.9
+> 2.6 yard | p:dummy @1040,610 s1.7; c:odo flat @560,890 s1.9 has:sword h1.2 pose:loose@0,shrug1@.45
 + | The practice dummies all had names. Mine was Gerald.
-> 2.6 paper | p:dummy @560,560 s1.5; c:odo flat @1040,860 s1.8
+> 2.6 paper | p:dummy @540,600 s1.7; c:odo flat @1060,890 s2 pose:cross@0,palmface@.5
 + | He'd been at Veyrholt for eleven years, and his marks were better than mine.
 @cast odo, lutz smug
 lutz smug [med]| Stand back. Destiny thirsts.
 @snd whoosh boing@.5
 # BOING
-> 1.6 lines [shake] | c:lutz shock @500,860 s1.9 act:point; p:bent @1030,470 s1.5 act:wave
+> 1.6 lines [shake wy:52] | c:lutz shock @800,1000 s2.5 has:bent h1.5 pose:fistup
 lutz shock [cu]| She's never done that before.
 odo think [med]| Lutz, she's got a washing label.
 @cast hedda flat, vorn
 hedda flat [two]| Finished, Headmaster.
 vorn neutral [cu]| ALL SIX?
 @snd whine
-> 2.6 yard | p:"9_SECONDS" @800,220 s1; p:pie @-200,620 s0 > @1800,360 s1 r900 e:lin; c:hedda flat @800,860 s1.7
+> 2.6 yard | p:dummy @430,640 s1.15 > @430,640 s1.15 > @-260,-300 s1.1 r-560 e:lin d:.02-.34; p:dummy @1190,640 s1.15 > @1190,640 s1.15 > @1900,-260 s1.1 r600 e:lin d:.22-.6; p:pie @860,420 s0 > @1800,120 s1.2 r900 e:lin d:.6-.85; c:hedda flat @800,890 s1.9 has:sword h1.2 act:throw@0,kick@.3,throw@.52,-@.68 pose:back; p:"9_SECONDS" @800,130 s.1 > s1 e:back d:.7-.78
 + | All six. That was Big Kev's head. It looked surprised.
 hedda think [cu]| May I do seven?
 vorn cry [cu rain]| SEVEN'S BEEN *WITHDRAWN*, PET.
@@ -302,18 +303,18 @@ lutz think [two]| What if it's an easy question?
 hedda flat [cu]| You won't know which ones those are.
 @snd whoosh rumble@.3
 # WHOOSH
-> 2.8 fair | p:cloud @900,-300 s2.6 > @900,520 s2.6 e:out; c:phil smug @780,-450 s1.6 > @780,560 s1.6 e:out; c:ione smile @1020,-430 s1.6 > @1020,580 s1.6 e:out
+> 2.8 fair [wy:0] | p:cloud @900,-360 s2.7 > @900,660 s2.7 e:out; c:phil smug @770,-330 s1.5 > @770,700 s1.5 e:out pose:cross; c:ione smile @1030,-310 s1.5 > @1030,715 s1.5 e:out pose:front@0,wave@.5
 + | A cloud came down out of Celestara. It had a staircase on it. They'd brought their own staircase.
 @cast odo sparkle, phil smug, ione smile
 phil smug [cu sparkle]| Good morning. I am Faelivrin Ysolde Quelathiel-Under-Boughs, ninth of that name, Prefect of the Upper Lawn, Keeper of the Lesser...
-> 1 lines | c:lutz grin @-200,860 s2.2 > @800,860 s2.2 act:run e:out
+> 1 lines | c:lutz grin @-260,890 s2.1 > @800,890 s2.1 act:run e:out d:0-.7
 + lutz grin!| Phil!
 @cast lutz grin, phil shock
 phil shock [cu inkburst]| *What?*
 lutz smile [two]| Nice to meet you, Phil.
 phil angry [med]| That is not in *any* sense...
 @snd cheer
-> 1.5 burst | c:griz laugh @560,860 s2 act:cheer; c:anselm smile @1040,860 s2 act:cheer
+> 1.5 burst | c:griz laugh @540,890 s1.75 act:cheer; c:anselm smile @1060,890 s1.75 act:cheer
 + griz laugh!| MORNING, PHIL!
 @epi phil flat | Has been in the second year for one hundred and forty years. One does not *rush* the second year.
 @bg fair
@@ -325,7 +326,7 @@ odo sparkle! [cu sparkle]| Really? *Framed?*
 ione smile [cu sparkle]| In the staff room. When somebody's having a difficult day, we take it in turns.
 @snd glass
 !! odo blank | WARM REGARDS
-> 2.4 grey | c:odo blank @800,860 s2; p:letter @800,-200 s1 > @800,250 s1 r6 e:bounce d:0-.4
+> 2.4 grey | c:odo blank @800,890 s2 act:-@0,stagger@.35,-@.8; p:letter @800,-200 s1 > @805,262 s1 r6 e:bounce d:0-.35
 + | She'd said it so kindly. I went to thank her, and found that I was bleeding.
 @cast ione smile, odo
 ione smile [med]| Do excuse me. I must warn everybody not to look straight at the coach.
@@ -336,14 +337,14 @@ ione [cu]| People get ideas.
 > 3.6 coach2 [zoom:1.15] |
 + | It was made of gold. It was slightly bigger than the house I grew up in, and it had better curtains.
 > .9 coach2 [out:1.12] |
-> 1.4 coach2 [out:1.9] | c:odo blank @330,870 s1.2; c:lutz neutral @560,870 s1.2
+> 1.4 coach2 [out:1.9] | c:odo blank @330,890 s1.45; c:lutz neutral @580,890 s1.45
 + | One of the curtains moved.
 @snd harp
 @music waltz
 > 4.6 coach [zoom:1.6] |
 + | A hand came out.
 + | It had a white glove on. It waved. It was mostly wrist.
-> 3.4 sparkle | p:glove @1130,500 s2 act:wave; odo blank @500,460 s1.4
+> 3.4 sparkle | p:glove @1130,440 s2 act:wave; odo blank @500,460 s1.4 pose:limp@0,chest@.55 face:.5
 + | I'd seen people wave before. At least, I'd thought that was what they were doing.
 @bg coach2
 @cast odo blank, phil smug, lutz neutral
@@ -353,7 +354,7 @@ lutz think [two]| Odo, you've gone a funny colour.
 @snd creak doki@.7
 . 1.9 [xcu:odo]
 @splash sere sparkle | Princess Serelune | Her Serene Altitude
-> 3.4 pinkburst | c:odo blank @800,860 s2.2; p:heart @800,300 s.2 > s1.7 act:pulse; p:sandwich @1300,-200 s1 > @1300,1200 s1 r200 e:lin
+> 3.4 pinkburst | c:odo blank @800,890 s2.2 pose:limp@0,hug@.4; p:heart @800,440 s.2 > s1.7 act:pulse; p:sandwich @1300,-200 s1 > @1300,1200 s1 r200 e:lin
 + | I'd been in love once before. It was with a sandwich. I'd been wasting the sandwich's time.
 !! odo sparkle | OH NO
 @eye sere smile, odo sparkle
@@ -366,14 +367,14 @@ odo sparkle [cu]| How old is she?
 phil flat [med]| Two hundred and six. She's considered *sensible*.
 odo sparkle [two]| And has she got a... is there a Mr...
 phil shock! [cu]| She has never touched the *GROUND!* Nobody in the family has, for nine hundred years!
-> 3.6 fair [pan:d] | c:sere smile @800,520 s1.6; p:"CARPET" @800,600 s.55; p:"CARPET" @800,670 s.6; c:griz flat @470,890 s1; c:anselm smile @690,890 s1; c:griz flat @910,890 s1; c:anselm smile @1130,890 s1
+> 3.6 fair [pan:d] | c:griz flat @450,890 s.78 act:carry; c:anselm smile @690,890 s.78 act:carry; c:griz flat @930,890 s.78 act:carry; c:anselm smile @1160,890 s.78 act:carry; p:carpet @800,574 s.95 act:float; p:carpet2 @800,540 s.95 act:float; c:sere smile @800,556 s1.3 pose:front@0,wave@.55
 + | She was standing on a carpet. The carpet was on another carpet. That one was on four men.
 phil flat [med]| One does not speak to her first. One does not hand her things.
 phil evil [cu]| And one does *not* take her photograph. It's *treason*.
 odo think [two]| So there aren't any photographs?
 phil flat~ [cu]| A man once got an elbow. By accident. They named a *wing* after him.
 @snd whoosh
-> 2.4 fair | c:tongs flat @1100,870 s1.7; p:tongs @860,560 s1.1 r38
+> 2.4 fair | c:sere smile @500,890 s1.75 pose:front; c:tongs flat @1660,890 s2 > @1000,890 s2 act:walk e:lin d:0-.5
 + tongs flat| Her Serene Altitude will now perceive the school.
 @epi tongs flat | If you wish to give the Princess something, you give it to the tongs, and the tongs give it to her. It's hereditary.
 @cast tongs, sere smile, vorn
@@ -390,7 +391,7 @@ odo sparkle [cu]| Nothing.
 lutz smile [two]| He's got nothing to hide.
 @music chase
 @snd gasp
-> 1.5 lines | griz grin @800,1300 s1.6 > @800,460 s1.6 e:back
+> 1.5 lines | griz grin @800,1300 s1.5 > @800,470 s1.5 e:back pose:up2
 + griz grin!| DID SOMEBODY SAY HE'S IN LOVE?
 @cast odo shock, griz grin, anselm smile
 odo shock [med]| Nobody said that.
@@ -405,7 +406,7 @@ odo think~ [two]| Sir, what *is* the spirit of Veyrholt?
 . 1.1 [xcu:vorn]
 vorn shout! [cu]| GET IN THE CANNON!
 @music hero
-> 2.2 yard | p:cannon @800,560 s2.6
+> 2.2 yard | c:odo horror @1420,-140 s1.3 r205 > @1330,330 s1.3 r222 act:fall e:in d:0-.14; p:cannon @800,560 s2.6; c:lutz grin @1500,890 s1.75 flip act:cheer
 + | I'm told that I was inside before he'd finished the word "cannon".
 odo sparkle [cu]| She'll be *watching*.
 lutz grin! [med]| Budge up!
@@ -413,19 +414,19 @@ lutz grin! [med]| Budge up!
 . 1.1 roll [wide]
 # BOOOOOM
 @snd boom
-> 1.3 fire [shake] | p:cannon @440,660 s2.4 r-20; c:odo horror @560,480 s1 > @1900,-260 s1.5 r500 act:fall e:lin; c:lutz sparkle @480,520 s1 > @1600,-300 s1.5 r-500 act:fall e:lin
+> 1.3 fire [shake] | c:odo horror @640,420 s1.3 > @1900,-260 s1.7 r500 act:fall e:lin; c:lutz sparkle @560,440 s1.3 > @1600,-300 s1.7 r-500 act:fall e:lin; p:cannon @440,660 s2.4 r-20
 @trans white
 @music awe
-> 3.8 up [out:1.3] | c:odo sparkle @300,980 s1.4 > @620,480 s1.6 act:fly e:out; c:lutz grin @800,1080 s1.4 > @1100,400 s1.5 act:fly e:out
+> 3.8 up [out:1.3] | c:odo sparkle @260,1200 s1.8 > @600,500 s2 act:fly e:out; c:lutz grin @800,1300 s1.8 > @1130,430 s1.9 act:fly e:out
 + | I'd like to describe the view. You could see the ocean, and the edge of the desert.
-> 3 up [zoom:1.4] | p:glove @800,820 s.35 act:wave
+> 3 up [zoom:1.4] | p:glove @800,650 s.5 act:wave
 + | And very far down, and very small, one white glove, going up to shade her eyes.
 @bg up
 @cast odo sparkle, lutz grin
 odo sparkle [cu]| She's looking at me.
 lutz grin [two]| She's looking at your *trousers*. They're going the other way.
 @snd whine
-> 2.6 up | p:trousers @500,300 s1 > @1300,1100 s.8 r500 e:in; p:trousers @1000,200 s1 > @200,1100 s.8 r-600 e:in; c:odo/flag horror @800,520 s1.5 act:fall
+> 2.6 up | p:trousers @500,300 s1 > @1300,1100 s.8 r500 e:in; p:trousers @1000,200 s1 > @200,1100 s.8 r-600 e:in; c:odo/flag horror @800,480 s2 act:fall
 + | It's the speed. It takes them clean off you.
 @wear odo barrel
 @wear lutz barrel
@@ -456,7 +457,7 @@ sere smile [cu]| Thank you, Mr Kettle.
 @cast lutz/barrel flat, odo sparkle
 lutz flat [two]| She didn't, though.
 odo sparkle [cu sparkle]| She said *a* name.
-> 4.6 coach [out:1.2] | c:odo/barrel sparkle @420,880 s1.6 act:cheer; c:lutz/flag flat @1150,880 s1.5
+> 4.6 coach [out:1.2] | c:odo/barrel sparkle @400,890 s1.8 act:cheer; c:lutz/flag flat @1210,890 s1.8 pose:cross@0,palmface@.55
 + | The glove came out again, and waved. I waved back with both hands.
 + | I'd been using them to hold up the barrel.
 @snd plip
@@ -487,7 +488,7 @@ next: `
 ` });
 
 EPISODES.push({ n: 3, title: 'The Midnight Bazaar™', about: "Two men are sent to buy one bowl. By dawn they have the bowl, a carpet with a phobia, and no clothes between them.",
-thumb: 'bazaar | void shock @900,430 s1.35 r-82; c:odo/barrel evil @700,440 s1.5; c:lutz/barrel horror @1090,420 s1.5',
+thumb: 'bazaar | p:carpet2 @800,760 s1.3 r-4; c:odo/barrel evil @580,830 s2.1 act:sit pose:hips; c:lutz/barrel horror @1020,810 s2.1 act:sit pose:cheeks',
 credits: [['Legal', 'Snib, Snib and Grackle'], ['The Oracle', 'Played by a goat'], ['The goat', 'Played by the Oracle']],
 script: `
 @bg hall
@@ -499,7 +500,7 @@ crake flat [med]| The last punch bowl was worn into battle. I want somebody expe
 odo sparkle [cu]| I'll go.
 @music -
 !! lutz shock, hedda shock | HE VOLUNTEERED
-> 4.6 pinkburst | sere smile @900,300 s.95; p:bowl @860,740 s1.7; c:odo sparkle @300,880 s1.6
+> 4.6 pinkburst | sere soft @980,330 s1.05 pose:front@0,chest@.5; p:bowl @980,770 s1.6; c:odo sparkle @340,890 s2 act:sway pose:clasp@0,hug@.5
 + odo sparkle| She'll look down into the bowl, and she'll think, "what a nice bowl".
 + odo sparkle| And I'll have been *involved*.
 @music sneak
@@ -511,7 +512,7 @@ hedda evil [cu fire]| If this goes wrong, I'll do the thing with the village. Wi
 > 6.4 street [scroll:-1500] | p:moon @1300,120 s.3
 + | The Midnight Bazaar™ is a village. People are always surprised by that.
 + | It has streets, and a well, and a school. All of it is for sale. The school has had two offers.
-> 3.4 bazaar [zoom:1.2] | c:odo smile @560,870 s1.7 act:walk; c:lutz sparkle @1000,870 s1.7 act:walk
+> 3.4 bazaar [zoom:1.2] | c:odo smile @-60,885 s1.9 > @760,885 s1.9 act:walk e:lin; c:lutz sparkle @330,875 s1.9 > @1180,875 s1.9 act:walk e:lin
 + | It closes when the last customer has been talked out of his shoes.
 @bg bazaar
 @cast odo smile, lutz sparkle
@@ -519,7 +520,7 @@ lutz sparkle [cu sparkle]| It's beautiful. It smells like a rich man's armpit.
 odo smile [two]| So this is the Midnight Bazaar.
 @snd whoosh coin@.5
 # FWIP
-> 1.4 lines | snibbet smug @1700,430 s1.3 > @800,430 s1.5 e:back
+> 1.4 lines [wy:56] | c:snibbet smug @1800,890 s2.9 > @800,890 s2.9 e:back d:0-.4 pose:palm2@0,palm@.5
 + snibbet smug| That'll be four crowns.
 @cast odo shock, snibbet smug, lutz
 odo shock [med]| Where did you come from?
@@ -535,16 +536,16 @@ odo think [cu]| Who?
 snibbet flat [med]| Confidential. Also, I can't read it.
 lutz think [cu]| So we can't say "Midnight Bazaar"?
 @snd coin
-> 1 burst | p:coin @800,420 s3 act:pulse; p:"8" @800,420 s1.4
+> 1 burst | c:snibbet smug @360,890 s2.7 pose:palm; p:coin @960,420 s3 act:pulse; p:"8" @960,420 s1.4
 + snibbet smug| Eight crowns.
 lutz neutral [med]| But what if I only want to talk *about* the Midnight Bazaar?
 @snd coin
-> 1 burst | p:coin @800,420 s3.6 act:pulse; p:"12" @800,420 s1.5
+> 1 burst | c:snibbet sparkle @300,890 s2.9 pose:up2; p:coin @960,420 s3.6 act:pulse; p:"12" @960,420 s1.5
 + snibbet sparkle| Twelve!
 lutz grin! [cu]| Midnight Bazaar Midnight Bazaar Midnight Ba...
 @snd coin coin@.2 coin@.4 coin@.6
 !! odo shout, snibbet sparkle | STOP HELPING HIM
-> 2.2 bazaar | c:snibbet smug @800,900 s2.1 > @800,1500 s2.1 e:in d:.5-.8; p:coin @700,-60 s.8 > @760,700 s.8 e:bounce; p:coin @860,-200 s.8 > @860,720 s.8 e:bounce; p:coin @960,-120 s.8 > @930,690 s.8 e:bounce
+> 2.2 bazaar | c:snibbet smug @800,890 s2.7 > @800,1600 s2.7 e:in d:.5-.8 pose:palm2; p:coin @620,-60 s.8 > @610,560 s.8 e:bounce d:0-.5; p:coin @860,-200 s.8 > @980,560 s.8 e:bounce d:0-.5; p:coin @1010,-120 s.8 > @990,520 s.8 e:bounce d:0-.6
 + snibbet smug| The money goes to the owners. I just enjoy my work.
 @cast odo flat, lutz smug
 odo flat [two]| Right. Punch bowl. We go in, we buy it, we leave. Nobody takes anything off.
@@ -563,7 +564,7 @@ lutz soft [med]| O great one. I've got the free version of my prophecy. How do I
 odo flat [two:goat]| It's a *very* good beard.
 @snd burp
 # HWORP
-> 1.6 greenburst [shake] | goat flat @560,470 s1.5; p:scroll @700,600 s.4 > @1200,430 s1.4 r14 e:back
+> 1.6 greenburst [wy:0 shake] | goat flat @560,520 s1.5; p:scroll @700,600 s.4 > @1200,430 s1.4 r14 e:back
 @cast odo smile, goat flat, lutz sparkle
 lutz sparkle [cu sparkle]| "...and by his deed the heavens shall be *DRUNK!*"
 lutz sparkle! [med]| Drunk! The heavens! Everyone's going to have such a good time!
@@ -573,7 +574,7 @@ odo smile [cu]| That's a nice way of putting it.
 | The goat looked at us for a long while. I thought it was wind.
 @eye lutz/barrel horror, odo/barrel evil
 @music bazaar
-> 2.6 bazaar2 | c:odo neutral @420,870 s1.6 > @1000,870 s1.6 act:walk e:lin; c:lutz smile @160,870 s1.6 > @740,870 s1.6 act:walk e:lin
+> 2.6 bazaar2 | c:odo neutral @300,885 s1.85 > @1120,885 s1.85 act:walk e:lin; c:lutz smile @-60,890 s1.85 > @760,890 s1.85 act:walk e:lin
 @bg bazaar2
 @cast odo, grubb grin, lutz smile
 grubb grin! [cu]| Pies! Lovely pies! Get it in you!
@@ -583,16 +584,16 @@ odo think [cu]| And *inside* the crust?
 > 2.4 spot [zoom:1.4] | p:pie @800,520 s3
 + grubb think| More of a question for the crust.
 @snd gulp
-> 2.6 pinkburst | odo cry @800,450 s1.6; p:pie @1250,560 s1.6
+> 2.6 pinkburst | odo cry @800,450 s1.6 has:pie h1.5 pose:hold@0,mouth@.55
 + odo cry| Oh no. It's *delicious*. What *is* it?
 > 1.3 spot | p:lamp @800,560 s2.6 act:shake; p:cloud @800,360 s.2 > @800,250 s1.6
-> 3 night | azmo smile @800,900 s.2 > @800,430 s1.35 e:out d:0-.2; p:lamp @800,850 s1.4
+> 3 night | azmo smile @800,900 s.2 > @800,430 s1.3 e:out d:0-.2 pose:spread@0,palm2@.5; p:lamp @800,850 s1.4
 + azmo smile| Thank you for rubbing Azmo. Your rub is important to us.
 @cast lutz sparkle, azmo smile, odo flat
 lutz sparkle! [cu]| Three wishes!
 azmo flat [med]| You're on the *basic* lamp, sir. I can offer you one biscuit.
 . 1.2 bell [cu:odo]
-> 1.8 sparkle | c:odo cry @800,860 s2; p:"BISCUIT" @800,170 s.9 r-4
+> 1.8 sparkle | c:odo cry @800,890 s1.85 has:biscuit h.9 pose:hold@0,mouth@.4,clasp@.75; p:"BISCUIT" @800,120 s.9 r-4
 + | It was a good biscuit. I've thought about it a lot since.
 @trans fade
 @bg tent
@@ -609,13 +610,13 @@ sesh soft [med]| For you? One hundred crowns. Or, because I like your ears... tw
 odo think [cu]| *Garments?*
 sesh grin [cu]| What would I do with crowns? You can't wear crowns. Well. You *can*. But who has the neck.
 @music chase
-> 1 burst | odo angry @440,450 s1.3; sesh smug @1160,450 s1.3
+> 1 burst | odo angry @440,450 s1.3 pose:sidef; sesh smug @1160,450 s1.3 pose:cross flip
 + odo angry!| Four!
-> .9 burst | odo angry @400,450 s1.35; sesh laugh @1200,450 s1.35
+> .9 burst | odo angry @400,450 s1.35 pose:hips; sesh laugh @1200,450 s1.35 pose:belly flip
 + sesh laugh!| Eleven!
-> .9 redburst | odo shout @440,450 s1.45; sesh smug @1160,450 s1.45
+> .9 redburst | odo shout @440,450 s1.45 pose:fists2; sesh smug @1160,450 s1.45 pose:palmhip flip
 + odo shout!| Six and a hat!
-> 1.3 redburst | odo shout @400,450 s1.5; sesh grin @1200,450 s1.5
+> 1.3 redburst | odo shout @400,450 s1.5 pose:guard; sesh grin @1200,450 s1.5 pose:sidef flip
 + sesh grin!| Seven, and I keep the *look on your face!*
 @music -
 @snd bell
@@ -641,7 +642,7 @@ lutz neutral [med]| Oh, nice. What with?
 @music party
 sesh laugh! [cu]| Paid *twice!* What lovely, lovely boys. I'll throw in the barrels.
 @cast lutz flat, odo flat
-> 2.8 tent | c:lutz/barrel flat @520,870 s2; c:odo/barrel flat @1080,870 s2; p:bowl @800,740 s1
+> 2.8 tent | c:lutz/barrel flat @500,890 s2 pose:shrug@.0,loose@.6; c:odo/barrel flat @1100,890 s2 pose:cross; p:bowl @800,760 s1.2
 + | Herring for me. Pickles for him.
 odo flat [two]| We have the bowl.
 lutz flat [two]| We *do* have the bowl.
@@ -649,13 +650,13 @@ odo think [two]| So really, this is a success.
 @music -
 hedda flat~ [xcu:odo off]| Kessling.
 | No. Not *here*. Four thousand people live in this village. It could have been any of them.
-> 1.6 inkburst | hedda flat @800,450 s1 > @800,450 s2 e:out
+> 1.6 inkburst | hedda flat @800,450 s1 > @800,450 s2 e:out pose:cross
 !! hedda flat | IT HAS BEEN ONE WEEK
 @cast odo shock, hedda flat, lutz
 odo shock! [med]| We got the bowl!
 . 1.1 [cu:hedda]
 hedda flat [med]| I came to buy napkin rings. I am going to look *only* at napkin rings.
-> 1.8 bazaar2 | c:hedda flat @800,870 s1.8 > @2000,870 s1.8 act:walk e:lin
+> 1.8 bazaar2 | c:hedda flat @760,890 s1.9 > @1640,890 s1.9 act:walk e:lin
 @cast odo flat, sesh smile, lutz
 @music bazaar
 odo flat [med]| Auntie. Where are our clothes now?
@@ -676,15 +677,15 @@ void soft [cu]| About a wardrobe.
 !! odo shout, void horror | HIGHER THAN THAT
 @music chase
 @snd whoosh
-> 2.6 bazaar | p:cloud @2200,300 s1.6 > @-600,300 e:lin; void horror @780,640 s1.35 r-82 > @840,600 s1.4 r-86; c:odo/barrel shout @620,590 s1.35 act:point; c:lutz/barrel sparkle @970,585 s1.35
+> 2.6 bazaar | p:cloud @2200,300 s1.6 > @-600,300 e:lin; void horror @780,640 s1.35 r-82 > @840,600 s1.4 r-86; c:odo/barrel shout @560,660 s1.4 > @610,640 s1.45 act:sit pose:sidef; c:lutz/barrel sparkle @990,640 s1.35 > @1040,610 s1.4 act:cheer
 + void horror!| THIS IS A *SHED!* THIS IS HIGHER THAN A SHED!
 @snd whoosh pop@.4 pop@.9
-> 2 dash | p:trousers @2000,300 s1.1 > @-300,200 s1.1 r40 e:lin; p:sock @2300,500 s1 > @200,420 s1 r-60 e:lin; void horror @700,620 s1.3 r-84; c:lutz/barrel grin @760,560 s1.4 act:reach
+> 2 dash | p:trousers @2000,300 s1.1 > @-300,200 s1.1 r40 e:lin; p:sock @2300,500 s1 > @200,420 s1 r-60 e:lin; void horror @700,640 s1.3 r-84; c:odo/barrel flat @520,650 s1.35 act:sit pose:cross; c:lutz/barrel grin @830,630 s1.45 act:reach
 + lutz grin!| Got one!
 @snd crash
 # THWAP
-> 1.2 inkburst [shake] | c:lutz/barrel shock @800,860 s2.2; p:trousers @810,330 s1.3 r8
-> 2.4 bazaar2 [shake] | void horror @800,470 s1.4 r-70 > @860,460 s1.4 r-100; c:odo/barrel horror @640,430 s1.4 act:fall; c:lutz/barrel horror @1000,420 s1.4 act:fall
+> 1.2 inkburst [shake] | c:lutz/barrel shock @800,890 s2.2 act:stagger; p:trousers @810,270 s1.15 r8 > @800,270 s1.15 r-8 act:shake
+> 2.4 bazaar2 [shake] | void horror @800,500 s1.4 r-70 > @860,480 s1.4 r-100; c:odo/barrel horror @580,420 s1.7 act:fall; c:lutz/barrel horror @1060,420 s1.7 act:fall
 + lutz shock| Sorry! Sorry, chimney!
 @snd crash rumble
 > 1.1 burst [quake] | p:"CRUNCH" @800,430 s2 r-6
@@ -693,15 +694,15 @@ void soft [cu]| About a wardrobe.
 @bg bazaar2
 @cast odo/barrel flat, void sparkle, lutz/barrel smile
 lutz smile [wide]| Three things! A hat, some trousers, and somebody's *curtain!*
-> 3.8 night | c:odo/barrel flat @640,870 s2 act:walk; c:lutz/barrel smile @960,870 s2 act:walk; p:trousers @800,770 s1.3
+> 3.8 night | c:odo/barrel flat @650,890 s2 act:walk; c:lutz/barrel smile @950,890 s2 act:walk; p:trousers @800,745 s1.35
 + | We shared the trousers. One leg each. It's nine miles home. There's a hill.
 void sparkle [cu sparkle]| I went *so* high. There was a moment when I could see over a *wall*.
-> 3.4 field0 | void smile @1240,720 s.5 r-84; c:odo/barrel flat @560,860 s1.3 act:walk; c:lutz/barrel smile @800,860 s1.3 act:walk; p:bowl @690,560 s.8
+> 3.4 field0 | void smile @-620,800 s.55 r-84 > @500,800 s.55 r-86 e:lin; c:odo/barrel flat @20,885 s1.7 has:bowl h.9 pose:hold > @1060,885 s1.7 act:walk e:lin; c:lutz/barrel smile @300,875 s1.7 > @1340,875 s1.7 act:walk e:lin
 + | The carpet followed us home. It said it felt safest near the floor, and that I seemed to spend a lot of time there.
 @bg hall
 @cast hedda flat
 @snd stamp stamp@.5
-> 2.6 hall | p:bowl @800,560 s2; p:"DO_NOT_TOUCH" @800,250 s.8 r-3
+> 2.6 hall | p:bowl @620,620 s1.9; p:"DO_NOT_TOUCH" @620,300 s.7 r-3; c:hedda flat @1230,890 s1.9 flip pose:back@0,cross@.5
 + | Hedda locked the bowl in her office. Then she locked the lock.
 > 2.4 fire | goat flat @800,480 s1.4 > @800,470 s1.8 e:lin
 + | ...I thought it was *wind*.
@@ -723,12 +724,12 @@ credits: [['Letter by', 'Odo Kessling'], ['Kisses by', 'Lutz Amberger'], ['Spell
 script: `
 @bg yard
 @music march
-> 2.6 yard | c:odo soft @500,870 s1.9; p:glove @1130,540 s1.6 act:wave
+> 2.6 yard | c:odo soft @500,890 s1.9 pose:front@0,wave@.45; p:glove @1130,540 s1.6 act:wave
 + | Everywhere I looked, I saw a white glove.
-> 2.2 yard | c:odo sparkle @560,870 s1.9 act:reach; p:glove @1000,560 s1.4
+> 2.2 yard | c:odo sparkle @300,890 s1.9 > @640,890 s1.9 act:walk@0,reach@.55 e:lin d:0-.55; p:glove @1130,560 s1.4 act:wave
 + | Twice it was a glove.
 @snd honk hit@.6
-> 1.7 yard [shake] | c:odo horror @500,870 s1.9 act:run flip; p:swan @1060,600 s1.7 act:flap
+> 1.7 yard [shake] | c:odo horror @1000,890 s1.9 > @-260,890 s1.9 act:run e:lin; p:swan @1560,660 s1.6 > @330,640 s1.6 act:flap e:lin
 + | Once it was a goose.
 @bg cellar
 @music party
@@ -749,7 +750,7 @@ griz shout! [cu fire]| WE'LL *HELP!*
 @op
 @bg cellar
 @music sneak
-> 2.4 cellar | p:letter @800,520 s1.6; c:griz laugh @420,870 s1.7; c:lutz sparkle @1190,870 s1.6; c:anselm smile @1430,870 s1.6; c:odo flat @190,870 s1.5
+> 2.4 cellar | c:odo flat @190,890 s1.75 pose:palmface; c:griz laugh @470,890 s1.65 pose:sidef; p:letter @790,560 s1.6 act:float; c:lutz sparkle @1110,890 s1.75 act:cheer; c:anselm smile @1400,890 s1.65 pose:belly
 @snd creak
 hedda flat~ [xcu]| Your margins are a disgrace.
 @cast odo shock, hedda flat, lutz, griz
@@ -757,27 +758,27 @@ odo shock [two]| Hedda? I thought you'd walked into a wall.
 hedda flat [med]| I *am* the wall. I'm looking for a pencil. I'm not here, and I'm not helping.
 hedda [cu]| If you happen to hear something sensible, it came from the brickwork.
 @snd pen
-> 3 paper | p:letter @800,1100 s1 > @800,480 s2 e:back d:0-.18; p:"I_SAW_YOU_ON_FRIDAY." @800,200 s.66 > s.72 r-2
+> 3 paper | p:letter @860,1100 s1 > @860,490 s2 e:back d:0-.18; p:"I_SAW_YOU_ON_FRIDAY." @860,200 s.66 > s.72 r-2; c:odo soft @250,1060 s2.5 act:write has:crayon
 + odo soft| "I saw you on Friday. You were like..."
-> 1.7 pinkburst | hedda flat @800,440 s1.5
+> 1.7 pinkburst | hedda flat @800,440 s1.5 pose:back face:.85
 + hedda flat| The dawn. Say "the dawn".
-> 1.8 burst | lutz sparkle @800,440 s1.6
+> 1.8 burst | lutz sparkle @800,440 s1.5 pose:spread
 + lutz sparkle!| A very expensive *fish!*
 . .8 [cu:odo]
 @snd pen
 odo think [two]| "I am..."
-> 1.6 pinkburst | hedda think @800,440 s1.5
+> 1.6 pinkburst | hedda think @800,440 s1.5 pose:chin face:-.7
 + hedda think| "Sincere".
-> 2.2 burst | griz grin @800,440 s1.6
+> 2.2 burst | griz grin @800,440 s1.5 pose:up2
 + griz grin!| "Not wearing trousers at the moment!"
 odo flat [cu]| Why would I say *that?*
 griz smug [cu]| It's *honest*.
 @snd pen
-> 2.6 sparkle | odo sparkle @800,440 s1.6
+> 2.6 sparkle | odo sparkle @800,440 s1.6 pose:clasp
 + odo sparkle| "If you let me, I would..."
-> 1.4 pinkburst | hedda flat @800,440 s1.5
+> 1.4 pinkburst | hedda flat @800,440 s1.5 pose:pointup face:.6
 + hedda flat| "Write again."
-> 2.4 fire | griz shout @500,440 s1.4; lutz grin @1100,440 s1.4
+> 2.4 fire | griz shout @480,440 s1.35 pose:fists2; lutz grin @1130,440 s1.4 pose:guard flip
 + griz shout!| "EAT AN ENTIRE SWAN TO IMPRESS YOU!"
 @cast odo flat, hedda flat, lutz grin, griz laugh, anselm smile
 anselm smile [med]| And always finish with something from the heart.
@@ -794,7 +795,7 @@ anselm smile [cu]| Nobody at *all*.
 @snd dun
 @bg hall
 @music march
-> 3.6 hall [zoom:1.15] | vorn neutral @800,430 s1.3; p:letter @1190,620 s1
+> 3.6 hall [zoom:1.15] | vorn neutral @800,430 s1.3 has:letter h1.7 pose:hold
 + | Ever since the war, every letter to Celestara gets checked for secrets.
 @cast vorn
 | It's checked by the Headmaster. At breakfast. *Out loud.*
@@ -814,15 +815,15 @@ vorn shout! [cu]| "I SAW YOU ON FRIDAY. YOU WERE LIKE..."
 vorn shout! [cu lines]| "...A VERY EXPENSIVE *FISH!*"
 > 1.8 hall [zoom:1.4] |
 + year shock| *Oooooooh.*
-> 1.8 gloom | c:odo cry @800,870 s2.4 > @800,1060 s2.4
+> 1.8 gloom | c:odo cry @800,900 s2.4 > @800,1330 s2.4 e:in pose:cheeks
 vorn shout! [med]| "I AM NOT WEARING TROUSERS AT THE MOMENT."
-> 2 hall | griz smug @800,450 s1.4
+> 2 hall | griz smug @800,450 s1.4 pose:thumb
 + griz smug~| That's *strong*, that is.
 @cast vorn shout, hedda flat, lutz smile
 hedda flat [cu]| It was going to say "sincere".
 vorn shout! [cu fire]| "IF YOU LET ME, I WOULD EAT AN ENTIRE *SWAN* TO IMPRESS YOU!"
 > 2 spot | p:swan @800,520 s2.2; p:"!?" @1070,220 s1.1 r8
-> 3 hall [pan:d] | c:odo horror @800,880 s1.1
+> 3 hall [pan:d] | c:odo horror @800,880 s1.45 act:cower; p:table @800,672 s1.35
 + | I went under the table. Four hundred people looked under the table.
 vorn cry [cu rain]| "PLEASE... *SEND MONEY.*"
 vorn cry! [med rain]| "YOURS FOR EVER, ODO KESSLING. KISS. KISS. KISS."
@@ -841,7 +842,7 @@ vorn cry [med]| THAT IS THE BRAVEST THING I HAVE EVER READ.
 vorn cry! [cu]| HE GIVES AWAY HIS POSITION IN THE FIRST *LINE!*
 vorn shout! [cu]| SEND IT! SEND IT WITH AN *ESCORT!*
 @snd cheer
-> 2.4 burst [quake] | c:odo blank @800,860 s2.2; p:cup @330,1100 s1 > @330,380 s1.8 act:wave e:back d:0-.2; p:cup @1270,1100 s1 > @1270,400 s1.8 act:wave e:back d:.05-.25; p:mug @110,1100 s1 > @110,560 s1.6 act:wave e:back d:.1-.3; p:mug @1490,1100 s1 > @1490,560 s1.6 act:wave e:back d:.12-.32
+> 2.4 burst [quake] | c:odo blank @800,890 s2.1 act:look; p:cup @330,1100 s1 > @330,380 s1.8 act:wave e:back d:0-.2; p:cup @1270,1100 s1 > @1270,400 s1.8 act:wave e:back d:.05-.25; p:mug @110,1100 s1 > @110,560 s1.6 act:wave e:back d:.1-.3; p:mug @1490,1100 s1 > @1490,560 s1.6 act:wave e:back d:.12-.32
 + year shout!| KETTLE! KETTLE! KETTLE!
 !! odo blank | THEY KNOW ABOUT KETTLE
 @snd flap flap@.4
@@ -850,7 +851,7 @@ vorn shout! [cu]| SEND IT! SEND IT WITH AN *ESCORT!*
 @bg roof
 @music night
 @cast odo soft, lutz
-> 3.6 roof | c:odo soft @700,880 s1.4; c:lutz neutral @930,880 s1.4
+> 3.6 roof | c:odo soft @690,880 s1.6 act:sit; c:lutz neutral @960,880 s1.6 act:sit pose:cheeks
 + | For three nights I sat on the roof, and waited for a pigeon.
 lutz think [two]| What if she says no?
 odo soft [med]| Then I'll have a letter from her.
@@ -865,19 +866,19 @@ odo blank [cu]| I hadn't got that far.
 pigeon flat [two]| For a Mr *Kettling*. At the brown school.
 @music waltz
 @snd harp
-> 4.6 pinkburst | sere smile @1130,440 s1.3; p:letter @460,430 s2 r-6 act:float
+> 4.6 pinkburst | sere smile @1100,440 s1.35 pose:front@0,chest@.3,wave@.75; p:letter @460,430 s2 r-6 act:float
 + letter smile| Dear Mr Kettling. Thank you for your estimate.
 + letter smile| I read *all* of it, which I'm told is unusual.
 
 . 1 doki [cu:odo sparkle]
-> 5 sparkle | sere think @460,440 s1.3; p:trousers @1130,430 s1.5 act:float
+> 5 sparkle | sere think @460,440 s1.35 pose:chin; p:trousers @1130,430 s1.5 act:float
 + letter soft| I was interested to learn that you are not wearing trousers at the moment.
 + letter soft| I hope that this won't affect the work.
-> 3 sparkle | sere smile @800,440 s1.5
+> 3 sparkle | sere smile @800,440 s1.5 pose:clasp@0,wave@.45
 + letter smile| Please proceed. Serelune, H.S.A.
 @snd shing doki@.3
 !! odo sparkle, lutz sparkle | "PLEASE PROCEED"
-> 2.2 roof [shake] | c:odo sparkle @620,870 s2 act:jump; c:lutz laugh @980,870 s2 act:jump
+> 2.2 roof [shake] | c:odo sparkle @620,890 s1.9 act:jump; c:lutz laugh @980,890 s1.9 act:jump
 @cast odo sparkle, hedda flat, lutz
 @music sneak
 odo sparkle! [cu]| She *read* it. She read *all* of it!
@@ -894,7 +895,7 @@ hedda flat [med]| To whoever takes the village.
 @snd doki
 odo think~ [xcu]| With her *hands?*
 @music hero
-> 2.4 fire [zoom:1.5] | odo evil @800,460 s1.5; p:cup @1240,1300 s1 > @1240,480 s1.8 act:float e:back d:0-.3
+> 2.4 fire [zoom:1.5] | odo evil @800,460 s1.4 pose:fists2; p:cup @1240,1300 s1 > @1240,480 s1.8 act:float e:back d:0-.3
 !! odo evil | I'M GOING TO TAKE THAT VILLAGE
 hedda flat [med]| It's a *practical*. It's worth a third of the marks. He didn't even *know* about it.
 lutz smile [two:lutz]| What's a village?

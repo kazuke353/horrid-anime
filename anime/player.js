@@ -2,7 +2,7 @@
 const TV = (() => {
   const $ = (q, r = document) => r.querySelector(q), KEY = 'horrid-anime-1', EPS = window.EPISODES, calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const save = (() => { let d; try { d = JSON.parse(localStorage.getItem(KEY)); } catch (e) { } d = Object.assign({ at: {}, done: {}, mode: 'sub', vol: .8, cc: true, last: 1 }, d); return { d, put() { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) { } } }; })(), D = save.d;
-  const films = {}, film = n => films[n] || (films[n] = Film.compile(EPS[n - 1])); let F = null, t = 0, i = -1, cur = null, nxt = null, playing = false, raf = 0, last = 0, fired = 0, song = null, wait = null, W = 0, hideAt = 0, started = false, ui = 0, prep = 0;
+  const films = {}, voiced = n => !!(EPS[n - 1] && EPS[n - 1].voice), dubs = {}, here = n => D.mode === 'dub' && !!dubs[n], film = n => { const k = here(n) ? n + 'd' : n; return films[k] || (films[k] = Film.compile(EPS[n - 1], here(n))); }; let F = null, t = 0, i = -1, cur = null, nxt = null, playing = false, raf = 0, last = 0, fired = 0, song = null, wait = null, W = 0, hideAt = 0, started = false, ui = 0, prep = 0;
   const E = {}; const ICON = { play: 'M8,5 L27,16 L8,27Z', pause: 'M8,5 h6 v22 h-6Z M18,5 h6 v22 h-6Z', back: 'M15,6 L4,16 L15,26Z M27,6 L16,16 L27,26Z', fwd: 'M5,6 L16,16 L5,26Z M17,6 L28,16 L17,26Z', next: 'M5,5 L20,16 L5,27Z M22,5 h5 v22 h-5Z', full: 'M4,4 h9 v4 H8 v5 H4Z M19,4 h9 v9 h-4 V8 h-5Z M4,19 h4 v5 h5 v4 H4Z M24,19 h4 v9 h-9 v-4 h5Z', vol: 'M4,12 h6 l8,-7 v22 l-8,-7 h-6Z M21,10 c5,3 5,9 0,12Z', mute: 'M4,12 h6 l8,-7 v22 l-8,-7 h-6Z M21,12 l3,-2 l3,4 l3,-4 l2,2 l-3,4 l3,4 l-2,2 l-3,-4 l-3,4 l-3,-2 l4,-4Z' }, ic = k => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="${ICON[k]}" fill="currentColor"/></svg>`;
   const mmss = s => `${s / 60 | 0}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
@@ -28,8 +28,14 @@ const TV = (() => {
   const shelf = s => { document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.s === s)); document.querySelectorAll('.list li').forEach(l => l.hidden = +l.dataset.s !== s); E.about.textContent = ABOUT[s]; };
   /* little stills for the shelf, painted when somebody scrolls to them */
   function thumbs() { const io = new IntersectionObserver(l => l.forEach(x => { if (!x.isIntersecting) return; io.unobserve(x.target); const e = EPS[x.target.dataset.th - 1], f = Film.compile({ n: 0, title: '', script: '> 2 ' + e.thumb }), w = x.target.clientWidth || 300, idle = window.requestIdleCallback || (g => setTimeout(g, 60)); idle(() => { const M = Film.mount(f.shots[0], x.target, w); Film.paint(M, .9, true); }, { timeout: 900 }); }), { rootMargin: '200px' }); document.querySelectorAll('.th').forEach(x => io.observe(x)); }
-  const look = () => { E.sub.setAttribute('aria-pressed', D.mode === 'sub'); E.dub.setAttribute('aria-pressed', D.mode === 'dub'); E.cc.setAttribute('aria-pressed', D.cc); E.mute.innerHTML = ic(D.mute || !D.vol ? 'mute' : 'vol'); E.play.innerHTML = ic(playing ? 'pause' : 'play'); E.tip.textContent = D.mode === 'dub' ? (Air.canDub || !started ? 'Dub: your own browser reads out the English. It has never acted before.' : 'Your browser has no English voices, so everyone is still speaking Veyrholtish.') : 'Sub: everyone speaks Veyrholtish, a language with no recorded grammar. Read the bottom.'; };
-  const mode = m => { D.mode = m; save.put(); Air.hush(); wait = null; look(); };
+  const look = () => { E.sub.setAttribute('aria-pressed', D.mode === 'sub'); E.dub.setAttribute('aria-pressed', D.mode === 'dub'); E.cc.setAttribute('aria-pressed', D.cc); E.mute.innerHTML = ic(D.mute || !D.vol ? 'mute' : 'vol'); E.play.innerHTML = ic(playing ? 'pause' : 'play'); E.tip.textContent = D.mode === 'dub' ? voiced(F ? F.ep.n : 1) ? 'Dub: this one has a recorded cast. They are all the same small computer, and it was paid in electricity.' : (Air.canDub || !started ? 'Dub: your own browser reads out the English. It has never acted before.' : 'Your browser has no English voices, so everyone is still speaking Veyrholtish.') : 'Sub: everyone speaks Veyrholtish, a language with no recorded grammar. Read the bottom.'; };
+  const mode = m => { D.mode = m; save.put(); Air.hush(); wait = null; look(); recast(); };
+  /* The dub runs to its own clock. When the actors arrive, or leave, carry on from the same moment of the same shot. */
+  function recast() {
+    if (!F) return; const n = F.ep.n; if (D.mode === 'dub' && voiced(n) && !dubs[n]) { Air.bring(n).then(ok => { if (ok) { dubs[n] = true; if (F.ep.n === n) recast(); } }); return; }
+    const G = film(n); if (G === F) return; const s = F.shots[i], g = G.shots[i], u = t - s.t0, q = s.cues.find(c => u >= c.at && u < c.at + c.dur), w = q && g.cues[s.cues.indexOf(q)]; F = G; marks(); seek(w ? g.t0 + Math.max(0, w.at - .02) : g.t0 + Film.clamp(u / s.dur, 0, .98) * g.dur, true);
+  }
+  const marks = () => { $('.marks', E.seek).innerHTML = F.marks.map(m => `<b style="left:${(m.t / F.dur * 100).toFixed(2)}%"></b>`).join(''); };
   const wake = () => { hideAt = performance.now() + 2600; E.tv.classList.remove('idle'); };
   function size() { const w = E.screen.clientWidth; if (!w || Math.abs(w - W) < 1) return; W = w; E.screen.style.setProperty('--k', w / 1600); if (F) show(i, true); }
   /* An iPhone never gives a web page the whole screen. So the television climbs on top of the page, and lies on its side if the phone is upright. */
@@ -40,14 +46,14 @@ const TV = (() => {
 
   /* ----------------------------------------------------------- playing */
   function load(n, at) {
-    if (playing) pause(); F = film(n); D.last = n; save.put(); t = 0; i = -1; const e = F.ep; E.epn.textContent = NAME[e.s || 1] + ', episode ' + (e.k || n); shelf(e.s || 1); E.ept.innerHTML = Film.html(e.title); E.eps.innerHTML = Film.html(e.about); document.querySelectorAll('.list button').forEach(b => b.classList.toggle('on', +b.dataset.n === n)); $('.marks', E.seek).innerHTML = F.marks.map(m => `<b style="left:${(m.t / F.dur * 100).toFixed(2)}%"></b>`).join('');
-    const p = at ?? D.at[n] ?? 0; E.big.hidden = false; seek(p > F.dur - 20 ? 0 : p); progress();
+    if (playing) pause(); F = film(n); D.last = n; save.put(); t = 0; i = -1; const e = F.ep; E.epn.textContent = NAME[e.s || 1] + ', episode ' + (e.k || n); shelf(e.s || 1); E.ept.innerHTML = Film.html(e.title); E.eps.innerHTML = Film.html(e.about); document.querySelectorAll('.list button').forEach(b => b.classList.toggle('on', +b.dataset.n === n)); marks();
+    const p = at ?? D.at[n] ?? 0; E.big.hidden = false; seek(p > F.dur - 20 ? 0 : p); progress(); look(); recast();
   }
-  const progress = () => document.querySelectorAll('.list button').forEach(b => { const n = +b.dataset.n; b.querySelector('.pg').style.width = D.done[n] ? '100%' : D.at[n] && films[n] ? D.at[n] / films[n].dur * 100 + '%' : D.at[n] ? '30%' : 0; b.classList.toggle('seen', !!D.done[n]); });
+  const progress = () => document.querySelectorAll('.list button').forEach(b => { const n = +b.dataset.n; b.querySelector('.pg').style.width = D.done[n] ? '100%' : D.at[n] && (films[n + 'd'] || films[n]) ? D.at[n] / (films[n + 'd'] || films[n]).dur * 100 + '%' : D.at[n] ? '30%' : 0; b.classList.toggle('seen', !!D.done[n]); });
   const find = x => { let a = 0, b = F.shots.length - 1; while (a < b) { const m = (a + b + 1) >> 1; F.shots[m].t0 <= x ? a = m : b = m - 1; } return a; };
   function show(k, force) {
     clearTimeout(prep); if (k !== i || force || !cur) { if (cur) Film.unmount(cur); if (nxt && nxt.k === k && !force) { cur = nxt.M; cur.root.style.visibility = ''; nxt = null; } else { if (nxt) { Film.unmount(nxt.M); nxt = null; } cur = Film.mount(F.shots[k], E.stage, W); } i = k; }
-    const s = F.shots[k]; if (playing) { Sound.music(songAt(t) ? null : s.music); prep = setTimeout(() => { if (!nxt && i === k && F.shots[k + 1]) { const M = Film.mount(F.shots[k + 1], E.stage, W); M.root.style.visibility = 'hidden'; nxt = { k: k + 1, M }; Film.paint(M, 0, calm); } }, 140); } Film.paint(cur, Math.max(0, t - s.t0), calm); trans(s, t - s.t0);
+    const s = F.shots[k]; if (playing) { Sound.music(songAt(t) ? null : s.music); prep = setTimeout(() => { if (!nxt && i === k && F.shots[k + 1]) { const M = Film.mount(F.shots[k + 1], E.stage, W); M.root.style.visibility = 'hidden'; nxt = { k: k + 1, M }; Film.paint(M, 0, calm); } }, 140); [k, k + 1, k + 2].forEach(q => F.shots[q] && F.shots[q].cues.forEach(c => c.take && Air.unpack(c.take))); } Film.paint(cur, Math.max(0, t - s.t0), calm); trans(s, t - s.t0);
   }
   const trans = (s, u) => { E.stage.style.opacity = s.trans === 'fade' ? Film.clamp(u / .5, 0, 1) : 1; E.screen.classList.toggle('white', s.trans === 'white' && u < .3); };
   const songAt = x => F.songs.find(s => x >= s.t0 && x < s.t1 - .05);
@@ -59,7 +65,8 @@ const TV = (() => {
   const CROWD = /^(crowd|elves|village|year|court|kings)$/;
   function say(c, s) {
     if (c.who === 'swans') return Air.fx('honk'); const g = songAt(t); if (g && !g.ins) return; Air.duck(true); clearTimeout(say.h); say.h = setTimeout(() => Air.duck(false), c.plan.len * 1000 + 250);
-    if (D.mode === 'dub' && !D.mute) { const key = {}, est = Air.dub(c.who, c.mood, c.mode, Film.plain(c.text), () => { if (wait === key) { wait = null; Air.duck(false); } }); if (est) { key.rate = Film.clamp((c.dur - .06) / est, .5, 1); clearTimeout(say.h); key.at = s.t0 + c.at + c.dur - .06; key.since = performance.now(); key.max = 1500 + c.dur * 2200; wait = key; return; } }
+    if (c.take) { Air.act(c.take, Math.max(0, t - s.t0 - c.at)); return; }
+    if (D.mode === 'dub' && !D.mute && !here(F.ep.n)) { const key = {}, est = Air.dub(c.who, c.mood, c.mode, Film.plain(c.text), () => { if (wait === key) { wait = null; Air.duck(false); } }); if (est) { key.rate = Film.clamp((c.dur - .06) / est, .5, 1); clearTimeout(say.h); key.at = s.t0 + c.at + c.dur - .06; key.since = performance.now(); key.max = 1500 + c.dur * 2200; wait = key; return; } }
     (c.all || [c.who]).forEach((id, k) => CROWD.test(id) ? Air.crowd(c.mood || 'laugh', c.mode, c.plan) : Air.speak(id, c.mood || Cast.info(id).def, c.mode, c.plan, k * .03));
   }
   const cueAt = u => { const s = F.shots[i]; let q = null; s.cues.forEach(c => { if (u >= c.at - .02 && u < c.at + c.dur + .12) q = c; }); return q; };
@@ -77,7 +84,7 @@ const TV = (() => {
   async function play() { if (playing) return; if (t >= F.dur - .1) t = 0; started = true; playing = true; E.big.hidden = true; E.tv.classList.add('on'); Air.setup(); Air.volume(D.mute ? 0 : D.vol); try { await Promise.race([Air.resume(), new Promise(r => setTimeout(r, 400))]); } catch (e) { } if (!playing) return; last = performance.now(); song = null; const s = F.shots[i]; Sound.music(songAt(t) ? null : s.music); show(i); wake(); look(); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); }
   function pause() { playing = false; cancelAnimationFrame(raf); clearTimeout(prep); Air.hush(); Air.stopSong(); song = null; wait = null; setTimeout(() => { if (!playing) Air.pause(); }, 60); E.big.hidden = false; E.tv.classList.remove('idle'); look(); save.put(); }
   const toggle = () => playing ? pause() : play();
-  function seek(x) { t = Film.clamp(x, 0, F.dur - .05); Air.hush(); wait = null; song = null; if (playing) Air.stopSong(); const k = find(t); const s = F.shots[k]; show(k, k !== i); fired = 0; if (s.ev || s.cues) { const u = t - s.t0; s.ev = null; const all = [...s.snd.map(q => q.at || 0), ...s.cues.map(c => c.at)].sort((a, b) => a - b); fired = all.filter(a => a < u - .05).length; } Film.paint(cur, t - s.t0, calm); subs(); hud(); }
+  function seek(x, force) { t = Film.clamp(x, 0, F.dur - .05); Air.hush(); wait = null; song = null; if (playing) Air.stopSong(); const k = find(t); const s = F.shots[k]; show(k, force || k !== i); fired = 0; if (s.ev || s.cues) { const u = t - s.t0; s.ev = null; const all = [...s.snd.map(q => q.at || 0), ...s.cues.map(c => c.at)].sort((a, b) => a - b); fired = all.filter(a => a < u - .05).length; } Film.paint(cur, t - s.t0, calm); subs(); hud(); }
   function go(d) { const n = F.ep.n + d; if (!EPS[n - 1]) return; load(n, 0); play(); }
   return { start() { build(); size(); let n = Film.clamp(D.last || 1, 1, EPS.length); if (D.done[n] && !D.at[n] && EPS[n]) n++; load(n); wake(); }, load, play, pause, seek, film, get t() { return t; }, get F() { return F; }, get shot() { return i; } };
 })();

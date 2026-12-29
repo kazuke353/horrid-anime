@@ -71,7 +71,7 @@ const Air = (() => {
     });
     const rate = (voice(id).r || 1) * ((MD[mood] || {}).r || 1), nat = w * .142 / rate, len = Math.max(.25, dur * .9), k = (nat > len ? len / w : .142 / rate); out.forEach(s => { s.t *= k; s.d *= k; }); out.len = w * k; return out;
   }
-  const open = (p, t) => { if (!p || t < 0 || t > p.len) return 0; for (const s of p) if (t >= s.t && t < s.t + s.d) { const u = (t - s.t) / s.d; return u < .14 ? 1 : u < .66 ? (/[ui]/.test(s.v) ? 1 : 2) : u < .88 ? 1 : 0; } return 0; };
+  const open = (p, t) => { if (!p || t < 0 || t > p.len) return 0; if (p.env) return +p.env[t * 24 | 0] || 0; for (const s of p) if (t >= s.t && t < s.t + s.d) { const u = (t - s.t) / s.d; return u < .14 ? 1 : u < .66 ? (/[ui]/.test(s.v) ? 1 : 2) : u < .88 ? 1 : 0; } return 0; };
 
   let live = [];
   const hush = () => { if (!vb) return; const t = R.ctx.currentTime; live.forEach(l => { try { l.g.gain.cancelScheduledValues(t); l.g.gain.setTargetAtTime(0, t, .02); l.s.forEach(o => o.stop(t + .15)); } catch (e) { } }); live = []; };
@@ -221,12 +221,21 @@ const Air = (() => {
   })());
   /* capitals are for shouting, and a computer reads them out one at a time */
   const calm = t => (t = t.replace(/[*™]/g, ''), /[a-z]/.test(t) ? t : t.toLowerCase().replace(/^\W*[a-z]|[.!?]\s+[a-z]|\bi\b/g, w => w.toUpperCase())).replace(/[A-Z][A-Z']{2,}/g, w => w[0] + w.slice(1).toLowerCase());
+  /* Some episodes have a recorded cast. The takes are small mp3s in a script, because a page opened from a folder may not fetch anything. */
+  const casts = {}, coming = {}, ready = new Map();
+  const cast = (n, rows) => { casts[n] = new Map(rows.map(([k, len, env, b]) => [k, { len, env, b }])); };
+  const take = (n, who, mode, text) => casts[n] && casts[n].get(who + '|' + (mode || '') + '|' + text);
+  const bring = n => casts[n] ? Promise.resolve(true) : coming[n] || (coming[n] = new Promise(r => { const s = document.createElement('script'); s.src = 'anime/voice/ep-' + String(n).padStart(2, '0') + '.js'; s.onload = () => r(!!casts[n]); s.onerror = () => { delete coming[n]; s.remove(); r(false); }; document.head.append(s); }));
+  /* unpacked a moment before it is needed, and thrown away after */
+  const unpack = k => { if (!setup()) return Promise.resolve(null); let p = ready.get(k); if (!p) { const q = atob(k.b), u = new Uint8Array(q.length); for (let i = 0; i < q.length; i++) u[i] = q.charCodeAt(i); p = new Promise(r => { const d = R.ctx.decodeAudioData(u.buffer, r, () => r(null)); if (d && d.catch) d.catch(() => r(null)); }); ready.set(k, p); if (ready.size > 16) ready.delete(ready.keys().next().value); } return p; };
+  let turn = 0;
+  const act = (k, late = 0) => { const mine = turn, a = performance.now(); return unpack(k).then(b => { if (!b || mine !== turn) return false; const c = R.ctx, s = c.createBufferSource(), g = c.createGain(), d = Math.max(0, late + (performance.now() - a) / 1000 - .05); if (d > b.duration - .05) return false; g.gain.value = VOICE; s.buffer = b; s.connect(g).connect(vb); s.start(c.currentTime + .005, d); live.push({ g, s: [s] }); if (live.length > 14) live.shift(); return true; }); }, VOICE = 2.1;
   let pace = 13;
   function dub(id, mood, mode, text, then) {
     if (!say || !pool.length) return 0; try { say.cancel(); } catch (e) { } const V = voice(id), t = calm(text), M = MD[mood] || {}, u = utter = new SpeechSynthesisUtterance(t);
     u.voice = actor(id); u.lang = u.voice.lang; u.pitch = Math.max(.1, Math.min(2, (SHE.includes(id) ? V.f / 215 : V.f / 145) * (M.p || 1))); u.rate = Math.min(1.6, 1.2 * (V.r || 1) * (M.r || 1)); u.volume = Math.min(1, (mode === '~' ? .7 : 1.15) * loud);
     const t0 = performance.now(); let done = false; u.onend = () => { const s = (performance.now() - t0) / 1000; if (!done && s > .4 && t.length > 12) pace = Math.max(6, Math.min(24, pace * .7 + t.length / s * .3)); fin(); }; const fin = () => { if (!done) { done = true; then(); } }; u.onerror = fin; say.speak(u); return Math.max(.7, t.length / pace);
   }
-  return { has: n => !!(FXS[n] || Sound[n]), setup, plan, open, speak, crowd, hush() { hush(); if (say && utter) { utter = null; try { say.cancel(); } catch (e) { } } }, song, stopSong, SONGS, fx, dub, get canDub() { return pool.length > 0; }, actor, calm, voice, VO,
+  return { has: n => !!(FXS[n] || Sound[n]), setup, plan, open, speak, crowd, cast, take, bring, unpack, act, hush() { turn++; hush(); if (say && utter) { utter = null; try { say.cancel(); } catch (e) { } } }, song, stopSong, SONGS, fx, dub, get canDub() { return pool.length > 0; }, actor, calm, voice, VO,
     duck(v) { if (vb) R.mus.gain.setTargetAtTime(v ? .17 : .3, R.ctx.currentTime, .12); }, volume(v) { loud = v; if (setup()) R.out.gain.setTargetAtTime(v * .62, R.ctx.currentTime, .02); }, pause() { if (R.ctx) R.ctx.suspend(); if (say && utter) say.pause(); }, resume() { setup(); if (say && utter) say.resume(); return R.ctx ? R.ctx.resume() : Promise.resolve(); }, all(v) { song.all = v; }, get sb() { return sb; } };
 })();

@@ -8,7 +8,7 @@ script: `
 @bg study
 @music -
 @cast crake flat, odo flat, lutz flat
-> 3.4 study | c:crake flat @800,860 s1.8; p:broom @960,640 s.8 r8
+> 3.4 study | c:crake flat @800,890 s1.8; p:broom @960,640 s.8 r8
 + | She swept up the cup herself. It took her a long time.
 crake flat [med]| Sit down.
 odo think [cu]| You said that you don't have people *in*.
@@ -41,9 +41,9 @@ ottilie smug [cu]| Oh, go *on*, then.
 odo think [cu]| *Some day*.
 crake flat [cu]| All *one word*, dear.
 @tone sepia
-> 4.6 field | c:pim smile @400,860 s1.6; c:derek smile @620,860 s1.6; p:teapot @830,700 s.8; c:mayor sleepy @1040,860 s1.7
+> 4.6 field | c:pim smile @400,890 s1.6; c:derek smile @620,890 s1.6; p:teapot @830,700 s.8; c:mayor sleepy @1040,890 s1.7
 + crake flat| Nobody worked. Nothing was *due*. You did all the things you'd been meaning to do.
-> 4 village | c:granny smile @500,860 s1.6; c:baker sparkle @800,860 s1.7; p:lute @1000,640 s.7
+> 4 village | c:granny smile @500,890 s1.6; c:baker sparkle @800,890 s1.7; p:lute @1000,640 s.7
 + crake flat| People learnt the *lute*. They wrote to their *mothers*. They said sorry.
 > 3.6 night [zoom:1.3] | lull soft @800,440 s1
 + lull sleepy~| Is it *me* tonight? Oh, *good*.
@@ -52,7 +52,7 @@ crake flat [cu]| All *one word*, dear.
 > 5 hours | ottilie grin @620,450 s1.3; p:%A_RAINY_DAY @1050,560 s.8; p:%ONE_FINE_DAY @1240,560 s.8; p:%PAY_DAY @1430,560 s.8; p:cards @330,680 s1
 + crake flat| I'd been winning since midnight. I'd won a rainy day, and three birthdays, and most of *August*.
 @cast ottilie grin, grackle smile
-> 3.4 hours [zoom:1.2] | c:umber think @330,860 s1.7; ottilie smug @1000,450 s1.3
+> 3.4 hours [zoom:1.2] | c:umber think @330,890 s1.7; ottilie smug @1000,450 s1.3
 + umber think| Ottilie? We're off home. Come *on*.
 ottilie smug [cu]| One more hand. And then I'll *stop*.
 . 1.2 [xcu:grackle smile]
@@ -85,9 +85,9 @@ ottilie smug [cu]| Someday. I shan't need a day *off*.
 @bg hall2
 @music sad
 @cast ottilie blank, umber smile, granny smile
-> 3.6 hall2 | c:ottilie blank @800,860 s1.9; c:umber smile @400,860 s1.6; c:pim smile @1200,860 s1.6
+> 3.6 hall2 | c:ottilie blank @800,890 s1.9; c:umber smile @400,890 s1.6; c:pim smile @1200,890 s1.6
 + crake flat| In the morning it was Monday. Nobody had noticed. They'd just got a little more *tired*.
-> 3 void | c:ottilie blank @800,870 s2.2
+> 3 void | c:ottilie blank @800,890 s2.05
 + crake flat| Only one other person knew. He'd taught me to play. So it was his fault *too*.
 @music -
 > 5.4 void | ottilie blank @800,440 s1.5
@@ -115,7 +115,7 @@ odo blank~ [cu gray]| I said it back to her.
 @eye ottilie smug, crake flat
 @bg corridor
 @music tick
-> 5 corridor | c:pell think @500,860 s1.6; c:vorn blank @1090,900 s1.6; p:meter @640,640 s.7
+> 5 corridor | c:pell think @500,890 s1.6; c:vorn blank @1090,890 s1.55; p:meter @640,640 s.7
 + | Miss Pell had found it. It was in the corridor outside the boiler room, and it hadn't been there before the *summer*.
 pell think [med]| *That's* your leak.
 @cast vorn blank, pell flat, crake flat, odo think
@@ -144,7 +144,7 @@ hedda flat [med]| I don't believe in it. But there's a column in my timetable wi
 hedda evil [cu gloom]| And I've *paid* for that column.
 phil flat [med]| I've got seven thousand blank pages. I should like to know if I was *happy*.
 anselm smile [cu]| Plim goes where it's lowest.
-> 3 cellar | c:norbert smile @800,870 s2.1 o.45
+> 3 cellar | c:norbert smile @800,890 s2.05 o.45
 + norbert smile| I'll come. I don't think I'll take up much *room*.
 @snd knock
 @cast cassian smile, odo shock, griz flat
@@ -158,7 +158,7 @@ cassian sparkle~ [cu sparkle]| I'm not *asleep*, Odo.
 @bg landedn
 @music waltz
 @cast sere soft, odo soft
-> 5 landedn | c:sere soft @680,860 s1.8 o.3; c:odo soft @1080,860 s1.8 flip
+> 5 landedn | c:sere soft @680,890 s1.8 o.3; c:odo soft @1080,890 s1.8 flip
 + | I went to say goodbye. I could see all of Celestara through her. It had its lamps on.
 sere soft [med]| Where are you going, Mr Kettle?
 odo soft [cu]| To get you something.
@@ -181,10 +181,10 @@ sere smile [cu]| What a *nice* word.
 @bg corridor
 @music hero
 @snd rumble
-> 4.6 corridor [shake] | vorn shout @800,480 s1.15; c:pell flat @1300,860 s1.5
+> 4.6 corridor [shake] | vorn shout @800,480 s1.15; c:pell flat @1300,890 s1.5
 + vorn shout!| I DON'T FIT! I'LL HOLD THE *DOOR!* I'LL HOLD IT UNTIL I *RUST!*
 pell flat [cu]| In this damp? About a *week*.
-> 4.4 corridor | c:griz grin @200,860 s1.5; c:anselm smile @380,860 s1.5; c:hedda flat @550,860 s1.5; c:norbert smile @700,860 s1.4 o.35; c:lutz flat @1060,860 s1.5; c:cassian smile @1230,860 s1.5; c:phil flat @1400,860 s1.5; c:odo flat @870,860 s1.5
+> 4.4 corridor | c:griz grin @200,890 s1.5; c:anselm smile @380,890 s1.5; c:hedda flat @550,890 s1.5; c:norbert smile @700,890 s1.4 o.35; c:lutz flat @1060,890 s1.5; c:cassian smile @1230,890 s1.5; c:phil flat @1400,890 s1.5; c:odo flat @870,890 s1.5
 + | So there we were. A fighter who doesn't fight. A priest. A lawyer.
 + | A man who'd lost a hundred and forty *years*, and a man you could see *through*.
 @cast crake flat, odo think
@@ -200,14 +200,14 @@ crake flat [cu gray]| Hold my *cup*.
 next: `
 > 2.6 gap | c:odo horror @500,300 s1.4 > @560,640 s1.4 r-40 act:fall; c:cassian sparkle @1040,240 s1.4 > @1080,600 s1.4 r40 act:fall
 + cassian sparkle!| I DON'T KNOW WHERE WE *ARE!*
-> 2.4 gap [shake] | c:hedda horror @800,870 s2; p:sock @500,400 s1.2; p:sock @1100,400 s1.2
+> 2.4 gap [shake] | c:hedda horror @800,890 s2; p:sock @500,400 s1.2; p:sock @1100,400 s1.2
 + hedda horror!| They're all *PAIRS!*
 @card Episode 10: The Gap in the Week | Mind it.
 ` });
 
 /* ------------------------------------------------------------------ */
 EPISODES.push({ n: 22, s: 2, k: 10, title: 'The Gap in the Week', about: "Between Monday and Wednesday there's a place where everything goes when you've lost it. It's mostly socks. It's also four o'clock.",
-thumb: 'gap | c:cassian sparkle @480,830 s1.9; c:odo flat @800,850 s1.9; c:hedda horror @1120,840 s1.9; p:sock @1330,430 s1.2',
+thumb: 'gap | c:cassian sparkle @480,890 s1.9; c:odo flat @800,890 s1.9; c:hedda horror @1120,890 s1.9; p:sock @1330,430 s1.2',
 credits: [['Lost weekend', 'Griz Ostermann'], ['Four o\'clock', 'Itself'], ['Left turn', 'Sir Cassian Vale']],
 edbg: 'gap',
 script: `
@@ -221,11 +221,11 @@ script: `
 @music sneak
 @bg gap
 @cast odo flat, hedda think, griz grin, anselm smile
-> 3.6 gap | c:odo flat @330,860 s1.5; c:griz grin @560,860 s1.6; c:hedda blank @800,860 s1.5; c:anselm smile @1040,860 s1.6; c:lutz smile @1270,860 s1.5; p:sock @420,640 s.6 r40; p:sock @920,660 s.6 r-20
+> 3.6 gap | c:odo flat @330,890 s1.5; c:griz grin @560,890 s1.6; c:hedda blank @800,890 s1.5; c:anselm smile @1040,890 s1.6; c:lutz smile @1270,890 s1.5; p:sock @420,640 s.6 r40; p:sock @920,660 s.6 r-20
 + | It was soft. It was all *socks*.
 hedda think [med]| So this is where they *go*.
 . 1.2 [xcu:hedda]
-> 4 gap [zoom:1.1] | p:sock @300,300 s.9; p:sock @440,300 s.9 flip; p:sock @760,360 s.9; p:sock @900,360 s.9 flip; p:sock @1200,280 s.9; p:sock @1340,280 s.9 flip; c:hedda horror @800,880 s1.6
+> 4 gap [zoom:1.1] | p:sock @300,300 s.9; p:sock @440,300 s.9 flip; p:sock @760,360 s.9; p:sock @900,360 s.9 flip; p:sock @1200,280 s.9; p:sock @1340,280 s.9 flip; c:hedda horror @800,890 s1.6
 + hedda horror~| Odo. They're all together. They're all in *twos*.
 griz smile [cu]| Breathe.
 hedda horror! [cu gray]| It's the whole *market*.
@@ -241,11 +241,11 @@ crake flat [cu]| It's where things go when they've been *lost*. It was only ever
 lutz sparkle! [cu]| That's my *SPOON!*
 @cast phil think, odo
 phil think [med]| I say. What are all these little *doors?*
-> 5 corridor [zoom:1.15] | p:"HALF_AN_HOUR" @340,520 s.55; p:"LAST_WEEKEND" @1260,520 s.55; c:griz think @800,860 s1.8
+> 5 corridor [zoom:1.15] | p:"HALF_AN_HOUR" @340,520 s.55; p:"LAST_WEEKEND" @1260,520 s.55; c:griz think @800,890 s1.7
 + anselm smile| Lost *time*, brother. Everybody says, "Where did the time go?" Well. *Here*.
 griz think [cu]| That one's got my *name* on it.
 @snd creak cheer@.2
-> 2.6 cellar [shake] | c:griz laugh @560,860 s1.9 act:cheer; c:vorn drunk @1000,900 s1.7 act:sway; p:swan @1330,760 s1.2 act:flap
+> 2.6 cellar [shake] | c:griz laugh @560,890 s1.58 act:cheer; c:vorn drunk @1000,890 s1.55 act:sway; p:swan @1330,760 s1.2 act:flap
 + griz laugh!| *WAHEEEEY!*
 @snd creak
 . 1.4 [cu:odo blank]
@@ -253,11 +253,11 @@ griz soft [cu]| So *that's* what happened to the piano.
 @bg gap
 @cast norbert blank, odo think, griz think
 @music sad
-> 4.6 gap | c:norbert smile @800,860 s1.9 o.18; c:odo think @1150,860 s1.7 flip
+> 4.6 gap | c:norbert smile @800,890 s1.9 o.18; c:odo think @1150,890 s1.7 flip
 + | Norbert was getting worse. His mouth was moving, and nothing was coming *out*.
 griz think [med]| What's he saying?
 odo think [cu]| I don't know. He's been trying to tell us something all *term*.
-> 2.6 gap [zoom:1.3] | c:norbert smile @800,870 s2.2 o.22; p:"I'M_THE_INS..." @800,300 s.7 o.4
+> 2.6 gap [zoom:1.3] | c:norbert smile @800,890 s2.05 o.22; p:"I'M_THE_INS..." @800,300 s.7 o.4
 . 1.2 crickets [cu:griz think]
 griz think [cu]| Insect?
 odo think [cu]| *Insulation?*
@@ -265,7 +265,7 @@ griz soft [cu]| Poor lad. We'll never *know*.
 @card The First Obstacle | Four o'clock on a Sunday
 @bg parlour
 @music tick
-> 5 parlour | c:pim smile @800,860 s1.9; p:teapot @1010,640 s.8
+> 5 parlour | c:pim smile @800,890 s1.9; p:teapot @1010,640 s.8
 + pim smile| Oh, *lovely*, you've come. Sit down. I'll get the *photographs*.
 @cast odo sleepy, griz sleepy, hedda sleepy, phil sleepy
 | It was a place where it was always four o'clock on a Sunday. It was raining, but not enough to *mention*.
@@ -282,7 +282,7 @@ lutz think [cu]| The what?
 . 1.4 [two:odo blank]
 hedda blank [cu]| It isn't *working* on him. He's got no sense of *time*.
 !! lutz sparkle | HE'S IMMUNE
-> 2.6 parlour | c:lutz grin @1100,860 s1.8 act:walk; c:odo sleepy @840,860 s1.6 r8; c:griz sleepy @600,860 s1.7 r8; c:hedda sleepy @360,860 s1.6 r8; p:ribbon @720,700 s1.6
+> 2.6 parlour | c:lutz grin @1100,890 s1.8 act:walk; c:odo sleepy @800,890 s1.65 act:sway; c:griz sleepy @580,890 s1.6 act:sway; c:hedda sleepy @370,890 s1.65 act:sway; p:ribbon @585,610 s1.9
 + | He tied us all together, and he led us out. He'd stopped for a *biscuit*.
 @bg gap
 @cast lutz smile, odo soft
@@ -294,7 +294,7 @@ lutz think [cu]| Did I? I thought that it was my *aunt's*.
 @bg gap
 @music sneak
 @cast cassian think, odo think, crake flat
-> 4 gap | p:"LEFT" @420,430 s1.1 r-6; p:"RIGHT" @1180,430 s1.1 r6; c:cassian think @800,860 s1.8
+> 4 gap | p:"LEFT" @420,430 s1.1 r-6; p:"RIGHT" @1180,430 s1.1 r6; c:cassian think @800,890 s1.8
 + | The path split in two. And everybody looked at the man with the *Book*.
 cassian smile [med]| Of course. I'll look it up.
 @snd page
@@ -314,17 +314,17 @@ cassian think~ [cu]| Left.
 cassian sparkle! [cu sparkle]| I PICKED *LEFT!*
 @snd cheer
 !! griz sparkle, lutz sparkle, odo sparkle | HE PICKED LEFT
-> 2 burst | c:cassian laugh @800,860 s2.1 act:jump; c:lutz laugh @440,860 s1.8 act:cheer; c:griz laugh @1160,860 s1.9 act:cheer
+> 2 burst | c:cassian laugh @800,890 s1.91 act:jump; c:lutz laugh @440,890 s1.8 act:cheer; c:griz laugh @1160,890 s1.58 act:cheer
 @snd rumble
 @music chase
-> 2.8 chase [quake] | c:cassian laugh @1300,850 s1.5 act:run; c:odo horror @1060,850 s1.5 act:run; c:hedda angry @820,850 s1.5 act:run; p:"BANK_HOLIDAY_TRAFFIC" @330,560 s1.2 act:shake
+> 2.8 chase [quake] | c:cassian laugh @1300,890 s1.5 act:run; c:odo horror @1060,890 s1.5 act:run; c:hedda angry @820,890 s1.5 act:run; p:"BANK_HOLIDAY_TRAFFIC" @800,190 s.85 act:shake
 + cassian laugh!| I WAS *WRONG!* I WAS *COMPLETELY WRONG!*
 hedda angry! [cu lines]| It's a *STAMPEDE!*
-> 2.4 gap [shake] | p:deckchair @200,700 s1 > @1700,600 s1 r300 e:lin; p:parasol @-100,500 s.8 > @1500,400 s.8 r200 e:lin; c:odo horror @1400,850 s1.6 act:run; p:swan @-200,760 s1.2 > @1240,760 s1.2 act:flap e:lin
+> 2.4 gap [shake] | p:deckchair @200,700 s1 > @1700,600 s1 r300 e:lin; p:parasol @-100,500 s.8 > @1500,400 s.8 r200 e:lin; c:odo horror @1400,890 s1.6 act:run; p:swan @-200,760 s1.2 > @1240,760 s1.2 act:flap e:lin
 @bg gap
 @music night
 @cast cassian soft, odo soft
-> 4.6 gap | c:cassian laugh @640,860 s1.8; c:odo soft @1000,860 s1.8; p:sock @640,430 s.7 r20
+> 4.6 gap | c:cassian laugh @640,890 s1.8; c:odo soft @1000,890 s1.8; p:sock @640,430 s.7 r20
 + | We hid behind somebody's *wasted potential*. It was surprisingly big. Cassian couldn't stop *laughing*.
 cassian laugh [cu]| Is it always like *that?*
 odo soft [cu]| That was a good one.
@@ -334,7 +334,7 @@ cassian soft [med]| I've got a *stitch*. It didn't say that I'd get a *stitch*.
 @bg gap
 @music awe
 @cast crake flat, odo think
-> 4.6 gap | c:crake flat @640,860 s1.8; c:odo think @1000,860 s1.7
+> 4.6 gap | c:crake flat @640,890 s1.8; c:odo think @1000,890 s1.7
 + | It was a long way. I walked with Professor Crake. She hadn't said anything for an *hour*.
 crake flat [med]| I ought to tell you something. When we get there, I shan't be able to go in.
 odo think [cu]| Why not?
@@ -354,7 +354,7 @@ crake soft [cu]| Thank you.
 @snd creak
 @bg days
 @music hours
-> 6 days [pan:r] | c:odo shock @400,870 s1.3; c:lutz sparkle @600,870 s1.3; c:hedda shock @800,870 s1.3
+> 6 days [pan:r] | c:odo shock @400,890 s1.3; c:lutz sparkle @600,890 s1.3; c:hedda shock @800,890 s1.3
 + | It was the back of his shop. It went up further than I could *see*.
 @cast odo think, lutz sparkle, hedda flat, phil
 > 6 spot | p:%A_RAINY_DAY @240,440 s1.1; p:%THE_OTHER_DAY @620,440 s1.1; p:%ANY_DAY_NOW @1000,440 s1.1; p:%A_BAD_HAIR_DAY @1380,440 s1.1
@@ -413,7 +413,7 @@ next: `
 
 /* ------------------------------------------------------------------ */
 EPISODES.push({ n: 23, s: 2, k: 11, title: 'One More Hand', about: "The game has one rule. You can leave whenever you're ahead. In six hundred years, nobody has.",
-thumb: 'cards | grackle smile @1130,430 s1.4; c:odo flat @480,870 s2.2; p:two @800,660 s1.1 r-8',
+thumb: 'cards | grackle smile @1130,430 s1.4; c:odo flat @480,890 s2.05; p:two @800,660 s1.1 r-8',
 credits: [['Insert song', '"Leave!" (from season one)'], ['Pair', 'There is such a thing'], ['The chair', 'Empty']],
 edbg: 'alley',
 script: `
@@ -481,7 +481,7 @@ cassian think [cu]| Chosen for *what?*
 cassian sparkle! [cu sparkle]| Oh, that's *MUCH* better!
 @music -
 @cast lutz soft, odo flat, grackle smile
-> 3.4 hours | c:lutz soft @500,860 s1.8; grackle smile @1000,430 s1.1; p:chair @500,780 s1.2
+> 3.4 hours | c:lutz soft @500,890 s1.8; grackle smile @1000,430 s1.1; p:chair @500,780 s1.2
 + | And then I looked round, and Lutz was in the *chair*.
 odo shock [cu]| Lutz. Get *up*.
 lutz soft [cu]| It's my fault, Odo. I want to *fix* it.
@@ -492,7 +492,7 @@ grackle think [cu]| Something you'd *miss*.
 . 1.4 [two:lutz]
 @music sad
 lutz soft [cu]| I've got one really good one. It was a year ago. It was in the evening. I'd been holding it in since *Tuesday*.
-> 4.6 gate [sepia] | c:lutz smile @620,860 s1.9; c:odo sparkle @1040,860 s1.7 flip; p:leaf @300,-60 s.5 > @420,960 r300 e:lin; p:heart @1200,-160 s.5 > @1080,980 r200 e:lin
+> 4.6 gate [sepia] | c:lutz smile @620,890 s1.9; c:odo sparkle @1040,890 s1.7 flip; p:leaf @300,-60 s.5 > @420,960 r300 e:lin; p:heart @1200,-160 s.5 > @1080,980 r200 e:lin
 + lutz soft| It's the day that I met *Odo*.
 !! odo horror | LUTZ NO
 odo shout! [cu]| *DON'T*...
@@ -519,7 +519,7 @@ odo laugh~ [cu]| Second on the left.
 @bg hours
 @music dread
 @cast grackle smile, crake blank, odo cry
-> 4 hours | grackle smile @1080,430 s1.1; c:crake blank @620,860 s1.9; p:chair @400,780 s1.3
+> 4 hours | grackle smile @1080,430 s1.1; c:crake blank @620,890 s1.9; p:chair @400,780 s1.3
 + | Nobody else would sit down. And then I heard a chair move, and it was *hers*.
 @snd creak
 . 1.6 [xcu:crake flat]
@@ -577,7 +577,7 @@ odo flat [cu]| It's the only thing I've ever been any *good* at.
 . 1.4 [xcu:griz cry]
 griz cry~ [cu]| He's *ready*.
 @snd creak
-> 4 hours | c:crake flat @420,860 s1.8; c:odo flat @760,860 s1.8; p:chair @590,780 s1.2; grackle smile @1200,430 s1.1
+> 4 hours | c:crake flat @420,890 s1.8; c:odo flat @760,890 s1.8; p:chair @590,780 s1.2; grackle smile @1200,430 s1.1
 + | I gave her my hand. She took it. It was the *left* one. And she got out of the *chair*.
 @bg hours
 @music hours
@@ -657,8 +657,8 @@ odo smile~ [cu]| No, thank you.
 @snd boom
 @song op 16
 > 1.4 redburst | p:"LEAVE!" @800,440 s.4 r-5 > s2.4 > s2.5 e:back
-> 2.8 hours [shake] | c:odo laugh @1200,860 s1.7 > @1900,860 s1.7 act:run e:in; c:lutz laugh @960,860 s1.7 > @1660,860 s1.7 act:run e:in; c:griz laugh @700,860 s1.7 > @1420,860 s1.7 act:run e:in; c:hedda evil @440,860 s1.6 > @1160,860 s1.6 act:run e:in; c:crake flat @200,860 s1.6 > @920,860 s1.6 act:run e:in
-> 2.6 chase | c:cassian laugh @1300,850 s1.5 act:run; c:crake laugh @1040,850 s1.6 act:run; c:odo laugh @780,850 s1.5 act:run; p:hatbox @780,480 s.7 act:shake; c:anselm laugh @520,850 s1.6 act:run; c:phil laugh @260,850 s1.5 act:run
+> 2.8 hours [shake] | c:odo laugh @1200,890 s1.7 > @1900,890 s1.7 act:run e:in; c:lutz laugh @960,890 s1.7 > @1660,890 s1.7 act:run e:in; c:griz laugh @700,890 s1.7 > @1420,890 s1.7 act:run e:in; c:hedda evil @440,890 s1.6 > @1160,890 s1.6 act:run e:in; c:crake flat @200,890 s1.6 > @920,890 s1.6 act:run e:in
+> 2.6 chase | c:cassian laugh @1300,890 s1.5 act:run; c:crake laugh @1040,890 s1.6 act:run; c:odo laugh @780,890 s1.5 act:run; p:hatbox @780,480 s.7 act:shake; c:anselm laugh @520,890 s1.6 act:run; c:phil laugh @260,890 s1.5 act:run
 > 2.8 hours | p:gambler @330,560 s1.1; p:gambler @800,560 s1.1 act:hop; p:gambler @1270,560 s1.1
 + barman shock| You can *DO* that?
 > 2.6 hours [quake] | p:gambler @200,600 s1 > @1300,600 s1 act:run e:lin; p:gambler @-200,620 s1 > @900,620 s1 act:run e:lin; p:gambler @-600,590 s1 > @500,590 s1 act:run e:lin; p:chair @700,740 s1 r80
@@ -690,7 +690,7 @@ crake smug [cu]| It's *Professor*.
 @music waltz
 @bg landed
 @snd crash@.2 crash@.6
-> 3.4 landed | p:bin @500,740 s1.1 act:hop; p:bin @1100,740 s1.1 act:hop; c:derek smile @800,860 s1.7
+> 3.4 landed | p:bin @500,740 s1.1 act:hop; p:bin @1100,740 s1.1 act:hop; c:derek smile @800,890 s1.7
 + | And the sun came up, and a bird started, and somebody came for the *bins*.
 @cast norbert sparkle, odo laugh, griz laugh
 norbert sparkle! [cu sparkle]| I'm *SOLID!* I was born on a *TUESDAY!* And I'm the *INS*...
@@ -699,7 +699,7 @@ griz laugh! [cu burst]| *HE'S IN!*
 > 4 dorm [zoom:1.4] | p:photo @800,440 s1.15; p:spark @560,250 s.4 > s1 act:pulse
 + | And on the shelf by my bed, in the little gold frame, there was a *hand*.
 @cast sere sparkle, odo soft
-> 4 landed | c:sere sparkle @700,860 s1.9 act:hop; c:odo soft @1080,860 s1.8 flip; p:glove @890,700 s.5
+> 4 landed | c:sere sparkle @700,890 s1.9 act:hop; c:odo soft @1080,890 s1.8 flip; p:glove @890,700 s.5
 + sere sparkle| Mr Kettle! I thanked a door, and it *creaked!*
 . 1.4 [xcu:odo soft]
 odo soft [cu]| Good morning, Your Altitude. I brought you something.
@@ -728,13 +728,13 @@ next: `
 
 /* ------------------------------------------------------------------ */
 EPISODES.push({ n: 24, s: 2, k: 12, title: 'Some Day', about: "Everything that anybody ever said they'd do some day is due today. So is Norbert's sentence. So is the hand.",
-thumb: 'night | lull sleepy @1130,400 s.8; c:odo soft @440,870 s2.1; c:sere sparkle @760,870 s2.1; p:spark @240,250 s1',
+thumb: 'night | lull sleepy @1130,400 s.8; c:odo soft @440,890 s2.05; c:sere sparkle @760,890 s2.05; p:spark @240,250 s1',
 credits: [['Inspector', 'Norbert Quill'], ['Water Board', 'Miss Pell'], ['Left hand', 'Princess Serelune'], ['Right hand', 'Odo Kessling'], ['Day off', 'Yours. You should take it.']],
 edbg: 'balcony',
 script: `
 @bg aisle
 @music waltz
-> 6 aisle | c:cassian smile @800,840 s1.3; c:tongs cry @420,860 s1.4; c:vorn cry @1260,900 s1.5; c:pell smile @230,860 s1.3; c:ione soft @1080,850 s1.2
+> 6 aisle | c:cassian smile @800,890 s1.3; c:tongs cry @420,890 s1.4; c:vorn cry @1260,890 s1.5; c:pell smile @230,890 s1.3; c:ione soft @1080,890 s1.2
 + | It was a beautiful Tuesday. The cake had come. The flowers had come. I'd carried *chairs*.
 @cast odo flat, lutz soft, hedda soft
 lutz soft [cu]| You got the day back. You could've left it *there*.
@@ -745,14 +745,14 @@ odo flat [cu]| *I know*.
 hedda soft~ [cu]| I've taken off my thirty per cent.
 !! odo cry, lutz cry | SHE'S BEING NICE
 @snd harp
-> 5 aisle | c:sere smile @800,870 s1.7; p:leaf @300,-60 s.5 > @420,960 r300 e:lin; p:leaf @1200,-160 s.5 > @1080,980 r200 e:lin
+> 5 aisle | c:sere smile @800,890 s1.7; p:leaf @300,-60 s.5 > @420,960 r300 e:lin; p:leaf @1200,-160 s.5 > @1080,980 r200 e:lin
 + | She came up the path. She was wearing the *shoes*. The red ones. She'd said that she'd have an *occasion*.
 . 2 [xcu:odo cry]
 @op
 @bg aisle
 @music awe
 @cast stag flat, cassian think, sere smile
-> 4 aisle | stag flat @800,430 s1.2; c:cassian think @520,870 s1.6; c:sere smile @1080,870 s1.6
+> 4 aisle | stag flat @800,430 s1.2; c:cassian think @520,890 s1.6; c:sere smile @1080,890 s1.6
 + | The priest had come all the way from The Verdant Expanse™.
 stag flat [med]| hm.
 . 1 crickets [wide]
@@ -778,7 +778,7 @@ cassian smile [cu]| Serelune. Would you mind awfully if I *didn't?*
 . 1.6 [cu:sere think]
 sere smile [cu]| Not at *all*. I did wonder what one *did* with one.
 @snd crash
-> 1.8 aisle | c:tongs horror @800,850 s1.9 > @1000,760 s1.9 r90 act:fall e:in
+> 1.8 aisle | c:tongs horror @800,543 s1.9 > @1000,760 s1.9 r90 act:fall e:in
 @music rise
 @cast cassian sparkle, goat flat
 cassian sparkle! [cu sparkle]| *Catch!*
@@ -794,12 +794,12 @@ cassian blank [cu]| So what happens *now?*
 . 1 [cu:odo think]
 odo grin [cu]| Nobody *knows*.
 @snd rumble
-> 2.4 aisle | c:griz grin @200,860 s1.6 > @560,860 s1.6 act:run; p:barrel @400,760 s1.1 > @760,760 s1.1 r360 e:out
+> 2.4 aisle | c:griz grin @200,890 s1.6 > @560,890 s1.6 act:run; p:barrel @400,760 s1.1 > @760,760 s1.1 r360 e:out
 + griz grin!| *PLUMS!*
 @music party
-> 2.6 burst | c:cassian/barrel laugh @800,860 s2.2 act:jump; c:griz laugh @400,870 s1.8 act:cheer; c:norbert/barrel laugh @1200,870 s1.8 act:cheer
+> 2.6 burst | c:cassian/barrel laugh @800,890 s1.91 act:jump; c:griz laugh @400,890 s1.58 act:cheer; c:norbert/barrel laugh @1200,890 s1.8 act:cheer
 + cassian laugh!| I'M *COLD!* THIS IS *TERRIBLE!* WHERE ARE WE *GOING?*
-> 2 landed | c:cassian/barrel laugh @500,860 s1.6 > @1900,860 s1.6 act:run e:in; c:griz laugh @260,860 s1.7 > @1660,860 s1.7 act:run e:in; c:norbert/barrel laugh @40,860 s1.5 > @1400,860 s1.5 act:run e:in
+> 2 landed | c:cassian/barrel laugh @500,890 s1.6 > @1900,890 s1.6 act:run e:in; c:griz laugh @260,890 s1.7 > @1660,890 s1.7 act:run e:in; c:norbert/barrel laugh @40,890 s1.5 > @1400,890 s1.5 act:run e:in
 @music -
 @bg aisle
 @cast stag flat, odo blank, lutz think, sere smile
@@ -845,7 +845,7 @@ crake flat [cu]| They're *due*.
 !! odo horror, lutz horror, hedda horror | THEY'RE ALL DUE TODAY
 @snd crash
 @music chase
-> 2.8 cellar [shake] | p:receipt @800,420 s2.2; c:griz horror @420,870 s1.9; c:anselm smile @1180,870 s1.8
+> 2.8 cellar [shake] | p:receipt @800,420 s2.2; c:griz horror @420,890 s1.7; c:anselm smile @1180,890 s1.7
 + griz horror!| "We'll settle up *some day*." WHO *SAID* THAT?
 ^ Everyone. For six hundred years.
 > 2.8 yardd | vorn sparkle @760,430 s1.2; p:lute @1150,560 s1.4 act:shake
@@ -853,9 +853,9 @@ crake flat [cu]| They're *due*.
 @snd twang boom@.5
 > 2.6 landed | maud angry @600,440 s1.3; p:saucepan @1000,440 s1.4 r20
 + maud angry!| I said some day I'd come up here and *TELL* him!
-> 3 study | c:phil smile @600,860 s1.8; p:letter @800,600 s1; c:crake flat @1080,860 s1.8
+> 3 study | c:phil smile @600,890 s1.8; p:letter @800,600 s1; c:crake flat @1080,890 s1.8
 + phil smile| My second-year essay. It's a hundred and forty years late.
-> 3.4 village | c:derek soft @620,860 s1.8; c:pim soft @980,860 s1.8; p:heart @800,360 s.4 > s1 act:pulse
+> 3.4 village | c:derek soft @620,890 s1.8; c:pim soft @980,890 s1.8; p:heart @800,360 s.4 > s1 act:pulse
 + derek soft| Mrs Pim. I've always *loved* you.
 pim smile [cu]| I *know*, Derek. It was your turn to do the *bins*.
 > 3 beach | dagny shout @500,440 s1.2; benedikt shock @1100,440 s1.2; p:cloud @1100,160 s1.5
@@ -881,11 +881,11 @@ lutz sparkle [cu sparkle]| "Please *keep* it."
 @bg hall2
 @music march
 @cast vorn shout, tongs flat, griz grin, hedda flat, crake flat
-> 3 hall2 [quake] | c:vorn shout @800,900 s1.7; c:maud angry @1100,860 s1.6; c:griz horror @480,860 s1.6; p:lute @300,300 s1 r40; p:receipt @1350,400 s1
+> 3 hall2 [quake] | c:vorn shout @800,890 s1.55; c:maud angry @1100,890 s1.6; c:griz horror @480,890 s1.6; p:lute @300,300 s1 r40; p:receipt @1350,400 s1
 + crowd shout!| *BLAH BLAH BLAH BLAH BLAH!*
 @snd bell
 @music -
-> 3 hall2 | c:norbert smile @800,860 s1.9; p:suitcase @960,800 s.6
+> 3 hall2 | c:norbert smile @800,890 s1.9; p:suitcase @960,800 s.6
 + | And then, quite by accident, everybody stopped to breathe in at the *same time*.
 @cast norbert smile, vorn blank, griz blank
 . 1.4 crickets [cu:norbert smile]
@@ -894,7 +894,7 @@ norbert smile [cu]| I'm the inspector.
 norbert sparkle~ [cu sparkle]| I *finished* it.
 @snd crash glass@.3 crash@.6
 !! vorn horror, griz horror, odo horror | HE'S THE WHAT
-> 5 inkburst | c:norbert/barrel horror @300,860 s1.5 act:shake; c:norbert drunk @640,860 s1.5 act:sway; c:norbert/barrel shock @980,560 s1.4 r100; c:norbert blank @1320,860 s1.5 o.3
+> 5 inkburst | c:norbert/barrel horror @300,890 s1.5 act:shake; c:norbert drunk @640,890 s1.5 act:sway; c:norbert/barrel shock @980,560 s1.4 r100; c:norbert blank @1320,890 s1.5 o.3
 + | Nine barrels. Eleven hangovers. One hole. We'd very nearly deleted him from *history*.
 vorn horror~ [cu gray]| THEN WHO'S *SHE?*
 @cast pell smile, vorn blank, norbert smile
@@ -908,7 +908,7 @@ vorn cry [cu]| MADAM. WE DON'T *KNOW* WHERE IT IS.
 pell smile [cu]| You're standing on it.
 . 1.8 [xcu:vorn blank]
 @snd creak
-> 3.4 hall2 | c:vorn blank @1060,900 s1.8; p:pipe @620,760 s1; c:pell smile @360,860 s1.7
+> 3.4 hall2 | c:vorn blank @1060,890 s1.55; p:pipe @620,760 s1; c:pell smile @360,890 s1.7
 + pell smile| There. That's your *drip*.
 @snd stamp
 pell smile [cu]| That'll be four crowns.
@@ -916,7 +916,7 @@ pell smile [cu]| That'll be four crowns.
 @music dread
 @cast norbert flat, vorn cry, crake flat, tongs flat
 norbert think [med]| I'd better read my report. It's a bit *damp*.
-> 7 paper | p:clipboard @360,440 s2.2 r-4; c:norbert flat @1100,870 s2
+> 7 paper | p:clipboard @360,440 s2.2 r-4; c:norbert flat @1100,890 s2
 + norbert flat| "Veyrholt. The headmaster is a *weapon*. The stairs are a rumour. I was fired out of a cannon on the *Thursday*."
 + norbert flat| "The other school is clean, and safe, and nobody there has ever asked me *anything*."
 . 1.4 [cu:vorn cry]
@@ -944,7 +944,7 @@ norbert think [cu]| "Will be closed *Someday*."
 + norbert sparkle!| *Every week!* All *DAY!*
 @snd cheer cheer@.8
 !! vorn sparkle, griz sparkle, odo sparkle | A DAY OFF
-> 2.6 burst | vorn cry @800,440 s1.3; c:norbert/barrel laugh @400,870 s1.8 act:cheer; c:griz laugh @1200,870 s1.9 act:cheer
+> 2.6 burst | vorn cry @800,440 s1.3; c:norbert/barrel laugh @400,890 s1.8 act:cheer; c:griz laugh @1200,890 s1.58 act:cheer
 @bg study
 @music night
 @cast crake flat, odo soft
@@ -964,11 +964,11 @@ odo soft [cu sparkle]| Yes, Professor.
 @music waltz
 @cast sere sparkle, odo soft
 sere sparkle! [cu sparkle]| Mr Kettle! It's *today!* I said that I'd walk on all of it, and it's *TODAY!*
-> 2 forest | c:sere sparkle @300,860 s1.6 > @1000,860 s1.6 act:walk e:lin; c:odo soft @560,860 s1.6 > @1260,860 s1.6 act:walk e:lin
-> 2 snow | c:sere laugh @300,860 s1.6 > @900,860 s1.6 act:hop e:lin; c:odo laugh @560,860 s1.6 > @1160,860 s1.6 act:walk e:lin
-> 2 beach | c:sere sparkle @400,860 s1.6 > @1000,860 s1.6 act:hop e:lin; c:odo laugh @660,860 s1.6 > @1260,860 s1.6 act:walk e:lin; p:crab @300,820 s.8 act:walk
-> 2 bazaar3 | c:sere sparkle @500,860 s1.6; c:odo soft @760,860 s1.6; c:baker smile @1100,860 s1.6; p:pie @900,560 s.7
-> 6 village | c:sere smile @540,860 s1.7 act:walk; c:odo soft @860,860 s1.7 act:walk
+> 2 forest | c:sere sparkle @300,890 s1.6 > @1000,890 s1.6 act:walk e:lin; c:odo soft @560,890 s1.6 > @1260,890 s1.6 act:walk e:lin
+> 2 snow | c:sere laugh @300,890 s1.6 > @900,890 s1.6 act:hop e:lin; c:odo laugh @560,890 s1.6 > @1160,890 s1.6 act:walk e:lin
+> 2 beach | c:sere sparkle @400,890 s1.6 > @1000,890 s1.6 act:hop e:lin; c:odo laugh @660,890 s1.6 > @1260,890 s1.6 act:walk e:lin; p:crab @300,820 s.8 act:walk
+> 2 bazaar3 | c:sere sparkle @500,890 s1.6; c:odo soft @760,890 s1.6; c:baker smile @1100,890 s1.6; p:pie @900,560 s.7
+> 6 village | c:sere smile @540,890 s1.7 act:walk; c:odo soft @860,890 s1.7 act:walk
 + | We didn't get round all of it. We did nineteen miles, a bog, and a *beach*. She thanked a *stile*.
 + | I gave her a hand over the fences. I didn't think anything of it. It was just where my hand *was*.
 @bg sunsetl
@@ -976,11 +976,11 @@ sere sparkle! [cu sparkle]| Mr Kettle! It's *today!* I said that I'd walk on all
 @snd rumble
 > 5 night | p:moon @800,1200 s1.4 > @800,430 s1.4 e:out; p:lullmoon @1330,300 s.4
 + solari smug| All *right*, all right. I'm *up*. You got me a day *off*, sweetheart. I'll do the other *seven*.
-> 4 sunsetl [shake] | c:tongs shock @400,860 s1.5; c:odo soft @1000,860 s1.6; c:sere shock @1240,860 s1.6 flip
+> 4 sunsetl [shake] | c:tongs shock @400,890 s1.5; c:odo soft @1000,890 s1.6; c:sere shock @1240,890 s1.6 flip
 + tongs shock!| We're *RISING!* All aboard! Your Altitude! *FEET!*
 @bg sunsetl
 @cast sere soft, odo soft, tongs cry
-> 4.4 sunsetl | c:sere soft @720,820 s1.8; c:odo soft @1080,870 s1.8 flip
+> 4.4 sunsetl | c:sere soft @720,890 s1.8; c:odo soft @1080,890 s1.8 flip
 + | She was standing on the bottom step. It was already nine inches *up*.
 sere soft [med]| I've had a *lovely* year, Mr Kettle. I fell over a *hundred and six* times.
 odo soft [cu]| A hundred and seven. There was the bog.
@@ -1003,18 +1003,18 @@ odo cry~ [cu sparkle]| *Yes*.
 sere sparkle! [cu sparkle]| Oh, *good!* Hold it *still!*
 @snd steps
 . 1.4 [xcu:odo blank]
-> 3 sunsetl | p:camera @640,600 s1.6; c:sere smile @360,870 s1.7; c:odo blank @1160,870 s1.8 act:reach
+> 3 sunsetl | p:camera @640,600 s1.6; c:sere smile @360,890 s1.7; c:odo blank @1160,890 s1.8 act:reach
 @cast hedda blank, odo blank, sere smile
 . .8 [cu:hedda blank]
 @snd twang
 > .6 white | p:flash @800,450 s1.6
-> 4 pinkburst | c:sere sparkle @800,870 s2.1; p:camera @1180,640 s1
+> 4 pinkburst | c:sere sparkle @800,890 s2.05; p:camera @1180,640 s1
 + sere sparkle!| *Thank* you! It's the *GOOD* one!
 . 2.4 crickets [xcu:odo blank]
 lutz soft~ [cu]| It's a *nice* hand, Odo.
 @music waltz
 @snd harp
-> 6 landed | p:celestaran @800,430 s.9 > @800,120 s.6 e:io; c:odo soft @500,870 s1.7 act:wave; c:lutz soft @760,870 s1.6 act:wave; c:hedda flat @1000,870 s1.6; c:norbert smile @1230,870 s1.5 act:wave
+> 6 landed | p:celestaran @800,430 s.9 > @800,120 s.6 e:io; c:odo soft @500,890 s1.7 pose:wave; c:lutz soft @760,890 s1.6 pose:wave; c:hedda flat @1000,890 s1.6; c:norbert smile @1230,890 s1.5 pose:wave
 + | And up it went. Somebody was waving from the top window. She was waving with *both*.
 @trans fade
 @music win
@@ -1030,7 +1030,7 @@ lutz soft~ [cu]| It's a *nice* hand, Odo.
 @bg cellar
 @music night
 @cast lutz grin, odo/barrel smile, hedda flat, griz smile
-> 4.6 cellar | c:griz laugh @300,870 s1.6; c:odo/barrel smile @620,870 s1.6; c:lutz grin @900,870 s1.6; c:hedda flat @1160,870 s1.6; c:cassian/barrel smile @1400,870 s1.5
+> 4.6 cellar | c:griz laugh @300,890 s1.6; c:odo/barrel smile @620,890 s1.6; c:lutz grin @900,890 s1.6; c:hedda flat @1160,890 s1.6; c:cassian/barrel smile @1400,890 s1.5
 + | It took nine weeks. It came on a Tuesday.
 @snd flap flap@.4 flap@.8
 > 4 cellar | p:parcel @800,-100 s1.8 > @800,520 s1.8 e:io d:0-.6; p:pigeon @560,-200 s1.2 > @560,360 s1.2 e:io d:0-.6 act:flap; p:pigeon @1040,-200 s1.2 > @1040,360 s1.2 flip e:io d:0-.6 act:flap
@@ -1056,7 +1056,7 @@ lutz think [cu]| There's something *in* it. It's a jar.
 odo blank~ [cu gray]| Where did she *get* that?
 @snd clink
 @music hours
-> 5 cellar | grackle soft @1060,440 s1.1; p:mug @760,700 s1; c:odo/barrel blank @420,870 s1.8
+> 5 cellar | grackle soft @1060,440 s1.1; p:mug @760,700 s1; c:odo/barrel blank @420,890 s1.8
 + grackle soft| Ah. I sold it, sir. I had a day off. I went to the *seaside*. One *burns*.
 odo/barrel think [cu]| Sold it to *who?*
 grackle soft [cu]| A young lady. With *ears*. She hadn't any idea what it was. She said that it looked like *weather*.
@@ -1085,6 +1085,6 @@ next: `
 @snd stamp
 @card Season three | Some day.
 @music party
-> 3 cellar | c:griz laugh @400,870 s1.9 act:cheer; c:norbert/barrel laugh @760,870 s1.8 act:cheer; c:cassian/barrel laugh @1120,870 s1.8 act:cheer
+> 3 cellar | c:griz laugh @400,890 s1.58 act:cheer; c:norbert/barrel laugh @760,890 s1.8 act:cheer; c:cassian/barrel laugh @1120,890 s1.8 act:cheer
 + griz grin!| *SAME AGAIN!*
 ` });

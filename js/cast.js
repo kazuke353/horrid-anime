@@ -35,6 +35,7 @@ const Cast = (() => {
   };
 
   /* -------------------------------------------------------------- eyes */
+  const ir = (g, sx) => rig ? `<g class="ir" data-s="${sx}">${g}</g>` : g;
   function eye(c, m, side) {
     const E = c.eye, sx = side === 'L' ? 1 : -1, dx = E.dx || 33, x = 200 + (side === 'L' ? -dx : dx), y = E.y || 218;
     const h = (E.h || 13) * (m.open || 1), type = m.e || (E.type || 'open'), r = (E.r || 10.5) * (m.iris || 1), col = E.c || '#6b4a2f', col2 = E.c2 || '#d9a05b', lash = E.lash ?? .8, g = [];
@@ -52,15 +53,15 @@ const Cast = (() => {
       g.push(pa(b, '#fff', 4), clip(b, `<path d="M-26,-28 H24 V-14 C8,-20 -12,-20 -26,-10Z" fill="${INK}" opacity=".3"/>` + li('M-22,-4 l9,3 M-21,6 l8,-2 M19,-6 l-8,4 M20,6 l-9,-2 M-14,17 l5,-7 M12,17 l-5,-7', 1.4, '#c23b4a')), `<circle cx="-1" cy="-1" r="4.6" fill="${INK}"/><circle cx="${-2.6 * sx - 1}" cy="-2.6" r="1.5" fill="#fff"/>`, li('M-27,-8 C-20,-30 -6,-33 4,-32 C15,-31 23,-22 25,-10', 3.2), li('M-22,27 C-10,33 6,33 18,26 M-17,34 C-8,38 4,38 12,34', 1.8));
     } else if (type === 'wide') {
       const b = 'M-23,3 C-20,-18 -6,-23 4,-22 C16,-20 20,-8 19,4 C14,17 -14,19 -23,3Z', R = r * .56;
-      g.push(`<path d="${b}" fill="#fff"/>`, clip(b, `<path d="M-26,-26 H24 V-13 H-26Z" fill="${INK}" opacity=".16"/>`), `<ellipse cx="${-1 + look}" cy="0" rx="${R}" ry="${R * 1.15}" fill="${col}" stroke="${INK}" stroke-width="2"/><circle cx="${-R * .3 * sx - 1 + look}" cy="${-R * .4}" r="${R * .32}" fill="#fff"/>`, `<path d="M-28,5 C-22,-23 -6,-29 5,-27 C17,-25 23,-9 21,4 C17,-9 11,-19 3,-20 C-9,-21 -18,-10 -23,4Z" fill="${INK}"/>`, li('M-15,16 C-6,20 6,20 12,14', 2));
+      g.push(`<path d="${b}" fill="#fff"/>`, clip(b, `<path d="M-26,-26 H24 V-13 H-26Z" fill="${INK}" opacity=".16"/>`), ir(`<ellipse cx="${-1 + look}" cy="0" rx="${R}" ry="${R * 1.15}" fill="${col}" stroke="${INK}" stroke-width="2"/><circle cx="${-R * .3 * sx - 1 + look}" cy="${-R * .4}" r="${R * .32}" fill="#fff"/>`, sx), `<path d="M-28,5 C-22,-23 -6,-29 5,-27 C17,-25 23,-9 21,4 C17,-9 11,-19 3,-20 C-9,-21 -18,-10 -23,4Z" fill="${INK}"/>`, li('M-15,16 C-6,20 6,20 12,14', 2));
     } else if (type === 'glint') {
       const b = 'M-23,2 C-12,-10 6,-10 19,4 C8,10 -12,10 -23,2Z';
       g.push(pa(b, INK, 3), `<ellipse cx="0" cy="0" rx="7" ry="6" fill="${E.glow || '#ffd23c'}"/><circle cx="${-2 * sx}" cy="-2" r="2" fill="#fff"/>`);
     } else {
       const H = type === 'half' ? h : type === 'star' ? h * 1.18 : h, b = ball(H);
       g.push(`<path d="${b}" fill="#fff"/>`);
-      if (type === 'star') g.push(clip(b, iris(r * 1.15, H) + `<path d="M${-1},-10 l3,7 l7,3 l-7,3 l-3,7 l-3,-7 l-7,-3 l7,-3Z" fill="#fff"/>`));
-      else g.push(clip(b, iris(r, H) + shine(r) + `<path d="M-26,${-H - 8} H24 V${-H + 6} H-26Z" fill="${INK}" opacity=".25"/>`));
+      if (type === 'star') g.push(clip(b, ir(iris(r * 1.15, H) + `<path d="M${-1},-10 l3,7 l7,3 l-7,3 l-3,7 l-3,-7 l-7,-3 l7,-3Z" fill="#fff"/>`, sx)));
+      else g.push(clip(b, ir(iris(r, H) + shine(r), sx) + `<path d="M-26,${-H - 8} H24 V${-H + 6} H-26Z" fill="${INK}" opacity=".25"/>`));
       if (type === 'half') {
         const k = E.lid ?? .1, yy = -H * k;
         g.push(clip(b, `<path d="M-28,${-H - 10} H24 V${yy} C10,${yy - 2.5} -12,${yy - 2.5} -28,${yy + 2}Z" fill="${c.skinS}"/>`), li(`M${-25 - lash * 3},${yy + 5} C-14,${yy - 2.5} 8,${yy - 2.5} 20,${yy + 3}`, 5), li(`M-19,${-H - 2} C-8,${-H - 7} 6,${-H - 6} 14,${-H - 1}`, 1.8));
@@ -422,8 +423,8 @@ const Cast = (() => {
     const c = C[id], m = MOODS[mood] || {}, face = FACE[c.face], my = c.my || 276, base = { ...m }; if (!m.e && c.eye.type && !['shout', 'angry'].includes(mood)) base.e = c.eye.type; if (['shout', 'angry'].includes(mood)) base.e = 'open';
     const cc = c.eye.type ? { ...c, eye: { ...c.eye, type: 'open' } } : c, pie = /^elf/.test(wear || ''), lips = c.lips && ['flat', 'neutral', 'smile'].includes(mood), big = g => `<g transform="translate(200,336) scale(1.18) translate(-200,-322)">${g}</g>`, blink = !['happy', 'closed', 'squeeze', 'white', 'dread', 'glint'].includes(base.e);
     const mouth = lips ? `<g class="m0">${pa(`M184,${my} C190,${my - 6} 196,${my - 6} 200,${my - 3} C204,${my - 6} 210,${my - 6} 216,${my} C208,${my + 8} 192,${my + 8} 184,${my}Z`, c.lips, 2.2) + li(`M186,${my} C194,${my + 2} 206,${my + 2} 214,${my}`, 2)}</g><g class="m1" display="none">${pa(`M185,${my} C190,${my - 6} 196,${my - 6} 200,${my - 3} C204,${my - 6} 210,${my - 6} 215,${my} C208,${my + 9} 192,${my + 9} 185,${my}Z`, c.lips, 2.2)}</g><g class="m2" display="none">${pa(`M185,${my} C190,${my - 8} 196,${my - 8} 200,${my - 5} C204,${my - 8} 210,${my - 8} 215,${my} C210,${my + 13} 190,${my + 13} 185,${my}Z`, c.lips, 2.2) + pa(`M191,${my} C195,${my - 3} 205,${my - 3} 209,${my} C205,${my + 7} 195,${my + 7} 191,${my}Z`, IN, 1.6)}</g>` : mth(m.m || c.mouth || 'small', my);
-    const face1 = (pie ? pieEar() + (wear === 'elf1' ? '' : mir(pieEar())) : (c.under ? c.under(c) : '') + (c.ears ? ears(c, ...c.ears) : '')) + cel(face, c.skin, c.skinS, { dx: -7, dy: -5, in: '' }) + clip(face, `<g transform="translate(2,13)" opacity=".9">${shadowOf(c)}</g>`) + overlays(c, base, face) +
-      `<g class="ey">${eye(cc, base, 'L') + eye(cc, base, 'R')}</g>` + (blink ? `<g class="ld" display="none">${eye(cc, { ...base, e: 'closed' }, 'L') + eye(cc, { ...base, e: 'closed' }, 'R')}</g>` : '') + nose(c, base) + (c.beard ? c.beard(c) + pa(`M166,${my - 6} C180,${my - 16} 220,${my - 16} 234,${my - 6} C230,${my + 16} 214,${my + 20} 200,${my + 20} C186,${my + 20} 170,${my + 16} 166,${my - 6}Z`, c.skinS, 2.2) : '') + mouth + (c.extra ? c.extra(c) : '') + `<g class="br">${brow(c, m, 'L') + brow(c, m, 'R')}</g>`;
+    const face1 = `<g class="hE">${(pie ? pieEar() + (wear === 'elf1' ? '' : mir(pieEar())) : (c.under ? c.under(c) : '') + (c.ears ? ears(c, ...c.ears) : ''))}</g><g class="hF">${cel(face, c.skin, c.skinS, { dx: -7, dy: -5, in: '' }) + clip(face, `<g transform="translate(2,13)" opacity=".9">${shadowOf(c)}</g>`) + overlays(c, base, face)}</g><g class="hX">` +
+      `<g class="ey">${eye(cc, base, 'L') + eye(cc, base, 'R')}</g>` + (blink ? `<g class="ld" display="none">${eye(cc, { ...base, e: 'closed' }, 'L') + eye(cc, { ...base, e: 'closed' }, 'R')}</g>` : '') + `<g class="hN">${nose(c, base)}</g>` + (c.beard ? `<g class="hB">${c.beard(c)}</g>` + pa(`M166,${my - 6} C180,${my - 16} 220,${my - 16} 234,${my - 6} C230,${my + 16} 214,${my + 20} 200,${my + 20} C186,${my + 20} 170,${my + 16} 166,${my - 6}Z`, c.skinS, 2.2) : '') + mouth + (c.extra ? c.extra(c) : '') + `<g class="br">${brow(c, m, 'L') + brow(c, m, 'R')}</g></g>`;
     return { back: big(c.back ? c.back(c) : ''), body: WEAR[wear || c.wear](c), head: big(face1), front: big((c.front ? c.front(c) : '') + (c.hat ? c.hat() : '')), prop: c.prop && !wear ? c.prop(c) : '' };
   }
   /* the shadow the fringe throws on the forehead */

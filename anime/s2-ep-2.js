@@ -1,6 +1,6 @@
 /* Season two, episodes 5 to 8 */
 EPISODES.push({ n: 17, s: 2, k: 5, title: 'Sports Day', about: "Celestara against Veyrholt. The score over ninety years is ninety to nil. Odo is going to run a race with three legs, and one of them's hers.",
-thumb: 'sports [zoom:1.1] | c:odo/sport horror @560,870 s2 act:run; p:leg @800,700 s.72; c:sere/sport laugh @1040,870 s2 act:run',
+thumb: 'sports [zoom:1.1] | c:odo/sport horror @560,890 s2 act:run; p:leg @800,700 s.72; c:sere/sport laugh @1040,890 s2 act:run',
 credits: [['Middle leg', 'Oak'], ['Egg', 'Itself'], ['Scarf', 'Four hundred yards, plain and purl']],
 edbg: 'sports',
 script: `
@@ -15,7 +15,7 @@ crake flat [cu]| We came third. There are *two schools*.
 . .9 crickets [cu:vorn]
 > 3.4 paper | p:"1st:_CELESTARA" @800,250 s1.1; p:"2nd:_A_DOG" @800,450 s1.1; p:"3rd:_VEYRHOLT" @800,650 s1.1
 vorn shout! [med]| BUT THIS YEAR WE ARE BEING *WATCHED!*
-> 2 sports [zoom:1.4] | c:pell smile @800,860 s2; p:clipboard @950,680 s.5
+> 2 sports [zoom:1.4] | c:pell smile @800,890 s2; p:clipboard @950,680 s.5
 + pell smile| Don't mind me.
 vorn shout! [cu fire]| SO *WIN!* OR THEY'LL *CLOSE* US!
 @cast griz grin, anselm smile, odo/sport flat, lutz/sport smile
@@ -39,14 +39,14 @@ griz blank~ [cu gray]| For how *long?*
 @card The first event | Egg and spoon
 @bg sports
 @cast hedda flat, lutz smile, ione smile
-> 4 sports | c:hedda flat @480,860 s1.7; p:spoon @650,690 s.6; p:egg @590,640 s.4; c:ione smile @1080,860 s1.7; p:spoon @1250,690 s.6; p:egg @1190,640 s.4
+> 4 sports | c:hedda flat @480,890 s1.7; p:spoon @650,690 s.6; p:egg @590,640 s.4; c:ione smile @1080,890 s1.7; p:spoon @1250,690 s.6; p:egg @1190,640 s.4
 + ione think| Hedda. You've *glued* it on.
 hedda flat [cu]| It's not glue. It's a *legal attachment*.
 lutz smile [med]| Mine's *warm*.
 odo think [cu]| Where did you get that egg?
 lutz smile [cu]| I *found* it.
 @snd boom
-> 1.6 sports | c:hedda evil @200,860 s1.5 > @900,860 s1.5 act:run e:in; c:ione smile @160,800 s1.4 > @1000,800 s1.4 act:run e:in; c:lutz grin @120,870 s1.6 > @760,870 s1.6 act:run e:in; p:egg @200,650 s.4 > @850,650 s.4 e:in
+> 1.6 sports | c:hedda evil @200,890 s1.5 > @900,890 s1.5 act:run e:in; c:ione smile @160,800 s1.4 > @1000,800 s1.4 act:run e:in; c:lutz grin @120,890 s1.6 > @760,890 s1.6 act:run e:in; p:egg @200,650 s.4 > @850,650 s.4 e:in
 @snd crash@.2 quack@.7
 > 2.4 burst [zoom:1.2] | p:egg @800,560 s2 act:shake; p:duck @800,900 s.6 > @800,260 s1.2 act:flap e:back
 !! lutz sparkle | IT HATCHED
@@ -54,10 +54,10 @@ lutz smile [cu]| I *found* it.
 lutz soft [cu sparkle]| It thinks I'm its *mother*.
 @music sport
 @snd quack
-> 2.4 sports | p:duck @200,800 s.8 > @1700,800 s.8 act:run e:in; c:lutz shock @500,860 s1.5 act:reach
+> 2.4 sports | p:duck @200,800 s.8 > @1700,800 s.8 act:run e:in; c:lutz shock @500,890 s1.5 act:reach
 + lutz shock!| It's *LEAVING!*
 # DING
-> 4 sports [zoom:1.2] | p:duck @1260,780 s1; p:trophy @1260,560 s.7 act:float; c:lutz cry @700,860 s1.8
+> 4 sports [zoom:1.2] | p:duck @1260,780 s1; p:trophy @1260,560 s.7 act:float; c:lutz cry @700,890 s1.8
 + | The egg came first. Lutz came second. It's in the record book as "*Egg*".
 ^ Celestara 5. Veyrholt 3. Egg 10.
 . 2 [cu:hedda flat]
@@ -67,9 +67,9 @@ lutz soft [cu sparkle]| It thinks I'm its *mother*.
 griz grin! [cu]| We haven't got any sacks!
 . .7 [two:norbert]
 norbert smile [cu]| I've got my *barrel*.
-> 3.4 sports | c:norbert/barrel sparkle @200,860 s1.7 > @1500,860 s1.7 act:hop e:lin; c:griz/barrel laugh @60,800 s1.6 > @1100,800 s1.6 act:hop e:lin; c:pim shock @360,790 s1.4 > @800,790 s1.4 act:hop e:lin
+> 3.4 sports | c:norbert/barrel sparkle @200,890 s1.7 > @1500,890 s1.7 act:hop e:lin; c:griz/barrel laugh @60,800 s1.6 > @1100,800 s1.6 act:hop e:lin; c:pim shock @360,790 s1.4 > @800,790 s1.4 act:hop e:lin
 + year shout!| GO ON, *NORBERT!*
-> 3 sports [zoom:1.3] | c:norbert/barrel laugh @800,870 s2.1 act:cheer
+> 3 sports [zoom:1.3] | c:norbert/barrel laugh @800,890 s1.91 act:cheer
 + | He'd only been in a barrel for a fortnight. Some people are just *born* to it.
 norbert sparkle [med]| I won! I must write that down. I'm meant to write *everything* down. You see, I'm the *ins*...
 griz laugh! [cu burst]| *INSPIRATION!*
@@ -83,7 +83,7 @@ tongs smug [med]| Each side is allowed one *guest*. We've brought an ancestor.
 + phil flat| I'm not *dead*. I run a *pub*.
 hedda evil [cu gloom]| We've written to a friend in the mountains.
 @snd rumble
-> 4.4 sports [quake] | wyrm grin @1080,430 s1.25; c:griz grin @440,860 s1.7 act:cheer; p:ball @760,820 s1
+> 4.4 sports [quake] | wyrm grin @1080,430 s1.25; c:griz grin @440,890 s1.58 act:cheer; p:ball @760,820 s1
 + wyrm grin!| HELLO, LITTLE *TOES!*
 !! tongs horror | A DRAGON
 @cast wyrm smile, vorn shout, griz grin
@@ -92,17 +92,17 @@ wyrm smile [cu]| I've brought the rope. I made it *myself*.
 + | It was four hundred yards of scarf. It had little *snowmen* on it.
 vorn shout! [cu fire]| *PULL!*
 @snd creak rumble@.5
-> 2.6 sports [shake] | c:ione angry @240,860 s1.5 r-14; c:cassian flat @420,860 s1.5 r-14; p:ribbon @800,650 s2.4 act:shake; c:griz angry @1160,860 s1.6 r14; wyrm angry @1400,420 s1
+> 2.6 sports [shake] | c:ione angry @230,610 s1.5 r-14 pose:pull; c:cassian flat @430,610 s1.5 r-14 pose:pull; p:ribbon @790,600 s2.4 act:shake; c:griz angry @1130,600 s1.55 r14 flip pose:pull; wyrm angry @1400,420 s1
 wyrm think [cu]| Stop. *Stop*. You'll *stretch* it.
 . 1 [wide]
 @snd stamp
-> 3.8 sports | c:maud smug @800,860 s2.1; p:saucepan @1000,560 s.8 r20
+> 3.8 sports | c:maud smug @800,890 s2.1; p:saucepan @1000,560 s.8 r20
 + maud smug| Are you lot *still* on this? I've got a coach at four.
 griz shock [cu]| That's Granny Maud. She's from the *village*. Whose side is she on?
 > 1.6 lines | maud angry @800,440 s1.6
 + maud angry| *Mine*.
 # YOINK
-> 2.4 sports [quake] | c:ione shock @300,300 s1.3 > @1800,200 s1.3 r400 act:fall e:in; c:griz shock @1100,300 s1.4 > @1900,100 s1.4 r-300 act:fall e:in; wyrm shock @900,420 s1 > @1900,300 s1 r90 e:in; c:maud smug @420,860 s1.7
+> 2.4 sports [quake] | c:ione shock @300,300 s1.3 > @1800,200 s1.3 r400 act:fall e:in; c:griz shock @1100,300 s1.4 > @1900,100 s1.4 r-300 act:fall e:in; wyrm shock @900,420 s1 > @1900,300 s1 r90 e:in; c:maud smug @420,890 s1.7
 + | She pulled both teams, a dragon, and part of the *wall*.
 @snd bell
 ^ Celestara 9. Veyrholt 7. Egg 10. Maud 40.
@@ -126,7 +126,7 @@ tongs smug [cu gloom]| It doesn't say *whose*.
 @snd shing
 > 4.6 spot | p:leg @800,460 s1.7 r6; p:spark @600,240 s.4 > s1 act:pulse
 + | He'd had it made. It was oak. It had its own *shoe*.
-> 4.4 sports | c:odo flat @520,860 s1.8; p:leg @800,700 s.7; c:sere sparkle @1080,860 s1.8; p:ribbon @690,760 s.6; p:ribbon @910,760 s.6
+> 4.4 sports | c:odo flat @520,890 s1.8; p:leg @800,700 s.7; c:sere sparkle @1080,890 s1.8; p:ribbon @690,760 s.6; p:ribbon @910,760 s.6
 + | So there was me, and then there was a leg, and then, quite a long way off, there was *her*.
 sere sparkle! [cu]| Which leg is *mine?*
 odo soft [cu]| The one on the end, Your Altitude.
@@ -136,18 +136,18 @@ sere smile [cu sparkle]| We've got a leg *together*, Mr Kettle.
 !! odo sparkle | WE'VE GOT A LEG TOGETHER
 @snd boom
 @music chase
-> 3 sports | c:odo horror @200,860 s1.7 > @700,860 s1.7 act:run e:lin; p:leg @370,710 s.62 > @870,710 s.62 r8 act:shake e:lin; c:sere laugh @540,860 s1.7 > @1040,860 s1.7 act:run e:lin
+> 3 sports | c:odo horror @200,890 s1.7 > @700,890 s1.7 act:run e:lin; p:leg @370,710 s.62 > @870,710 s.62 r8 act:shake e:lin; c:sere laugh @540,890 s1.7 > @1040,890 s1.7 act:run e:lin
 + odo shout!| Outside! *Middle!* Inside! *MIDDLE!*
 sere laugh! [cu lines]| *MIDDLE!*
-> 2 sports [shake] | c:lutz grin @400,860 s1.6 > @1000,860 s1.6 act:run e:lin; c:cassian smile @560,860 s1.6 > @1160,860 s1.6 act:run e:lin
+> 2 sports [shake] | c:lutz grin @400,890 s1.6 > @1000,890 s1.6 act:run e:lin; c:cassian smile @560,890 s1.6 > @1160,890 s1.6 act:run e:lin
 + lutz grin!| Which one of us is the *left* one?
-> 1.8 sports | c:hedda evil @200,860 s1.6 > @900,860 s1.6 act:run e:lin; c:ione horror @340,860 s1.6 > @1060,860 s1.6 act:run e:lin
+> 1.8 sports | c:hedda evil @200,890 s1.6 > @900,890 s1.6 act:run e:lin; c:ione horror @340,890 s1.6 > @1060,890 s1.6 act:run e:lin
 + ione horror!| Hedda! She's stopped *tying* it! She's just *carrying* me!
 @snd boing
-> 2.2 sports [quake] | c:odo shock @600,800 s1.8 > @480,760 s1.8 r-80 act:fall e:in; p:leg @800,560 s.7 > @860,200 s.7 r260 e:out; c:sere shock @1000,800 s1.8 > @1060,760 s1.8 r80 act:fall e:in
+> 2.2 sports [quake] | c:odo shock @600,561 s1.8 > @480,760 s1.8 r-80 act:fall e:in; p:leg @800,560 s.7 > @860,200 s.7 r260 e:out; c:sere shock @1000,561 s1.8 > @1060,760 s1.8 r80 act:fall e:in
 # SPLAT
 sere laugh! [cu burst]| *AGAIN!* Mr Kettle, *get UP!*
-> 3.4 sparkle | c:odo laugh @480,870 s1.9 act:run; p:leg @800,680 s.7 r-14 act:shake; c:sere laugh @1100,870 s1.9 act:run
+> 3.4 sparkle | c:odo laugh @480,890 s1.9 act:run; p:leg @800,680 s.7 r-14 act:shake; c:sere laugh @1100,890 s1.9 act:run
 + | We fell over nine times. The leg finished before we did. It had to go *back* for us.
 @snd bell
 @music waltz
@@ -174,33 +174,33 @@ odo think [cu]| No. We've only ever run *away*.
 . .8 [cu:hedda think]
 hedda think [med]| What's at the *finish* line?
 @snd shing
-> 3.6 sports [zoom:1.2] | c:crake flat @1100,860 s2; p:cup @1260,560 s.7; p:clipboard @900,640 s.7
+> 3.6 sports [zoom:1.2] | c:crake flat @1100,890 s2; p:cup @1260,560 s.7; p:clipboard @900,640 s.7
 + crake flat| When you arrive, there'll be a short *written test*.
 @music -
 . 1.4 wind [wide]
 !! griz horror, lutz horror, norbert horror | A TEST
 @snd boom
-> 1 sports | c:cassian smile @400,860 s1.6 > @1800,860 s1.6 act:run e:in
+> 1 sports | c:cassian smile @400,890 s1.6 > @1800,890 s1.6 act:run e:in
 @cast griz grin, odo shout, lutz horror, hedda evil
 griz grin! [cu burst]| *LEAVE!*
 @music hero
-> 2.6 chase | c:griz laugh @1300,840 s1.6 act:run; c:odo horror @1060,850 s1.5 act:run; c:lutz horror @820,850 s1.5 act:run; c:hedda angry @580,850 s1.5 act:run; c:norbert/barrel sparkle @340,850 s1.4 act:run
+> 2.6 chase | c:griz laugh @1300,890 s1.6 act:run; c:odo horror @1060,890 s1.5 act:run; c:lutz horror @820,890 s1.5 act:run; c:hedda angry @580,890 s1.5 act:run; c:norbert/barrel sparkle @340,890 s1.4 act:run
 + | We went the other way. We went as fast as we could, *away* from it.
 > 5 map | c:cassian smile @1000,300 s.7 > @1180,560 s.7 act:run; c:griz laugh @560,300 s.7 > @440,560 s.7 act:run flip; c:odo horror @640,290 s.7 > @500,600 s.7 act:run flip
 + | Now, the thing about a course that goes round in a circle, is that it's a *circle*.
 @bg gated
 @cast cassian smile, norbert flat
-> 3.4 gated | c:cassian smile @400,860 s1.6 > @900,860 s1.6 act:run e:out; c:norbert cry @1180,870 s1.5
+> 3.4 gated | c:cassian smile @400,890 s1.6 > @900,890 s1.6 act:run e:out; c:norbert cry @1180,890 s1.5
 + | Cassian was a mile ahead. And then he saw Norbert, who'd lost his *shoe*.
 cassian soft [med]| Here. Let me. It's always the *left* one, isn't it?
 norbert sparkle [cu]| That's so kind! Can I just say, I'm the *insp*...
 cassian smile [cu]| ...*step*. In-*step*. There. It's bruised. You ought to sit down.
 @snd wind
-> 4 up | c:norbert flat @800,870 s1.8
+> 4 up | c:norbert flat @800,890 s1.8
 + | He had been offered a seat, a sandwich and a blanket. He hadn't been offered the end of the *sentence*.
 @bg sports
 @music chase
-> 3 sports [quake] | c:griz horror @1700,850 s1.8 > @900,850 s1.8 act:run e:lin flip; c:lutz horror @1900,850 s1.7 > @1120,850 s1.7 act:run e:lin flip; c:odo horror @2100,850 s1.7 > @1330,850 s1.7 act:run e:lin flip; c:hedda horror @1500,850 s1.6 > @680,850 s1.6 act:run e:lin flip
+> 3 sports [quake] | c:griz horror @1700,890 s1.7 > @900,890 s1.7 act:run e:lin flip; c:lutz horror @1900,890 s1.7 > @1120,890 s1.7 act:run e:lin flip; c:odo horror @2100,890 s1.7 > @1330,890 s1.7 act:run e:lin flip; c:hedda horror @1500,890 s1.6 > @680,890 s1.6 act:run e:lin flip
 + crowd shout!| THEY'RE COMING IN *BACKWARDS!*
 @cast griz horror, lutz horror, odo horror, hedda horror
 | Nobody in history has run so fast *at* a thing they were running away *from*.
@@ -219,7 +219,7 @@ lutz think [med]| I think that you put it on a *shelf*.
 vorn cry! [cu rain]| WE HAVEN'T GOT A *SHELF!*
 @music win
 @snd cheer cheer@.8
-> 3.2 burst | c:griz cry @300,870 s1.8 act:cheer; vorn cry @800,430 s1.2; c:lutz laugh @1080,870 s1.7 act:cheer; c:norbert/barrel laugh @1340,870 s1.6 act:cheer; p:trophy @800,120 s.8 act:float
+> 3.2 burst | c:griz cry @300,890 s1.58 act:cheer; vorn cry @800,430 s1.2; c:lutz laugh @1080,890 s1.7 act:cheer; c:norbert/barrel laugh @1340,890 s1.6 act:cheer; p:trophy @800,120 s.8 act:float
 @bg sports
 @cast cassian smile, odo soft
 cassian soft [med]| Well run, Odo. It says on page fourteen that I *won*.
@@ -235,7 +235,7 @@ pell think [cu]| There's *eleven gallons* here.
 @bg landed
 @music awe
 @cast sere think, odo soft, tongs shock
-> 4 landed [dim] | c:sere think @640,860 s1.8; c:odo soft @1000,860 s1.8; p:ribbon @640,650 s.5
+> 4 landed [dim] | c:sere think @640,890 s1.8; c:odo soft @1000,890 s1.8; p:ribbon @640,650 s.5
 + | It was still the afternoon. And for just a second, it got *dark*.
 sere shock [cu]| Oh!
 . 1 [cu:tongs horror]
@@ -254,7 +254,7 @@ next: `
 
 /* ------------------------------------------------------------------ */
 EPISODES.push({ n: 18, s: 2, k: 6, title: 'Seven Minutes', about: "Her father is an eclipse. He can only visit for seven minutes, and he has to eat, meet the groom and give his blessing. It'll be dark.",
-thumb: 'void [zoom:1.05] | eclipse angry @1080,430 s1.3; c:odo/suit blank @420,870 s2.1',
+thumb: 'void [zoom:1.05] | eclipse angry @1080,430 s1.3; c:odo/suit blank @420,890 s2.05',
 credits: [['Soup', 'All of it, eventually'], ['Lighting', 'None'], ['Extra pair of eyes', 'Never explained']],
 edbg: 'night',
 script: `
@@ -288,19 +288,19 @@ hedda flat [cu]| You say nothing.
 vorn shout! [cu burst]| *RIGHT!*
 hedda flat [cu]| Like that. But *not*.
 @cast odo smile, lutz smile, hedda flat
-> 3.6 dine | c:odo/suit flat @560,860 s1.9; c:lutz/suit smug @1040,860 s1.9; p:towel @690,640 s.4
+> 3.6 dine | c:odo/suit flat @560,890 s1.9; c:lutz/suit smug @1040,890 s1.9; p:towel @690,640 s.4
 + | Lutz and I were the *waiters*. The suits were hired. They'd belonged to one very *wide* man.
 @card The first rehearsal
 @bg dine
 @music chase
-> 1.8 dine [shake] | c:odo/suit horror @200,860 s1.7 > @1100,860 s1.7 act:run e:lin; p:bowl @330,560 s.6 > @1230,560 s.6 act:shake e:lin
-> 1.6 burst | p:bowl @800,300 s1.4 > @860,700 s1.4 r160 e:in; c:norbert shock @800,870 s1.9
+> 1.8 dine [shake] | c:odo/suit horror @200,890 s1.7 > @1100,890 s1.7 act:run e:lin; p:bowl @330,560 s.6 > @1230,560 s.6 act:shake e:lin
+> 1.6 burst | p:bowl @800,300 s1.4 > @860,700 s1.4 r160 e:in; c:norbert shock @800,890 s1.9
 # SPLOSH
 hedda flat [cu]| Two hours and ten *minutes*.
 @card The ninth rehearsal
 @bg dine
 @cast hedda flat, tongs flat, lutz sick, cassian smile
-> 2.4 dine [shake] | c:lutz/suit horror @1300,860 s1.7 > @300,860 s1.7 act:run flip e:lin; p:cake @1180,560 s.6 > @180,560 s.6 act:shake e:lin; c:odo/suit horror @300,860 s1.7 > @1300,860 s1.7 act:run e:lin
+> 2.4 dine [shake] | c:lutz/suit horror @1300,890 s1.7 > @300,890 s1.7 act:run flip e:lin; p:cake @1180,560 s.6 > @180,560 s.6 act:shake e:lin; c:odo/suit horror @300,890 s1.7 > @1300,890 s1.7 act:run e:lin
 hedda flat [cu]| Forty minutes. Lutz, you *sat down*.
 lutz sick [cu]| I was a *guest!* I got into the *part!*
 cassian soft [med]| Couldn't we just have *sandwiches?*
@@ -309,7 +309,7 @@ tongs horror [cu gray]| For a *CELESTIAL BODY?*
 @card The thirtieth rehearsal
 @bg dine
 @music rise
-> 2.6 sparkle | c:odo/suit flat @500,860 s1.9; c:lutz/suit flat @1100,860 s1.9; p:bowl @800,430 s1.4 act:float; p:spark @600,260 s.4 > s1 act:pulse; p:spark @1040,280 s.4 > s1 act:pulse
+> 2.6 sparkle | c:odo/suit flat @500,890 s1.9; c:lutz/suit flat @1100,890 s1.9; p:bowl @800,430 s1.4 act:float; p:spark @600,260 s.4 > s1 act:pulse; p:spark @1040,280 s.4 > s1 act:pulse
 + | By midnight I could carry eleven bowls in the dark, with my eyes shut. It's a shame that I *mention* it.
 @snd bell
 hedda blank [cu]| Six minutes. Fifty-*nine*.
@@ -317,7 +317,7 @@ hedda blank [cu]| Six minutes. Fifty-*nine*.
 @bg roofs
 @music night
 @cast cassian think, odo soft
-> 3.6 roofs | c:cassian think @620,860 s1.7; c:odo/suit soft @1000,860 s1.7 flip
+> 3.6 roofs | c:cassian think @620,890 s1.7; c:odo/suit soft @1000,890 s1.7 flip
 + | Cassian was up on the roof again. He'd got the Book with him, and he wasn't *reading* it.
 odo think [med]| What does it say about tomorrow?
 cassian flat [cu]| "He takes my hand, and says, *good hands*." And then there's applause.
@@ -390,8 +390,8 @@ vorn shout! [cu dark]| I'M SAYING *NOTHING!*
 @snd whoosh
 > 2 dark | odo horror @800,450 s1.8 > @860,440 s1.8
 + | I heard it go. The big one. It was the *pudding*.
-> 2.4 burst | p:cake @300,200 s1.2 > @1200,420 s1.2 r260 ~260 e:lin; c:odo/suit horror @600,860 s2 > @1080,860 s2 act:reach e:out
-> 1.6 inkburst | c:odo/suit shock @800,870 s2.2 act:cheer; p:cake @800,330 s1.2
+> 2.4 burst | p:cake @300,200 s1.2 > @1200,420 s1.2 r260 ~260 e:lin; c:odo/suit horror @600,890 s2 > @1080,890 s2 act:reach e:out
+> 1.6 inkburst | c:odo/suit shock @800,890 s1.91 act:cheer; p:cake @800,330 s1.2
 # FWUMP
 + | Thirty rehearsals. In the dark. With my eyes *shut*.
 . 1.2 [xcu:odo dark]
@@ -427,10 +427,10 @@ eclipse soft [cu void]| *SHE STOOD IN THE WAY*.
 @trans white
 @bg dine
 @music party
-> 2.8 dine | p:sun @1300,170 s.5; c:vorn blank @330,900 s1.6; c:tongs blank @620,860 s1.4 r12; c:norbert blank @1000,860 s1.4; p:bowl @1000,560 s.7 r180; c:lutz/suit smile @1300,860 s1.5; p:towel @800,820 s1 r30
+> 2.8 dine | p:sun @1300,170 s.5; c:vorn blank @330,890 s1.55; c:tongs blank @620,630 s1.4 r12; c:norbert blank @1000,890 s1.4; p:bowl @1000,560 s.7 r180; c:lutz/suit smile @1300,890 s1.5; p:towel @800,820 s1 r30
 + | And then it was ten past twelve, and there was soup on the *ceiling*.
 @cast cassian blank, vorn blank, sere sparkle, odo blank, tongs flat
-> 3 dine [zoom:1.3] | c:cassian smile @620,860 s1.9 act:reach; c:vorn blank @1050,940 s1.9
+> 3 dine [zoom:1.3] | c:cassian smile @620,890 s1.9 act:reach; c:vorn blank @1050,940 s1.9
 + | Cassian was at the far end. He was shaking hands with the *Headmaster*.
 tongs cry! [cu sparkle]| His Totality said *GOOD HANDS!* It's *DONE!* He's *BLESSED!*
 @snd cheer
@@ -474,7 +474,7 @@ lutz smile [med]| It's *nice*, though. It goes with the other hand.
 . 1.4 [xcu:odo flat]
 `,
 next: `
-> 2.4 beach | c:odo/swim flat @560,870 s2; c:lutz/swim sparkle @1040,870 s2
+> 2.4 beach | c:odo/swim flat @560,890 s2; c:lutz/swim sparkle @1040,890 s2
 + lutz sparkle!| *HOLIDAY!*
 > 2.4 beach | vorn/swim cry @800,450 s1.2
 + vorn cry| I *RUST*.
@@ -483,7 +483,7 @@ next: `
 
 /* ------------------------------------------------------------------ */
 EPISODES.push({ n: 19, s: 2, k: 7, title: 'A Day Off', about: "A trip to The Azure Isles™, to ask the moon to come back to work. There's a hole. There's a crab. There's one day left before the wedding.",
-thumb: 'beach | c:odo/swim flat @380,870 s2; c:lutz/swim sparkle @720,870 s2; solari smug @1200,500 s1; p:parasol @1420,420 s1.1',
+thumb: 'beach | c:odo/swim flat @380,890 s2; c:lutz/swim sparkle @720,890 s2; solari smug @1200,500 s1; p:parasol @1420,420 s1.1',
 credits: [['Hole', 'Lutz Amberger'], ['Swimwear', 'Approved by committee'], ['Tide', 'Undecided']],
 edbg: 'beachn',
 script: `
@@ -498,7 +498,7 @@ crake flat [med]| She's on a beach. You will need these.
 hedda flat [cu]| Who'd *wear* that?
 @snd dun
 ^ Everybody. By law.
-> 4 beach | c:hedda/swim flat @300,860 s1.6; c:odo/swim flat @560,860 s1.6; c:lutz/swim sparkle @820,860 s1.6; c:griz/swim flat @1080,860 s1.6; c:anselm/swim smile @1340,860 s1.6
+> 4 beach | c:hedda/swim flat @300,890 s1.6; c:odo/swim flat @560,890 s1.6; c:lutz/swim sparkle @820,890 s1.6; c:griz/swim flat @1080,890 s1.6; c:anselm/swim smile @1340,890 s1.6
 @op
 @wear odo swim
 @wear lutz swim
@@ -514,7 +514,7 @@ hedda flat [cu]| Who'd *wear* that?
 @wear pell swim
 @bg beach
 @music sunny
-> 5 beach [pan:l] | p:crab @300,800 s.8 act:walk; p:sandcastle @1100,790 s.7; c:marta smile @760,860 s1.4
+> 5 beach [pan:l] | p:crab @300,800 s.8 act:walk; p:sandcastle @1100,790 s.7; c:marta smile @760,890 s1.4
 + | This is the main beach of The Azure Isles™. It usually has a pirate war on it.
 @cast dagny soft, benedikt soft
 > 4 beach | dagny soft @560,440 s1.3; benedikt soft @1060,440 s1.3
@@ -533,7 +533,7 @@ benedikt soft [cu sparkle]| I'll put it *on*, my darling.
 sere think [cu]| Who left it *on?*
 odo soft [cu]| Nobody. It just does that. It comes in, and then it goes out.
 sere think [med]| Can't it make up its *mind?*
-> 3 beach [zoom:1.3] | c:sere sparkle @800,870 s2.1 act:hop; p:glow2 @800,860 s1.2
+> 3 beach [zoom:1.3] | c:sere sparkle @800,890 s1.91 act:hop; p:glow2 @800,860 s1.2
 + sere sparkle!| Mr Kettle! The ground here's *loose!*
 odo soft [cu]| That's sand.
 sere shock [cu]| Did they not *finish* it?
@@ -544,12 +544,12 @@ sere smile [cu]| They aren't showing *me*, Tongs. I can't see them for sand.
 @bg beach
 @music party
 @cast lutz smile, griz think, vorn think
-> 3 beach | c:lutz smile @800,880 s1.8 act:hop; p:hole @800,850 s1.2 front
+> 3 beach | c:lutz smile @800,890 s1.8 act:hop; p:hole @800,850 s1.2 front
 + | Lutz had dug a hole. That was all. It was just a hole.
 griz think [med]| How deep is it?
 lutz smile [cu]| *Deep*.
 griz soft [cu]| That's a good hole.
-> 4.4 beach | c:griz soft @300,860 s1.5; c:anselm soft @520,860 s1.5; c:norbert soft @1060,860 s1.5; c:vorn soft @1330,900 s1.5; p:hole @800,820 s1.3
+> 4.4 beach | c:griz soft @300,890 s1.5; c:anselm soft @520,890 s1.5; c:norbert soft @1060,890 s1.5; c:vorn soft @1330,890 s1.5; p:hole @800,820 s1.3
 + | By eleven o'clock every man on the beach was standing round it. Nobody could have told you *why*.
 vorn soft [cu]| YOU COULD PUT A *POST* IN THAT.
 anselm soft [cu]| You'd hit *water*, mind.
@@ -557,12 +557,12 @@ crowd think~| *Mm*.
 @cast cassian smile, lutz smile
 cassian smile [med]| I made a sandcastle.
 @snd shing
-> 3.4 beach [zoom:1.1] | p:sandcastle @800,560 s2.6; c:cassian smile @1300,870 s1.6
+> 3.4 beach [zoom:1.1] | p:sandcastle @800,560 s2.6; c:cassian smile @1300,890 s1.6
 + | It had four towers and a working drawbridge. It had *plumbing*.
 . 1.2 [cu:cassian smile]
 griz flat [cu]| It's no *hole*.
 cassian soft [cu]| No. You're quite right.
-> 2.4 beach | c:cassian sparkle @800,860 s1.8; c:lutz smile @1060,860 s1.7; p:hole @460,830 s1.1
+> 2.4 beach | c:cassian sparkle @800,890 s1.8; c:lutz smile @1060,890 s1.7; p:hole @460,830 s1.1
 + cassian sparkle| *May* I?
 @cast pell think, vorn blank
 pell think [med]| Is that a leak?
@@ -570,18 +570,18 @@ vorn shout! [cu]| IT'S THE *SEA*, MADAM.
 pell flat [cu]| Well, *somebody's* paying for it.
 @snd pen
 @cast norbert smile
-> 4 beach | c:norbert smile @800,870 s2; dagny flat @260,460 s1; benedikt flat @1360,460 s1
+> 4 beach | c:norbert smile @800,890 s2; dagny flat @260,460 s1; benedikt flat @1360,460 s1
 + norbert smile| It's so quiet here. I can finally say it. Good morning, everybody. I'm the...
 dagny shout! [cu]| You *THREW IT AWAY?*
 @snd thunder boom@.4
-> 1.8 inkburst [quake] | p:cloud @400,260 s2.4; p:cloud @1200,300 s2.6; c:norbert shout @800,870 s2
+> 1.8 inkburst [quake] | p:cloud @400,260 s2.4; p:cloud @1200,300 s2.6; c:norbert shout @800,890 s2
 ^ He said it all, that time. Nobody heard.
 . 1.4 crickets [cu:norbert blank]
 @eye norbert blank, lutz smile
 @bg beach
 @music night
 @cast solari smug, hedda flat, ione smile, odo
-> 4 beach | solari smug @1050,470 s1.2; p:deckchair @1050,800 s1.5; p:parasol @1390,470 s1.3; c:hedda flat @330,860 s1.6; c:ione smile @570,860 s1.6
+> 4 beach | solari smug @1050,470 s1.2; p:deckchair @1050,800 s1.5; p:parasol @1390,470 s1.3; c:hedda flat @330,890 s1.6; c:ione smile @570,890 s1.6
 + | She was at the quiet end. She'd got a drink with an umbrella in it. The umbrella had its own *umbrella*.
 ione smile [med]| Hello, Nana.
 solari smug [cu]| *No*.
@@ -619,13 +619,13 @@ solari smug [cu]| When I get a day off, I'll come back to work. Not before. Now 
 + | I'd brought the photograph with me. I thought that it could use some *sun*.
 > 2 beach | p:crab @1000,800 s1.2 act:walk; p:photo @1000,690 s.5 act:shake
 !! odo horror | CRAB
-> 2.2 beach | p:crab @1000,800 s1.2 > @1800,800 s1.2 act:run e:in; p:photo @1000,680 s.5 > @1800,680 s.5 act:shake e:in; c:odo shout @300,860 s1.7 > @1100,860 s1.7 act:run e:lin
+> 2.2 beach | p:crab @1000,800 s1.2 > @1800,800 s1.2 act:run e:in; p:photo @1000,680 s.5 > @1800,680 s.5 act:shake e:in; c:odo shout @300,890 s1.7 > @1100,890 s1.7 act:run e:lin
 + odo shout!| THAT'S MY *HAND!*
-> 2 beach | p:crab @300,800 s1.2 > @760,800 s1.2 act:run e:lin; c:odo horror @40,860 s1.7 > @560,860 s1.7 act:run e:lin; p:photo @300,680 s.5 > @760,680 s.5 e:lin; p:hole @1080,840 s1
+> 2 beach | p:crab @300,800 s1.2 > @760,800 s1.2 act:run e:lin; c:odo horror @40,890 s1.7 > @560,890 s1.7 act:run e:lin; p:photo @300,680 s.5 > @760,680 s.5 e:lin; p:hole @1080,840 s1
 @snd whoosh
-> 1.2 beach | p:hole @1060,840 s1.1; c:odo horror @900,860 s1.6 > @1040,1100 s1.6 r60 act:fall e:in; p:crab @860,800 s1.2 > @1040,1000 s1.2 e:in; p:photo @860,660 s.5 > @1040,1000 s.5 r80 e:in
+> 1.2 beach | p:hole @1060,840 s1.1; c:odo horror @900,597 s1.6 > @1040,1100 s1.6 r60 act:fall e:in; p:crab @860,800 s1.2 > @1040,1000 s1.2 e:in; p:photo @860,660 s.5 > @1040,1000 s.5 r80 e:in
 # DONK
-> 3.4 void [zoom:1.1] | c:odo flat @620,860 s1.6; c:vorn flat @1000,900 s1.6; c:norbert smile @1290,860 s1.3; p:crab @400,840 s.8; p:photo @620,430 s.5
+> 3.4 void [zoom:1.1] | c:odo flat @620,890 s1.6; c:vorn flat @1000,890 s1.55; c:norbert smile @1290,890 s1.3; p:crab @400,840 s.8; p:photo @620,430 s.5
 + vorn flat| WELCOME TO THE *HOLE*.
 odo flat [cu void]| How long have you been *down* here?
 norbert smile [cu void]| It's very *nice*. Nobody interrupts.
@@ -634,7 +634,7 @@ norbert smile [cu void]| It's very *nice*. Nobody interrupts.
 @bg beachn
 @music waltz
 @cast sere soft, odo soft
-> 5.4 beachn | c:sere soft @640,860 s1.8; p:shell @770,700 s.5; c:odo soft @1010,860 s1.8 flip
+> 5.4 beachn | c:sere soft @640,890 s1.8; p:shell @770,700 s.5; c:odo soft @1010,890 s1.8 flip
 + | In the evening the others lit a fire. She was down by the water, picking up shells and putting them *back*.
 sere smile [med]| I've added it to my list. Sand. Wet sand. A *crab*, but he said that he didn't mind.
 odo soft [cu]| That's a good list.
@@ -655,7 +655,7 @@ odo soft [cu]| Some day.
 @bg beachn
 @music sad
 @cast odo flat, lutz soft
-> 4 beachn | c:odo flat @620,870 s1.8; c:lutz soft @980,870 s1.8; p:glow2 @800,820 s1.6 act:pulse; p:ash @800,850 s1
+> 4 beachn | c:odo flat @620,890 s1.8; c:lutz soft @980,890 s1.8; p:glow2 @800,820 s1.6 act:pulse; p:ash @800,850 s1
 + | It was gone midnight. It was just Lutz and me, and what was left of the *fire*.
 lutz soft [med]| When is it?
 odo flat [cu]| It's *tomorrow*, Lutz. It's on Tuesday.
@@ -674,7 +674,7 @@ lutz soft [cu]| Right.
 odo think [cu]| Where are you going?
 lutz smile [med]| *Toilet*.
 odo think [cu]| With a *bag?*
-> 4 beachn | c:lutz smile @900,870 s1.8 > @1750,860 s1.8 act:walk e:lin; c:odo think @500,870 s1.8
+> 4 beachn | c:lutz smile @900,890 s1.8 > @1750,890 s1.8 act:walk e:lin; c:odo think @500,890 s1.8
 + lutz smile| I may be some *time*.
 @music -
 . 2 wind [xcu:odo sleepy]
@@ -683,7 +683,7 @@ odo think [cu]| With a *bag?*
 @music hours
 @cast grackle smile, lutz flat
 @snd creak
-> 4 hours | grackle smile @800,430 s1.1; p:cardtable @800,800 s1.1 front; c:lutz/swim flat @400,860 s1.7
+> 4 hours | grackle smile @800,430 s1.1; p:cardtable @800,800 s1.1 front; c:lutz/swim flat @400,890 s1.7
 + grackle smile| Good evening, sir. Same again?
 lutz flat [cu]| Yes, please.
 grackle smile [med]| Splendid. And what would sir like to *win?*
@@ -698,7 +698,7 @@ grackle think [cu]| Then what would sir like to *lose?*
 @snd dun
 `,
 next: `
-> 2.4 dorm | c:odo blank @800,870 s2.1; p:=MONDAY @400,430 s1 r-6; p:=WED @1200,430 s1 r6
+> 2.4 dorm | c:odo blank @800,890 s2.05; p:=MONDAY @400,430 s1 r-6; p:=WED @1200,430 s1 r6
 + odo blank| Lutz? What day is it?
 > 2 grey | hedda think @800,450 s1.6
 + hedda think| "*Tuesday*"? Is that a *cheese?*
@@ -707,14 +707,14 @@ next: `
 
 /* ------------------------------------------------------------------ */
 EPISODES.push({ n: 20, s: 2, k: 8, title: 'The Day After Monday', about: "Lutz has fixed it. There can't be a wedding on Tuesday, because there isn't a Tuesday. It turns out that Tuesday was holding something up.",
-thumb: 'gap | c:odo blank @560,870 s2.1; c:lutz grin @1050,870 s2.1; p:"TUES?" @800,230 s1.3 r-4',
+thumb: 'gap | c:odo blank @560,890 s2.05; c:lutz grin @1050,890 s2.05; p:"TUES?" @800,120 s1 r-4',
 credits: [['Tuesday', 'Did not appear'], ['Bins', 'Not collected'], ['Cup', '1 (one). Rest in peace.']],
 edbg: 'corridor',
 script: `
 @bg dorm
 @music tick
 @cast odo sleepy, lutz grin
-> 3.4 dorm | c:odo sleepy @400,860 s1.7; c:lutz/pinny grin @900,860 s1.8; p:pie @1040,640 s.6
+> 3.4 dorm | c:odo sleepy @400,890 s1.7; c:lutz/pinny grin @900,890 s1.8; p:pie @1040,640 s.6
 + lutz grin| Good morning! I've made *breakfast!*
 odo sleepy [cu]| What's happened?
 lutz smile [cu]| Nothing.
@@ -766,13 +766,13 @@ lutz grin [cu]| *NO*.
 @music party
 !! odo sparkle, lutz sparkle | THERE'S NO WEDDING
 @snd cheer
-> 2.6 burst | c:odo laugh @560,870 s2 act:jump; c:lutz laugh @1040,870 s2 act:jump
+> 2.6 burst | c:odo laugh @560,890 s1.91 act:jump; c:lutz laugh @1040,890 s1.91 act:jump
 + odo laugh!| You're a *GENIUS!*
-> 1.6 landed | c:odo laugh @300,860 s1.6 > @1300,860 s1.6 act:hop e:lin; c:lutz laugh @120,860 s1.6 > @1120,860 s1.6 act:hop e:lin
+> 1.6 landed | c:odo laugh @300,890 s1.6 > @1300,890 s1.6 act:hop e:lin; c:lutz laugh @120,890 s1.6 > @1120,890 s1.6 act:hop e:lin
 > 1.4 roofs | c:odo laugh @600,640 s1.6 act:jump; c:lutz laugh @1000,640 s1.6 act:jump
 @snd bell bell@.6 bell@1.2
 @music -
-> 2 landed | c:odo laugh @600,860 s1.7; c:lutz laugh @960,860 s1.7
+> 2 landed | c:odo laugh @600,890 s1.7; c:lutz laugh @960,890 s1.7
 @bg landed
 @cast tongs flat, odo blank, lutz smile
 odo think [cu]| What are the *bells* for?
@@ -789,7 +789,7 @@ tongs flat [cu]| *Yesterday*.
 lutz blank~ [cu]| Oh, that's *clever*.
 @bg aisle
 @music waltz
-> 4 aisle | c:cassian smile @860,820 s1.3; c:vorn cry @1230,900 s1.4; c:tongs cry @420,860 s1.3; c:umber smile @240,860 s1.3
+> 4 aisle | c:cassian smile @860,890 s1.3; c:vorn cry @1230,890 s1.4; c:tongs cry @420,890 s1.3; c:umber smile @240,890 s1.3
 + | So at noon there we all were. There was an arch. There were chairs. It took me a while to see what was *wrong*.
 @cast hedda flat, odo sick, lutz flat
 hedda flat [med]| Where's the *cake?*
@@ -820,9 +820,9 @@ hedda flat [cu]| Six, Odo. There are *six days* in a week.
 @cast griz sick, anselm sick
 griz sick [cu]| What's that *SMELL?*
 anselm sick [cu]| It's *Wednesday's*. But it's come *early*.
-> 4.4 hall2 | c:pell think @560,860 s1.7; p:meter @860,560 s1.1; p:splash2 @1160,820 s1
+> 4.4 hall2 | c:pell think @560,890 s1.7; p:meter @860,560 s1.1; p:splash2 @1160,820 s1
 + pell think| I always do the pipes on a... on a... Well, they've not been *done*.
-> 4 bazaar3 | c:grubb think @800,860 s1.9; p:pie @1040,640 s.7; p:wasp @1100,430 s.6 act:float
+> 4 bazaar3 | c:grubb think @800,890 s1.9; p:pie @1040,640 s.7; p:wasp @1100,430 s.6 act:float
 + | It turned out that Tuesday was when Grubb washed his *hands*.
 !! lutz sick | I HAD A PIE
 @bg hall2
@@ -830,7 +830,7 @@ anselm sick [cu]| It's *Wednesday's*. But it's come *early*.
 @cast norbert smile, odo think
 @ghost norbert sere
 norbert smile [med]| Hello, Odo. Could I have a *word?*
-> 4.4 hall2 | c:norbert smile @800,860 s2 o.35; c:odo shock @1180,860 s1.7 flip
+> 4.4 hall2 | c:norbert smile @800,890 s2 o.35; c:odo shock @1180,890 s1.7 flip
 + norbert smile| It's a bit silly. I seem to be coming *off*.
 odo horror [cu]| Norbert. I can see the *wall*.
 norbert think [cu]| My mother always told me I was born on a... on a...
@@ -839,7 +839,7 @@ norbert blank~ [cu gray]| Odo? What *was* I born on?
 @snd dun
 !! odo horror, lutz horror | HE WAS BORN ON A TUESDAY
 @snd steps
-> 1.6 chase | c:odo horror @560,850 s1.8 act:run; c:lutz horror @1000,850 s1.8 act:run
+> 1.6 chase | c:odo horror @560,890 s1.8 act:run; c:lutz horror @1000,890 s1.8 act:run
 + odo shout!| Who *ELSE* was born on a Tuesday?
 @music -
 > 3.4 celest [sepia] | sere smile @800,450 s1.5; p:spark @500,250 s.4; p:spark @1120,280 s.5
@@ -847,7 +847,7 @@ norbert blank~ [cu gray]| Odo? What *was* I born on?
 . 1.8 wind [xcu:odo blank]
 @bg dorm0
 @cast odo horror
-> 1.4 dorm0 | c:odo horror @-200,860 s1.8 > @1000,860 s1.8 act:run e:out
+> 1.4 dorm0 | c:odo horror @-200,890 s1.8 > @1000,890 s1.8 act:run e:out
 @snd creak
 > 3.2 dorm0 [zoom:1.5] | p:photo0 @800,440 s1.15
 . 2 [xcu:odo horror]
@@ -857,7 +857,7 @@ norbert blank~ [cu gray]| Odo? What *was* I born on?
 @bg landed
 @music awe
 @cast sere think, odo horror
-> 4.4 landed | c:sere think @740,860 s1.9 o.45; c:odo horror @1160,860 s1.8 flip
+> 4.4 landed | c:sere think @740,890 s1.9 o.45; c:odo horror @1160,890 s1.8 flip
 + sere smile| Mr Kettle! *Look!* When I hold it up, I can see the *grass!*
 odo horror [cu]| Does it *hurt?*
 sere think [cu]| No. It's only rather *quiet*. I thanked a door this morning, and I don't think it *noticed*.
@@ -913,7 +913,7 @@ crake flat [med]| It's a perfectly plain, dull, decent day, and it's what the sk
 crake flat [med]| We'll get it back. It'll be at the Bazaar. It'll be a pawnbroker, or a *witch*.
 crake flat [cu]| Who did you play?
 @snd clink
-> 2.6 study [zoom:1.3] | c:crake flat @800,860 s2.1; p:cup @960,620 s.6
+> 2.6 study [zoom:1.3] | c:crake flat @800,890 s2.05; p:cup @960,620 s.6
 + lutz soft| It was a *bird*. He was ever so polite.
 lutz soft [cu]| Mr Grackle.
 @music -
@@ -930,7 +930,7 @@ lutz soft [cu]| Mr Grackle.
 next: `
 > 2.6 void [sepia] | ottilie smug @800,450 s1.6
 + ottilie smug| One more hand. And then I'll *stop*.
-> 2.4 corridor | c:odo blank @560,870 s1.9; c:lutz blank @1040,870 s1.9
+> 2.4 corridor | c:odo blank @560,890 s1.9; c:lutz blank @1040,890 s1.9
 + lutz blank| Has that always been *there?*
 @card Episode 9: Someday | It's one word.
 ` });
