@@ -1,5 +1,5 @@
 /* Season two, episodes 1 to 4 */
-EPISODES.push({ n: 13, s: 2, k: 1, title: 'Same Again', about: "A new year. Odo has a photograph of a hand, and it's going well. Then two strangers arrive at the gate, and one of them is here to close the school.",
+EPISODES.push({ n: 13, voice: 1, s: 2, k: 1, title: 'Same Again', about: "A new year. Odo has a photograph of a hand, and it's going well. Then two strangers arrive at the gate, and one of them is here to close the school.",
 thumb: 'dorm [zoom:1.25] | c:odo soft @690,890 s2.05; c:lutz flat @1050,890 s2 flip; p:spark @1250,330 s1',
 credits: [['Hand model', 'Princess Serelune (left)'], ['Candles', 'Eleven. There were twelve.'], ['Episode 13™', 'Never impending']],
 script: `
@@ -283,7 +283,7 @@ next: `
 ` });
 
 /* ------------------------------------------------------------------ */
-EPISODES.push({ n: 14, s: 2, k: 2, title: 'Ground Rules', about: "The Princess has never fallen over. Odo has. He's appointed to teach her everything he knows about the floor.",
+EPISODES.push({ n: 14, voice: 1, s: 2, k: 2, title: 'Ground Rules', about: "The Princess has never fallen over. Odo has. He's appointed to teach her everything he knows about the floor.",
 thumb: 'landed [zoom:1.1] | c:sere sparkle @560,890 s2.05; c:odo soft @1080,890 s2; p:umbrella @560,300 s1.3',
 credits: [['Mud', 'Local'], ['Puddle', 'Plim, as himself'], ['Stopcocks', 'None found']],
 script: `
@@ -502,7 +502,7 @@ next: `
 ` });
 
 /* ------------------------------------------------------------------ */
-EPISODES.push({ n: 15, s: 2, k: 3, title: 'The Full Version', about: "There are two Chosen Ones and only one destiny. One man's got the whole book. The other has a leaflet with a dentist on the back.",
+EPISODES.push({ n: 15, voice: 1, s: 2, k: 3, title: 'The Full Version', about: "There are two Chosen Ones and only one destiny. One man's got the whole book. The other has a leaflet with a dentist on the back.",
 thumb: 'burst [zoom:1.1] | cassian smile @470,450 s1.5; lutz angry @1130,450 s1.5; p:bigbook @800,700 s.8',
 credits: [['Toast', 'Sir Cassian Vale'], ['Referee', 'A goat'], ['Sword', 'Harken & Sons, overdue']],
 script: `
@@ -720,7 +720,7 @@ next: `
 ` });
 
 /* ------------------------------------------------------------------ */
-EPISODES.push({ n: 16, s: 2, k: 4, title: 'Part-Time', about: "The Princess needs a pair of shoes. So Odo gets a job at The Midnight Bazaar™. Then he gets four more. Then somebody deals Lutz a hand.",
+EPISODES.push({ n: 16, voice: 1, s: 2, k: 4, title: 'Part-Time', about: "The Princess needs a pair of shoes. So Odo gets a job at The Midnight Bazaar™. Then he gets four more. Then somebody deals Lutz a hand.",
 thumb: 'bazaar3 [zoom:1.15] | c:odo/apron flat @600,890 s2.05; c:lutz/apron sparkle @1040,890 s2.05; p:pie @820,480 s1.3',
 credits: [['Pies', "Please don't ask"], ['Sock futures', 'Collapsed'], ['Ham', 'It was always going to be a ham']],
 script: `

@@ -258,7 +258,7 @@ next: `
 @card Episode 2: Friendship Day | It is not a holiday. It is a warning.
 ` });
 
-EPISODES.push({ n: 2, title: 'Friendship Day', about: "The other academy comes down for a visit. Odo sees a hand, and it ruins him. He is then fired out of a cannon at the rest of her.",
+EPISODES.push({ n: 2, voice: 1, title: 'Friendship Day', about: "The other academy comes down for a visit. Odo sees a hand, and it ruins him. He is then fired out of a cannon at the rest of her.",
 thumb: 'up | c:odo/barrel sparkle @620,470 s2.1 r14 act:fall; c:lutz/barrel grin @1130,400 s1.8 r-20 act:fall; p:trousers @270,280 s1.1 r-30',
 credits: [['Gerald', 'Himself'], ['Hand', 'By appointment']],
 script: `
@@ -487,7 +487,7 @@ next: `
 @card Episode 3: The Midnight Bazaar™ | You owe us four crowns for reading that.
 ` });
 
-EPISODES.push({ n: 3, title: 'The Midnight Bazaar™', about: "Two men are sent to buy one bowl. By dawn they have the bowl, a carpet with a phobia, and no clothes between them.",
+EPISODES.push({ n: 3, voice: 1, title: 'The Midnight Bazaar™', about: "Two men are sent to buy one bowl. By dawn they have the bowl, a carpet with a phobia, and no clothes between them.",
 thumb: 'bazaar | p:carpet2 @800,760 s1.3 r-4; c:odo/barrel evil @580,830 s2.1 act:sit pose:hips; c:lutz/barrel horror @1020,810 s2.1 act:sit pose:cheeks',
 credits: [['Legal', 'Snib, Snib and Grackle'], ['The Oracle', 'Played by a goat'], ['The goat', 'Played by the Oracle']],
 script: `
@@ -718,7 +718,7 @@ next: `
 @card Episode 4: Dear Princess | Kiss. Kiss. Kiss.
 ` });
 
-EPISODES.push({ n: 4, title: 'Dear Princess', about: "Odo writes a love letter with the help of his friends. All outgoing post is read aloud at breakfast, for reasons of security.",
+EPISODES.push({ n: 4, voice: 1, title: 'Dear Princess', about: "Odo writes a love letter with the help of his friends. All outgoing post is read aloud at breakfast, for reasons of security.",
 thumb: 'hall | vorn cry @800,420 s1.4; p:letter @1230,560 s1.6 r8; c:odo horror @340,870 s1.8',
 credits: [['Letter by', 'Odo Kessling'], ['Kisses by', 'Lutz Amberger'], ['Spelling', 'No']],
 script: `

@@ -1,5 +1,5 @@
 /* Season two, episodes 9 to 12 */
-EPISODES.push({ n: 21, s: 2, k: 9, title: 'Someday', about: "Fifty years ago there was an eighth day of the week, and a girl who had never lost at cards. Then there was only the girl.",
+EPISODES.push({ n: 21, voice: 1, s: 2, k: 9, title: 'Someday', about: "Fifty years ago there was an eighth day of the week, and a girl who had never lost at cards. Then there was only the girl.",
 thumb: 'hours [sepia] | ottilie smug @620,450 s1.5; grackle smile @1160,440 s1.2; p:cards @300,640 s1.2',
 credits: [['The eighth day', 'As remembered'], ['Cup', 'The other one'], ['Leak', 'About a day a week']],
 edbg: 'study',
@@ -206,7 +206,7 @@ next: `
 ` });
 
 /* ------------------------------------------------------------------ */
-EPISODES.push({ n: 22, s: 2, k: 10, title: 'The Gap in the Week', about: "Between Monday and Wednesday there's a place where everything goes when you've lost it. It's mostly socks. It's also four o'clock.",
+EPISODES.push({ n: 22, voice: 1, s: 2, k: 10, title: 'The Gap in the Week', about: "Between Monday and Wednesday there's a place where everything goes when you've lost it. It's mostly socks. It's also four o'clock.",
 thumb: 'gap | c:cassian sparkle @480,890 s1.9; c:odo flat @800,890 s1.9; c:hedda horror @1120,890 s1.9; p:sock @1330,430 s1.2',
 credits: [['Lost weekend', 'Griz Ostermann'], ['Four o\'clock', 'Itself'], ['Left turn', 'Sir Cassian Vale']],
 edbg: 'gap',
@@ -412,7 +412,7 @@ next: `
 ` });
 
 /* ------------------------------------------------------------------ */
-EPISODES.push({ n: 23, s: 2, k: 11, title: 'One More Hand', about: "The game has one rule. You can leave whenever you're ahead. In six hundred years, nobody has.",
+EPISODES.push({ n: 23, voice: 1, s: 2, k: 11, title: 'One More Hand', about: "The game has one rule. You can leave whenever you're ahead. In six hundred years, nobody has.",
 thumb: 'cards | grackle smile @1130,430 s1.4; c:odo flat @480,890 s2.05; p:two @800,660 s1.1 r-8',
 credits: [['Insert song', '"Leave!" (from season one)'], ['Pair', 'There is such a thing'], ['The chair', 'Empty']],
 edbg: 'alley',
@@ -727,7 +727,7 @@ next: `
 ` });
 
 /* ------------------------------------------------------------------ */
-EPISODES.push({ n: 24, s: 2, k: 12, title: 'Some Day', about: "Everything that anybody ever said they'd do some day is due today. So is Norbert's sentence. So is the hand.",
+EPISODES.push({ n: 24, voice: 1, s: 2, k: 12, title: 'Some Day', about: "Everything that anybody ever said they'd do some day is due today. So is Norbert's sentence. So is the hand.",
 thumb: 'night | lull sleepy @1130,400 s.8; c:odo soft @440,890 s2.05; c:sere sparkle @760,890 s2.05; p:spark @240,250 s1',
 credits: [['Inspector', 'Norbert Quill'], ['Water Board', 'Miss Pell'], ['Left hand', 'Princess Serelune'], ['Right hand', 'Odo Kessling'], ['Day off', 'Yours. You should take it.']],
 edbg: 'balcony',

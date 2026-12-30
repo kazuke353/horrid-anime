@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>Absolutely Horrid, Darling: The Animation</title>
-<meta name="claude:search" content="A two-season, twenty-four-episode animated comedy series that plays in the browser, with an opening song and an ending song for each season, eyecatches and next-episode previews. Two hopeless students at the Magical Academy Veyrholt drink the third moon, and one of them falls in love with a princess who thinks he mends gutters. In season two, somebody loses a day of the week at cards, and it was the day of the wedding.">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Two students drink a moon. It was the third one. They only had three. An animated comedy in two seasons.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#120d26">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -15,28 +15,34 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Reggae+One&family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
-<link rel="stylesheet" href="anime/anime.css">
+<link rel="stylesheet" href="video/watch.css">
 </head>
 <body>
-<noscript>This show needs JavaScript.</noscript>
-<script src="js/cast.js"></script>
-<script src="js/places.js"></script>
-<script src="js/sound.js"></script>
-<script src="anime/air.js"></script>
-<script src="anime/extras.js"></script>
-<script src="anime/bits.js"></script>
-<script src="anime/s2-cast.js"></script>
-<script src="anime/s2-places.js"></script>
-<script src="anime/body.js"></script><script src="anime/acting.js"></script><script src="anime/film.js"></script>
-<script src="anime/opening.js"></script>
-<script src="anime/s2-opening.js"></script>
-<script src="anime/ep-1.js"></script>
-<script src="anime/ep-2.js"></script>
-<script src="anime/ep-3.js"></script>
-<script src="anime/s2-ep-1.js"></script>
-<script src="anime/s2-ep-2.js"></script>
-<script src="anime/s2-ep-3.js"></script>
-<script src="anime/player.js"></script>
-<script>TV.start();</script>
+<section class="tv" id="tv"><div class="box" id="box">
+  <video id="v" playsinline webkit-playsinline x-webkit-airplay="allow" preload="metadata"></video>
+  <div class="subs" id="subs"></div>
+  <button class="big" id="big" aria-label="Play"></button>
+  <p class="oops" id="oops" hidden></p>
+  <button class="skip" id="skip" hidden></button>
+  <div class="ctl" id="ctl">
+    <div class="seek" id="seek" role="slider" tabindex="0" aria-label="Seek"><i class="got" id="got"></i><i class="fill" id="fill"></i><span id="marks"></span><i class="knob" id="knob"></i></div>
+    <div class="btns">
+      <button id="play" aria-label="Play or pause"></button><button id="rew" aria-label="Back ten seconds"></button><button id="fwd" aria-label="Forward ten seconds"></button><button id="nxt" aria-label="Next episode"></button>
+      <span class="time" id="time"></span><span class="gap"></span>
+      <span class="ab" id="ab" role="group" aria-label="Voices" hidden><button id="sub">Sub</button><button id="dub">Dub</button></span><button id="cc" aria-label="Subtitles">CC</button>
+      <button id="mute" aria-label="Mute"></button><input id="vol" type="range" min="0" max="1" step=".05" aria-label="Volume">
+      <button id="cast" aria-label="Play on a TV" hidden></button><button id="full" aria-label="Full screen"></button>
+    </div>
+  </div>
+</div></section>
+<main>
+  <header><div><p class="epn" id="epn"></p><h1 id="ept"></h1><p id="eps"></p></div><p class="tip"><a id="save" download>Save this episode</a> <span id="mb"></span><br>It is an ordinary video file. It plays from a USB stick on most TVs.</p></header>
+  <div class="tabs" id="tabs" role="group" aria-label="Season"><button data-s="1">Season one</button><button data-s="2">Season two</button></div>
+  <p class="about" id="about"></p>
+  <ol class="list" id="list"></ol>
+  <footer><p>There is also <a href="anime.html">the version your browser draws by itself</a>, with everybody speaking Veyrholtish. The voices here are computer generated, and nobody real was copied.</p></footer>
+</main>
+<script src="video/list.js"></script>
+<script src="video/watch.js"></script>
 </body>
 </html>

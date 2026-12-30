@@ -1,5 +1,5 @@
 /* Episodes 9 to 12. */
-EPISODES.push({ n: 9, title: 'Something Green', about: "A hangover cure in three parts. The first part is in a forest full of illusions, and it's looking at them.",
+EPISODES.push({ n: 9, voice: 1, title: 'Something Green', about: "A hangover cure in three parts. The first part is in a forest full of illusions, and it's looking at them.",
 thumb: 'forest | stag flat @1130,470 s1.5; c:lutz grin @200,890 s1.9 pose:hips; c:lutz smile @470,890 s1.9 pose:wave; c:lutz smile @740,890 s1.9 pose:clasp',
 edbg: 'ruins', credits: [['Warden of the Expanse', 'It would rather not say'], ['Peer review', 'H. Brandt'], ['Lutzes', 'Five, briefly'], ['Badger', 'By arrangement']],
 script: `
@@ -282,7 +282,7 @@ next: `
 @card Episode 10: Something Cold, Something That Fizzes | Please do not make her laugh.
 ` });
 
-EPISODES.push({ n: 10, title: 'Something Cold, Something That Fizzes', about: "A dragon who has been legally renamed, a laugh that has killed a cow, and a pirate king's marriage.",
+EPISODES.push({ n: 10, voice: 1, title: 'Something Cold, Something That Fizzes', about: "A dragon who has been legally renamed, a laugh that has killed a cow, and a pirate king's marriage.",
 thumb: 'cave | wyrm grin @1080,470 s1.35; hedda horror @430,450 s1.35; p:feather @760,300 s1.4 r40',
 edbg: 'isles', credits: [['The laugh', 'Hedda Brandt. Performed live. Never again.'], ['The mountain', 'South face only'], ['Cannons', 'His lawyer'], ['Socks', '9']],
 script: `
@@ -584,7 +584,7 @@ next: `
 @card Episode 11: The Sunken Abyss™ | It is only a door.
 ` });
 
-EPISODES.push({ n: 11, title: 'The Sunken Abyss™', about: "The deepest water in the world. At the bottom there's a gate, a desk, and a form.",
+EPISODES.push({ n: 11, voice: 1, title: 'The Sunken Abyss™', about: "The deepest water in the world. At the bottom there's a gate, a desk, and a form.",
 thumb: 'gate13 | attendant cry @1050,470 s1.45; c:odo horror @260,890 s2 pose:cheeks; c:lutz sick @560,890 s2 pose:mouth',
 edbg: 'sea', credits: [['Doom', 'Never impending'], ['The deep', 'Itself'], ['Crayon', 'Burnt orange'], ['Sword', 'Returned Tuesday']],
 script: `
@@ -839,7 +839,7 @@ next: `
 @card Episode 12: Final Marks | Bring a handkerchief. A clean one.
 ` });
 
-EPISODES.push({ n: 12, title: 'Final Marks', about: "A trial. A verdict. A form that nobody read. And one question, asked in front of four hundred people.",
+EPISODES.push({ n: 12, voice: 1, title: 'Final Marks', about: "A trial. A verdict. A form that nobody read. And one question, asked in front of four hundred people.",
 thumb: 'landed | sere smile @1100,440 s1.4; odo sparkle @480,440 s1.4',
 edbg: 'cellar', credits: [['Her hand', 'Itself. The left one.'], ['The gutters', 'Held'], ['The third moon', '© Hedda Brandt'], ['Thank you for watching', 'Four crowns']],
 script: `

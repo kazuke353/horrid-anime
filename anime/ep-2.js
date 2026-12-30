@@ -1,5 +1,5 @@
 /* Episodes 5 to 8 */
-EPISODES.push({ n: 5, title: 'The Siege of Little Dreading', about: "Every autumn the first years must take a village by force. The village has done this six hundred times, and it has made sandwiches.",
+EPISODES.push({ n: 5, voice: 1, title: 'The Siege of Little Dreading', about: "Every autumn the first years must take a village by force. The village has done this six hundred times, and it has made sandwiches.",
 thumb: 'village | c:odo horror @470,890 s2 pose:up2; c:maud evil @1000,890 s2.7 pose:hip1 flip',
 credits: [['The children', 'Not the children! (Derek)'], ['Cake', 'Mrs Pim, 91'], ['Defence', 'Maud, 6']],
 script: `
@@ -205,7 +205,7 @@ next: `
 @card Episode 6: Three Thousand Feet | Do not stand in the spoon.
 ` });
 
-EPISODES.push({ n: 6, title: 'Three Thousand Feet', about: "Her window is three thousand feet up. His friends have three ideas, and one of them is called Margaret.",
+EPISODES.push({ n: 6, voice: 1, title: 'Three Thousand Feet', about: "Her window is three thousand feet up. His friends have three ideas, and one of them is called Margaret.",
 thumb: 'balcony | sere smile @1080,430 s1.35; c:odo/barrel sparkle @440,890 s2.05 pose:clasp; p:cake @190,330 s.8 r-20',
 edbg: 'up', credits: [['Margaret', 'Herself, 319 years old'], ['Wasp', 'Uncredited'], ['Lift', 'Behind the kitchens']],
 script: `
@@ -412,7 +412,7 @@ next: `
 @card Episode 7: Two Elves | Contains gravy.
 ` });
 
-EPISODES.push({ n: 7, title: 'Two Elves', about: "The princess is choosing who will dance with her at midnight. The party is for Elves only, so Odo and Lutz go to see a man about some ears.",
+EPISODES.push({ n: 7, voice: 1, title: 'Two Elves', about: "The princess is choosing who will dance with her at midnight. The party is for Elves only, so Odo and Lutz go to see a man about some ears.",
 thumb: 'garden | odo/elf blank @520,430 s1.45; lutz/elf smug @1090,430 s1.45; p:swan @800,790 s1.1',
 edbg: 'garden', credits: [['Ears', 'Grubb. Shortcrust, puff.'], ['Swans', 'Eleven'], ['Swans who had to lie down', 'One']],
 script: `
@@ -623,7 +623,7 @@ next: `
 @card Episode 8: The Toast | You know what is coming.
 ` });
 
-EPISODES.push({ n: 8, title: 'The Toast', about: "The last night of term. Three moons, two academies, one bowl of punch, and one rule.",
+EPISODES.push({ n: 8, voice: 1, title: 'The Toast', about: "The last night of term. Three moons, two academies, one bowl of punch, and one rule.",
 thumb: 'roof | hedda horror @800,450 s1.7; p:"DO_NOT" @330,240 s1 r-8; p:bowl @1300,700 s1.2',
 edbg: 'roof2', credits: [['The third moon', 'Herself'], ['Napkins', 'Hedda Brandt'], ['Napkin that did it', 'Swan, eleventh from the left'], ['Punch', 'Do not ask']],
 script: `

@@ -1,5 +1,5 @@
 /* Season two, episodes 5 to 8 */
-EPISODES.push({ n: 17, s: 2, k: 5, title: 'Sports Day', about: "Celestara against Veyrholt. The score over ninety years is ninety to nil. Odo is going to run a race with three legs, and one of them's hers.",
+EPISODES.push({ n: 17, voice: 1, s: 2, k: 5, title: 'Sports Day', about: "Celestara against Veyrholt. The score over ninety years is ninety to nil. Odo is going to run a race with three legs, and one of them's hers.",
 thumb: 'sports [zoom:1.1] | c:odo/sport horror @560,890 s2 act:run; p:leg @800,700 s.72; c:sere/sport laugh @1040,890 s2 act:run',
 credits: [['Middle leg', 'Oak'], ['Egg', 'Itself'], ['Scarf', 'Four hundred yards, plain and purl']],
 edbg: 'sports',
@@ -253,7 +253,7 @@ next: `
 ` });
 
 /* ------------------------------------------------------------------ */
-EPISODES.push({ n: 18, s: 2, k: 6, title: 'Seven Minutes', about: "Her father is an eclipse. He can only visit for seven minutes, and he has to eat, meet the groom and give his blessing. It'll be dark.",
+EPISODES.push({ n: 18, voice: 1, s: 2, k: 6, title: 'Seven Minutes', about: "Her father is an eclipse. He can only visit for seven minutes, and he has to eat, meet the groom and give his blessing. It'll be dark.",
 thumb: 'void [zoom:1.05] | eclipse angry @1080,430 s1.3; c:odo/suit blank @420,890 s2.05',
 credits: [['Soup', 'All of it, eventually'], ['Lighting', 'None'], ['Extra pair of eyes', 'Never explained']],
 edbg: 'night',
@@ -482,7 +482,7 @@ next: `
 ` });
 
 /* ------------------------------------------------------------------ */
-EPISODES.push({ n: 19, s: 2, k: 7, title: 'A Day Off', about: "A trip to The Azure Isles™, to ask the moon to come back to work. There's a hole. There's a crab. There's one day left before the wedding.",
+EPISODES.push({ n: 19, voice: 1, s: 2, k: 7, title: 'A Day Off', about: "A trip to The Azure Isles™, to ask the moon to come back to work. There's a hole. There's a crab. There's one day left before the wedding.",
 thumb: 'beach | c:odo/swim flat @380,890 s2; c:lutz/swim sparkle @720,890 s2; solari smug @1200,500 s1; p:parasol @1420,420 s1.1',
 credits: [['Hole', 'Lutz Amberger'], ['Swimwear', 'Approved by committee'], ['Tide', 'Undecided']],
 edbg: 'beachn',
@@ -706,7 +706,7 @@ next: `
 ` });
 
 /* ------------------------------------------------------------------ */
-EPISODES.push({ n: 20, s: 2, k: 8, title: 'The Day After Monday', about: "Lutz has fixed it. There can't be a wedding on Tuesday, because there isn't a Tuesday. It turns out that Tuesday was holding something up.",
+EPISODES.push({ n: 20, voice: 1, s: 2, k: 8, title: 'The Day After Monday', about: "Lutz has fixed it. There can't be a wedding on Tuesday, because there isn't a Tuesday. It turns out that Tuesday was holding something up.",
 thumb: 'gap | c:odo blank @560,890 s2.05; c:lutz grin @1050,890 s2.05; p:"TUES?" @800,120 s1 r-4',
 credits: [['Tuesday', 'Did not appear'], ['Bins', 'Not collected'], ['Cup', '1 (one). Rest in peace.']],
 edbg: 'corridor',
